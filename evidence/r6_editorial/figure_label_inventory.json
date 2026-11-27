@@ -1,0 +1,5432 @@
+[
+  {
+    "figure": "ablation",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "4",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "8",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "Eb/N₀ utile (dB)",
+    "translated_label": true
+  },
+  {
+    "figure": "ablation",
+    "source": "0.0",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "0.2",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "0.4",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "0.6",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "0.8",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "Fraction restituée exactement",
+    "translated_label": true
+  },
+  {
+    "figure": "ablation",
+    "source": "Trames E1",
+    "translated_label": true
+  },
+  {
+    "figure": "ablation",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "4",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "8",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "Eb/N₀ utile (dB)",
+    "translated_label": true
+  },
+  {
+    "figure": "ablation",
+    "source": "0.0",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "0.2",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "0.4",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "0.6",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "0.8",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "Fraction restituée exactement",
+    "translated_label": true
+  },
+  {
+    "figure": "ablation",
+    "source": "PDU IP",
+    "translated_label": true
+  },
+  {
+    "figure": "ablation",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "4",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "8",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "Eb/N₀ utile (dB)",
+    "translated_label": true
+  },
+  {
+    "figure": "ablation",
+    "source": "0.0",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "0.2",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "0.4",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "0.6",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "0.8",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "Fraction restituée exactement",
+    "translated_label": true
+  },
+  {
+    "figure": "ablation",
+    "source": "PDU du transport TLS",
+    "translated_label": true
+  },
+  {
+    "figure": "ablation",
+    "source": "Sans FEC",
+    "translated_label": true
+  },
+  {
+    "figure": "ablation",
+    "source": "Conv.",
+    "translated_label": true
+  },
+  {
+    "figure": "ablation",
+    "source": "RS",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "RS + conv.",
+    "translated_label": false
+  },
+  {
+    "figure": "ablation",
+    "source": "RS + conv. + entrel.",
+    "translated_label": true
+  },
+  {
+    "figure": "architecture",
+    "source": "PCM + ISUP",
+    "translated_label": false
+  },
+  {
+    "figure": "architecture",
+    "source": "MAP / SMS",
+    "translated_label": false
+  },
+  {
+    "figure": "architecture",
+    "source": "IP / HTTP",
+    "translated_label": false
+  },
+  {
+    "figure": "architecture",
+    "source": "TLS chiffré",
+    "translated_label": true
+  },
+  {
+    "figure": "architecture",
+    "source": "E1 AB + BA",
+    "translated_label": false
+  },
+  {
+    "figure": "architecture",
+    "source": "CRC-4 / CCS",
+    "translated_label": false
+  },
+  {
+    "figure": "architecture",
+    "source": "Profil B",
+    "translated_label": true
+  },
+  {
+    "figure": "architecture",
+    "source": "FEC + QPSK",
+    "translated_label": false
+  },
+  {
+    "figure": "architecture",
+    "source": "CANAL",
+    "translated_label": true
+  },
+  {
+    "figure": "architecture",
+    "source": "AWGN + décalages",
+    "translated_label": true
+  },
+  {
+    "figure": "architecture",
+    "source": "RX ISOLÉ",
+    "translated_label": true
+  },
+  {
+    "figure": "architecture",
+    "source": "IQ → métriques",
+    "translated_label": true
+  },
+  {
+    "figure": "architecture",
+    "source": "FEC → E1",
+    "translated_label": false
+  },
+  {
+    "figure": "architecture",
+    "source": "Restitution protocolaire",
+    "translated_label": true
+  },
+  {
+    "figure": "architecture",
+    "source": "WAV / SMS",
+    "translated_label": false
+  },
+  {
+    "figure": "architecture",
+    "source": "PCAPNG / HTTP",
+    "translated_label": false
+  },
+  {
+    "figure": "architecture",
+    "source": "ÉVALUATEUR : comparaison à la référence",
+    "translated_label": true
+  },
+  {
+    "figure": "architecture",
+    "source": "Référence → évaluateur seul",
+    "translated_label": true
+  },
+  {
+    "figure": "architecture",
+    "source": "ÉMETTEUR — trafic entièrement synthétique",
+    "translated_label": true
+  },
+  {
+    "figure": "ber_evm",
+    "source": "−2",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "2",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "4",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "6",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "8",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "Es/N₀ (dB)",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "1\n        0\n        −\n        5",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "1\n        0\n        −\n        4",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "1\n        0\n        −\n        3",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "1\n        0\n        −\n        2",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "1\n        0\n        −\n        1",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "Fraction de bits erronés",
+    "translated_label": true
+  },
+  {
+    "figure": "ber_evm",
+    "source": "Zéro observé après RS à 6 / 8 dB",
+    "translated_label": true
+  },
+  {
+    "figure": "ber_evm",
+    "source": "(omis sur l’axe logarithmique)",
+    "translated_label": true
+  },
+  {
+    "figure": "ber_evm",
+    "source": "576 essais ; 96 par point",
+    "translated_label": true
+  },
+  {
+    "figure": "ber_evm",
+    "source": "Avant FEC",
+    "translated_label": true
+  },
+  {
+    "figure": "ber_evm",
+    "source": "Après Viterbi",
+    "translated_label": true
+  },
+  {
+    "figure": "ber_evm",
+    "source": "Après RS (effacements à zéro)",
+    "translated_label": true
+  },
+  {
+    "figure": "ber_evm",
+    "source": "QPSK sans codage : théorie",
+    "translated_label": true
+  },
+  {
+    "figure": "ber_evm",
+    "source": "−2",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "2",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "4",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "6",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "8",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "Es/N₀ (dB)",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "0.0",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "0.2",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "0.4",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "0.6",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "0.8",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "1.2",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "Rapport",
+    "translated_label": true
+  },
+  {
+    "figure": "ber_evm",
+    "source": "Porteuse et rythme symbole parfaits",
+    "translated_label": true
+  },
+  {
+    "figure": "ber_evm",
+    "source": "EVM quadratique",
+    "translated_label": true
+  },
+  {
+    "figure": "ber_evm",
+    "source": "EVM théorique",
+    "translated_label": true
+  },
+  {
+    "figure": "ber_evm",
+    "source": "SER",
+    "translated_label": false
+  },
+  {
+    "figure": "ber_evm",
+    "source": "SER théorique",
+    "translated_label": true
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "BPSK",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "QPSK",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "8PSK",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "INCONNU",
+    "translated_label": true
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "Prédiction",
+    "translated_label": true
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "BPSK",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "QPSK",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "8PSK",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "INCONNU",
+    "translated_label": true
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "Référence (évaluateur)",
+    "translated_label": true
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "8",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "8",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "1",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "7",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "16",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "Catalogue figé de 40 cas",
+    "translated_label": true
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "1",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "2",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "3",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "4",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "5",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "6",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "7",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "Indice de l’échec reproduit",
+    "translated_label": true
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "0.520",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "0.525",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "0.530",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "0.535",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "0.540",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "0.545",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "0.550",
+    "translated_label": false
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "Moment angulaire d’ordre 8",
+    "translated_label": true
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "Les sept échecs à 14 dB",
+    "translated_label": true
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "Seuil figé 0,55",
+    "translated_label": true
+  },
+  {
+    "figure": "classifier_limits",
+    "source": "Candidat post hoc 0,52",
+    "translated_label": true
+  },
+  {
+    "figure": "constellations",
+    "source": "−1",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "1",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "I",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "−1.5",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "−1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "−0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "0.0",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "1.5",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "Q",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "Référence après mapping",
+    "translated_label": true
+  },
+  {
+    "figure": "constellations",
+    "source": "−1",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "1",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "I",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "−1.5",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "−1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "−0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "0.0",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "1.5",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "Q",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "Filtre adapté ; sans synchro",
+    "translated_label": true
+  },
+  {
+    "figure": "constellations",
+    "source": "−1",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "1",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "I",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "−1.5",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "−1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "−0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "0.0",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "1.5",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "Q",
+    "translated_label": false
+  },
+  {
+    "figure": "constellations",
+    "source": "Symboles restitués",
+    "translated_label": true
+  },
+  {
+    "figure": "cross_layer",
+    "source": "PCM",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "SS7",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "SMS",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "IP",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "HTTP",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "TLS",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "Sans FEC",
+    "translated_label": true
+  },
+  {
+    "figure": "cross_layer",
+    "source": "Conv.",
+    "translated_label": true
+  },
+  {
+    "figure": "cross_layer",
+    "source": "RS",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "RS + conv.",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "RS + conv. + entrel.",
+    "translated_label": true
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.90",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.13",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.84",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.62",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.84",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.97",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.75",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.97",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.87",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.67",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.88",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.91",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.88",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "Eb/N₀ utile = 4 dB",
+    "translated_label": true
+  },
+  {
+    "figure": "cross_layer",
+    "source": "PCM",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "SS7",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "SMS",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "IP",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "HTTP",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "TLS",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "Sans FEC",
+    "translated_label": true
+  },
+  {
+    "figure": "cross_layer",
+    "source": "Conv.",
+    "translated_label": true
+  },
+  {
+    "figure": "cross_layer",
+    "source": "RS",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "RS + conv.",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "RS + conv. + entrel.",
+    "translated_label": true
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.96",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.88",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.82",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.88",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "0.78",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "1.00",
+    "translated_label": false
+  },
+  {
+    "figure": "cross_layer",
+    "source": "Eb/N₀ utile = 8 dB",
+    "translated_label": true
+  },
+  {
+    "figure": "e1_layout",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "1",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "2",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "3",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "4",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "5",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "6",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "7",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "8",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "9",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "10",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "11",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "12",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "13",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "14",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "15",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "16",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "17",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "18",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "19",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "20",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "21",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "22",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "23",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "24",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "25",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "26",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "27",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "28",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "29",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "30",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "31",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "8 × 64 kbit/s PCM",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "Réserve",
+    "translated_label": true
+  },
+  {
+    "figure": "e1_layout",
+    "source": "CCS",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "512 kbit/s PPP",
+    "translated_label": false
+  },
+  {
+    "figure": "e1_layout",
+    "source": "Bourrage",
+    "translated_label": true
+  },
+  {
+    "figure": "e1_layout",
+    "source": "Une trame E1 = 32 octets = 256 bits = 125 µs",
+    "translated_label": true
+  },
+  {
+    "figure": "e1_layout",
+    "source": "TS0 : alternance FAS / NFAS, multitrame CRC-4",
+    "translated_label": true
+  },
+  {
+    "figure": "entropy",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "50",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "150",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "250",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "Position du bit dans la trame E1",
+    "translated_label": true
+  },
+  {
+    "figure": "entropy",
+    "source": "0.0",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "0.2",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "0.4",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "0.6",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "0.8",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "Entropie (bit)",
+    "translated_label": true
+  },
+  {
+    "figure": "entropy",
+    "source": "Les 80 000 trames",
+    "translated_label": true
+  },
+  {
+    "figure": "entropy",
+    "source": "Paires / FAS",
+    "translated_label": true
+  },
+  {
+    "figure": "entropy",
+    "source": "Impaires / NFAS",
+    "translated_label": true
+  },
+  {
+    "figure": "entropy",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "2",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "4",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "6",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "8",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "10",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "12",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "14",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "16",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "18",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "20",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "22",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "24",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "26",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "28",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "30",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "Intervalle temporel",
+    "translated_label": true
+  },
+  {
+    "figure": "entropy",
+    "source": "0.0",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "0.1",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "0.2",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "0.3",
+    "translated_label": false
+  },
+  {
+    "figure": "entropy",
+    "source": "Entropie binaire moyenne",
+    "translated_label": true
+  },
+  {
+    "figure": "eye",
+    "source": "−1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "−0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "0.0",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "Temps / période symbole",
+    "translated_label": true
+  },
+  {
+    "figure": "eye",
+    "source": "−1.5",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "−1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "−0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "0.0",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "1.5",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "Amplitude en phase",
+    "translated_label": true
+  },
+  {
+    "figure": "eye",
+    "source": "Œil filtré, canal propre",
+    "translated_label": true
+  },
+  {
+    "figure": "eye",
+    "source": "−1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "−0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "0.0",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "Temps / période symbole",
+    "translated_label": true
+  },
+  {
+    "figure": "eye",
+    "source": "−1.5",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "−1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "−0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "0.0",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "1.5",
+    "translated_label": false
+  },
+  {
+    "figure": "eye",
+    "source": "Amplitude en phase",
+    "translated_label": true
+  },
+  {
+    "figure": "eye",
+    "source": "Œil filtré après récupération",
+    "translated_label": true
+  },
+  {
+    "figure": "fas_crc",
+    "source": "1",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "2",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "3",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "4",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "5",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "6",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "7",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "8",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "Bit TS0 (poids fort d’abord)",
+    "translated_label": true
+  },
+  {
+    "figure": "fas_crc",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "2",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "4",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "6",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "8",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "10",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "12",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "14",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "16",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "18",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "20",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "22",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "24",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "26",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "28",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "30",
+    "translated_label": false
+  },
+  {
+    "figure": "fas_crc",
+    "source": "Trame depuis l’indice 800",
+    "translated_label": true
+  },
+  {
+    "figure": "fas_crc",
+    "source": "TS0 sur deux multitrames de 16 trames",
+    "translated_label": true
+  },
+  {
+    "figure": "fas_crc",
+    "source": "Trames paires : FAS 0011011, bits 2–8",
+    "translated_label": true
+  },
+  {
+    "figure": "fas_crc",
+    "source": "Trames impaires : NFAS, bit 2 = 1",
+    "translated_label": true
+  },
+  {
+    "figure": "fas_crc",
+    "source": "Bit 1 pair : CRC-4 C₁ … C₄",
+    "translated_label": true
+  },
+  {
+    "figure": "fas_crc",
+    "source": "Bit 1 impair : alignement multitrame / E",
+    "translated_label": true
+  },
+  {
+    "figure": "fas_crc",
+    "source": "16 trames = 2 ms ; 2 sous-multitrames",
+    "translated_label": true
+  },
+  {
+    "figure": "fas_crc",
+    "source": "CRC de la sous-multitrame n protège n−1",
+    "translated_label": true
+  },
+  {
+    "figure": "fec_chain",
+    "source": "Charge E1",
+    "translated_label": true
+  },
+  {
+    "figure": "fec_chain",
+    "source": "12 000 octets",
+    "translated_label": true
+  },
+  {
+    "figure": "fec_chain",
+    "source": "En-tête + PN",
+    "translated_label": true
+  },
+  {
+    "figure": "fec_chain",
+    "source": "12 032 octets",
+    "translated_label": true
+  },
+  {
+    "figure": "fec_chain",
+    "source": "RS(204,188)",
+    "translated_label": false
+  },
+  {
+    "figure": "fec_chain",
+    "source": "13 056 octets",
+    "translated_label": true
+  },
+  {
+    "figure": "fec_chain",
+    "source": "Vidage entrelaceur",
+    "translated_label": true
+  },
+  {
+    "figure": "fec_chain",
+    "source": "15 300 octets",
+    "translated_label": true
+  },
+  {
+    "figure": "fec_chain",
+    "source": "K=7 + poinçonnage",
+    "translated_label": true
+  },
+  {
+    "figure": "fec_chain",
+    "source": "163 208 bits",
+    "translated_label": false
+  },
+  {
+    "figure": "fec_chain",
+    "source": "QPSK + pilote",
+    "translated_label": true
+  },
+  {
+    "figure": "fec_chain",
+    "source": "81 732 symboles",
+    "translated_label": true
+  },
+  {
+    "figure": "geometry",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "geometry",
+    "source": "10",
+    "translated_label": false
+  },
+  {
+    "figure": "geometry",
+    "source": "20",
+    "translated_label": false
+  },
+  {
+    "figure": "geometry",
+    "source": "30",
+    "translated_label": false
+  },
+  {
+    "figure": "geometry",
+    "source": "40",
+    "translated_label": false
+  },
+  {
+    "figure": "geometry",
+    "source": "Coordonnée dans le plan (10³ km)",
+    "translated_label": true
+  },
+  {
+    "figure": "geometry",
+    "source": "−5",
+    "translated_label": false
+  },
+  {
+    "figure": "geometry",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "geometry",
+    "source": "5",
+    "translated_label": false
+  },
+  {
+    "figure": "geometry",
+    "source": "10",
+    "translated_label": false
+  },
+  {
+    "figure": "geometry",
+    "source": "Coordonnée dans le plan (10³ km)",
+    "translated_label": true
+  },
+  {
+    "figure": "geometry",
+    "source": "Site fictif : Paris",
+    "translated_label": true
+  },
+  {
+    "figure": "geometry",
+    "source": "GEO 10° E",
+    "translated_label": false
+  },
+  {
+    "figure": "geometry",
+    "source": "Plan Terre–site–satellite",
+    "translated_label": true
+  },
+  {
+    "figure": "geometry",
+    "source": "Géométrie calculée",
+    "translated_label": true
+  },
+  {
+    "figure": "geometry",
+    "source": "Distance oblique 38 311,245 km",
+    "translated_label": true
+  },
+  {
+    "figure": "geometry",
+    "source": "Azimut             169,890°",
+    "translated_label": true
+  },
+  {
+    "figure": "geometry",
+    "source": "Élévation           33,449°",
+    "translated_label": true
+  },
+  {
+    "figure": "geometry",
+    "source": "Délai deux trajets 255,585 ms",
+    "translated_label": true
+  },
+  {
+    "figure": "geometry",
+    "source": "Terre sphérique ; orbite GEO idéale",
+    "translated_label": true
+  },
+  {
+    "figure": "geometry",
+    "source": "Sans mesure RF ni affectation de faisceau",
+    "translated_label": true
+  },
+  {
+    "figure": "http_recovery",
+    "source": "Réponse HTTP restituée — octets littéraux reconstruits",
+    "translated_label": true
+  },
+  {
+    "figure": "http_recovery",
+    "source": "HTTP/1.1 200 OK",
+    "translated_label": false
+  },
+  {
+    "figure": "http_recovery",
+    "source": "Content-Type: application/json",
+    "translated_label": false
+  },
+  {
+    "figure": "http_recovery",
+    "source": "Content-Length: 41",
+    "translated_label": false
+  },
+  {
+    "figure": "http_recovery",
+    "source": "",
+    "translated_label": false
+  },
+  {
+    "figure": "http_recovery",
+    "source": "{\"experiment\":\"SAT-E1\",\"synthetic\":true}",
+    "translated_label": false
+  },
+  {
+    "figure": "http_recovery",
+    "source": "",
+    "translated_label": false
+  },
+  {
+    "figure": "http_recovery",
+    "source": "Corps : 41 octets ; SHA-256",
+    "translated_label": true
+  },
+  {
+    "figure": "http_recovery",
+    "source": "731025c1cf6fbd824c6ef1aaab6b6a6a8a0e14d3fa55d0f4b3c97f6a59fa1b55",
+    "translated_label": false
+  },
+  {
+    "figure": "interleaver",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "interleaver",
+    "source": "25",
+    "translated_label": false
+  },
+  {
+    "figure": "interleaver",
+    "source": "50",
+    "translated_label": false
+  },
+  {
+    "figure": "interleaver",
+    "source": "75",
+    "translated_label": false
+  },
+  {
+    "figure": "interleaver",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "interleaver",
+    "source": "125",
+    "translated_label": false
+  },
+  {
+    "figure": "interleaver",
+    "source": "150",
+    "translated_label": false
+  },
+  {
+    "figure": "interleaver",
+    "source": "175",
+    "translated_label": false
+  },
+  {
+    "figure": "interleaver",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "interleaver",
+    "source": "Longueur de rafale XOR d’octets non nuls",
+    "translated_label": true
+  },
+  {
+    "figure": "interleaver",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "interleaver",
+    "source": "2",
+    "translated_label": false
+  },
+  {
+    "figure": "interleaver",
+    "source": "4",
+    "translated_label": false
+  },
+  {
+    "figure": "interleaver",
+    "source": "6",
+    "translated_label": false
+  },
+  {
+    "figure": "interleaver",
+    "source": "8",
+    "translated_label": false
+  },
+  {
+    "figure": "interleaver",
+    "source": "10",
+    "translated_label": false
+  },
+  {
+    "figure": "interleaver",
+    "source": "12",
+    "translated_label": false
+  },
+  {
+    "figure": "interleaver",
+    "source": "Mots RS en échec en moyenne / 64",
+    "translated_label": true
+  },
+  {
+    "figure": "interleaver",
+    "source": "Sans entrelacement",
+    "translated_label": true
+  },
+  {
+    "figure": "interleaver",
+    "source": "Avec I=12, M=17",
+    "translated_label": true
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "A",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "B",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "0.0",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "0.1",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "0.2",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "0.3",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "0.4",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "0.6",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "0.7",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "0.8",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "Temps E1 reconstruit (s)",
+    "translated_label": true
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "IAM / #1",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "ACM / #2",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "ANM / #4",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "REL / #15",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "RLC / #16",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "CIC 1 : appel établi",
+    "translated_label": true
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "0.0",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "0.2",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "0.4",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "0.6",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "0.8",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "Temps E1 (s)",
+    "translated_label": true
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "0.0",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "1.5",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "2.0",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "2.5",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "Fraction PCM active + décalage de voie",
+    "translated_label": true
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "Occupation PCM mesurée",
+    "translated_label": true
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "CIC 1 / TS1",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "CIC 2 / TS2",
+    "translated_label": false
+  },
+  {
+    "figure": "isup_pcm",
+    "source": "CIC 3 / TS3",
+    "translated_label": false
+  },
+  {
+    "figure": "link_budget",
+    "source": "EIRP",
+    "translated_label": false
+  },
+  {
+    "figure": "link_budget",
+    "source": "hypothèse",
+    "translated_label": true
+  },
+  {
+    "figure": "link_budget",
+    "source": "espace libre",
+    "translated_label": true
+  },
+  {
+    "figure": "link_budget",
+    "source": "pertes",
+    "translated_label": true
+  },
+  {
+    "figure": "link_budget",
+    "source": "Autres pertes",
+    "translated_label": true
+  },
+  {
+    "figure": "link_budget",
+    "source": "hypothèse",
+    "translated_label": true
+  },
+  {
+    "figure": "link_budget",
+    "source": "G/T",
+    "translated_label": false
+  },
+  {
+    "figure": "link_budget",
+    "source": "modèle",
+    "translated_label": true
+  },
+  {
+    "figure": "link_budget",
+    "source": "−10 log₁₀ k",
+    "translated_label": false
+  },
+  {
+    "figure": "link_budget",
+    "source": "−200",
+    "translated_label": false
+  },
+  {
+    "figure": "link_budget",
+    "source": "−150",
+    "translated_label": false
+  },
+  {
+    "figure": "link_budget",
+    "source": "−100",
+    "translated_label": false
+  },
+  {
+    "figure": "link_budget",
+    "source": "−50",
+    "translated_label": false
+  },
+  {
+    "figure": "link_budget",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "link_budget",
+    "source": "50",
+    "translated_label": false
+  },
+  {
+    "figure": "link_budget",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "link_budget",
+    "source": "Bilan cumulé en décibels",
+    "translated_label": true
+  },
+  {
+    "figure": "link_budget",
+    "source": "48.00",
+    "translated_label": false
+  },
+  {
+    "figure": "link_budget",
+    "source": "-205.70",
+    "translated_label": false
+  },
+  {
+    "figure": "link_budget",
+    "source": "-2.00",
+    "translated_label": false
+  },
+  {
+    "figure": "link_budget",
+    "source": "19.94",
+    "translated_label": false
+  },
+  {
+    "figure": "link_budget",
+    "source": "228.60",
+    "translated_label": false
+  },
+  {
+    "figure": "link_budget",
+    "source": "C/N₀ = 88.844 dB Hz",
+    "translated_label": false
+  },
+  {
+    "figure": "mtp_stack",
+    "source": "Extrait TShark authentique — trame SS7 reconstruite 1",
+    "translated_label": true
+  },
+  {
+    "figure": "mtp_stack",
+    "source": "Message Transfer Part Level 2",
+    "translated_label": false
+  },
+  {
+    "figure": "mtp_stack",
+    "source": ".111 1111 = Backward sequence number: 127",
+    "translated_label": false
+  },
+  {
+    "figure": "mtp_stack",
+    "source": "1... .... = Backward indicator bit: 1",
+    "translated_label": false
+  },
+  {
+    "figure": "mtp_stack",
+    "source": ".000 0000 = Forward sequence number: 0",
+    "translated_label": false
+  },
+  {
+    "figure": "mtp_stack",
+    "source": "1... .... = Forward indicator bit: 1",
+    "translated_label": false
+  },
+  {
+    "figure": "mtp_stack",
+    "source": "..01 0100 = Length Indicator: 20",
+    "translated_label": false
+  },
+  {
+    "figure": "mtp_stack",
+    "source": "00.. .... = Spare: 0",
+    "translated_label": false
+  },
+  {
+    "figure": "mtp_stack",
+    "source": "Message Transfer Part Level 3",
+    "translated_label": false
+  },
+  {
+    "figure": "mtp_stack",
+    "source": "Service information octet",
+    "translated_label": false
+  },
+  {
+    "figure": "mtp_stack",
+    "source": "10.. .... = Network indicator: National network (0x2)",
+    "translated_label": false
+  },
+  {
+    "figure": "mtp_stack",
+    "source": "..00 .... = Spare: 0x0",
+    "translated_label": false
+  },
+  {
+    "figure": "mtp_stack",
+    "source": ".... 0101 = Service indicator: ISUP (0x5)",
+    "translated_label": false
+  },
+  {
+    "figure": "mtp_stack",
+    "source": "Routing label",
+    "translated_label": false
+  },
+  {
+    "figure": "mtp_stack",
+    "source": ".... .... .... .... ..00 0000 0000 0010 = DPC: 2",
+    "translated_label": false
+  },
+  {
+    "figure": "mtp_stack",
+    "source": ".... 0000 0000 0000 01.. .... .... .... = OPC: 1",
+    "translated_label": false
+  },
+  {
+    "figure": "mtp_stack",
+    "source": "0001 .... .... .... .... .... .... .... = Signalling Link Selector: 1",
+    "translated_label": false
+  },
+  {
+    "figure": "mtp_stack",
+    "source": "ISDN User Part",
+    "translated_label": false
+  },
+  {
+    "figure": "mtp_stack",
+    "source": "CIC: 1",
+    "translated_label": false
+  },
+  {
+    "figure": "mtp_stack",
+    "source": "Message Type: Initial address (1)",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "0.2",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "0.4",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "0.6",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "0.8",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "Temps E1 (s)",
+    "translated_label": true
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "400",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "600",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "800",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "1000",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "1200",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "Fréquence (Hz)",
+    "translated_label": true
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "TS1 : référence A-law décodée",
+    "translated_label": true
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "0.2",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "0.4",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "0.6",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "0.8",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "Temps E1 (s)",
+    "translated_label": true
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "400",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "600",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "800",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "1000",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "1200",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "Fréquence (Hz)",
+    "translated_label": true
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "TS2 : référence A-law décodée",
+    "translated_label": true
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "0.2",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "0.4",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "0.6",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "0.8",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "Temps E1 (s)",
+    "translated_label": true
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "400",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "600",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "800",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "1000",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "1200",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "Fréquence (Hz)",
+    "translated_label": true
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "TS1 : reconstruction A-law décodée",
+    "translated_label": true
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "0.2",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "0.4",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "0.6",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "0.8",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "Temps E1 (s)",
+    "translated_label": true
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "400",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "600",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "800",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "1000",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "1200",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "Fréquence (Hz)",
+    "translated_label": true
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "TS2 : reconstruction A-law décodée",
+    "translated_label": true
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "−100",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "−90",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "−80",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "−70",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "−60",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "−50",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "−40",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "−30",
+    "translated_label": false
+  },
+  {
+    "figure": "pcm_spectrograms",
+    "source": "DSP (dB FS / Hz)",
+    "translated_label": true
+  },
+  {
+    "figure": "performance",
+    "source": "1\n        0\n        1",
+    "translated_label": false
+  },
+  {
+    "figure": "performance",
+    "source": "1\n        0\n        2",
+    "translated_label": false
+  },
+  {
+    "figure": "performance",
+    "source": "Durée synthétique (s)",
+    "translated_label": true
+  },
+  {
+    "figure": "performance",
+    "source": "8.0",
+    "translated_label": false
+  },
+  {
+    "figure": "performance",
+    "source": "8.1",
+    "translated_label": false
+  },
+  {
+    "figure": "performance",
+    "source": "8.2",
+    "translated_label": false
+  },
+  {
+    "figure": "performance",
+    "source": "8.3",
+    "translated_label": false
+  },
+  {
+    "figure": "performance",
+    "source": "8.4",
+    "translated_label": false
+  },
+  {
+    "figure": "performance",
+    "source": "8.5",
+    "translated_label": false
+  },
+  {
+    "figure": "performance",
+    "source": "Temps de calcul / durée du signal",
+    "translated_label": true
+  },
+  {
+    "figure": "performance",
+    "source": "AB",
+    "translated_label": false
+  },
+  {
+    "figure": "performance",
+    "source": "BA",
+    "translated_label": false
+  },
+  {
+    "figure": "performance",
+    "source": "1\n        0\n        1",
+    "translated_label": false
+  },
+  {
+    "figure": "performance",
+    "source": "1\n        0\n        2",
+    "translated_label": false
+  },
+  {
+    "figure": "performance",
+    "source": "Durée synthétique (s)",
+    "translated_label": true
+  },
+  {
+    "figure": "performance",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "performance",
+    "source": "50",
+    "translated_label": false
+  },
+  {
+    "figure": "performance",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "performance",
+    "source": "150",
+    "translated_label": false
+  },
+  {
+    "figure": "performance",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "performance",
+    "source": "250",
+    "translated_label": false
+  },
+  {
+    "figure": "performance",
+    "source": "300",
+    "translated_label": false
+  },
+  {
+    "figure": "performance",
+    "source": "RSS maximal du récepteur (Mio)",
+    "translated_label": true
+  },
+  {
+    "figure": "performance",
+    "source": "AB",
+    "translated_label": false
+  },
+  {
+    "figure": "performance",
+    "source": "BA",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "50",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "150",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "250",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "Position du bit",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_period",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "20",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "40",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "60",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "80",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "120",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "Ligne",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_period",
+    "source": "Repliement P = 256 bits",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_period",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "50",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "150",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "250",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "Position du bit",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_period",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "20",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "40",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "60",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "80",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "120",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "Ligne",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_period",
+    "source": "Repliement P = 259 bits",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_period",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "50",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "150",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "250",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "Position du bit",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_period",
+    "source": "0.0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "Entropie (bit)",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_period",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "50",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "150",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "250",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "Position du bit",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_period",
+    "source": "0.0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_period",
+    "source": "Entropie (bit)",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_stages",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "Position du bit",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_stages",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "20",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "40",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "60",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "80",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "Ligne",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_stages",
+    "source": "Transport tramé",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_stages",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "Position du bit",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_stages",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "20",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "40",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "60",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "80",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "Ligne",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_stages",
+    "source": "Embrouillé",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_stages",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "Position du bit",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_stages",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "20",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "40",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "60",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "80",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "Ligne",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_stages",
+    "source": "Codé RS",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_stages",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "Position du bit",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_stages",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "20",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "40",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "60",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "80",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "Ligne",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_stages",
+    "source": "Entrelacé",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_stages",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "Position du bit",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_stages",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "20",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "40",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "60",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "80",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "Ligne",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_stages",
+    "source": "Poinçonné",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_stages",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "Position du bit",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_stages",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "20",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "40",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "60",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "80",
+    "translated_label": false
+  },
+  {
+    "figure": "raster_stages",
+    "source": "Ligne",
+    "translated_label": true
+  },
+  {
+    "figure": "raster_stages",
+    "source": "Charge utile",
+    "translated_label": true
+  },
+  {
+    "figure": "reliability",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "50",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "150",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "250",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "Colonne des bits codés affichés",
+    "translated_label": true
+  },
+  {
+    "figure": "reliability",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "25",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "50",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "Ligne affichée",
+    "translated_label": true
+  },
+  {
+    "figure": "reliability",
+    "source": "Décisions dures après synchronisation",
+    "translated_label": true
+  },
+  {
+    "figure": "reliability",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "50",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "150",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "250",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "Colonne des bits codés affichés",
+    "translated_label": true
+  },
+  {
+    "figure": "reliability",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "25",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "50",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "Ligne affichée",
+    "translated_label": true
+  },
+  {
+    "figure": "reliability",
+    "source": "Fiabilité relative |métrique| (LLR non étalonné)",
+    "translated_label": true
+  },
+  {
+    "figure": "reliability",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "50",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "150",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "250",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "Colonne des bits codés affichés",
+    "translated_label": true
+  },
+  {
+    "figure": "reliability",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "25",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "50",
+    "translated_label": false
+  },
+  {
+    "figure": "reliability",
+    "source": "Ligne affichée",
+    "translated_label": true
+  },
+  {
+    "figure": "reliability",
+    "source": "Erreurs face à la référence codée (évaluateur seul)",
+    "translated_label": true
+  },
+  {
+    "figure": "rrc",
+    "source": "−6",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "−4",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "−2",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "2",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "4",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "6",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "Temps / période symbole",
+    "translated_label": true
+  },
+  {
+    "figure": "rrc",
+    "source": "−0.1",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "0.0",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "0.1",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "0.2",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "0.3",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "0.4",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "Coefficient RRC",
+    "translated_label": true
+  },
+  {
+    "figure": "rrc",
+    "source": "49 coefficients ; énergie unité",
+    "translated_label": true
+  },
+  {
+    "figure": "rrc",
+    "source": "−2.0",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "−1.5",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "−1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "−0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "0.0",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "1.5",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "2.0",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "Fréquence en bande de base (MHz)",
+    "translated_label": true
+  },
+  {
+    "figure": "rrc",
+    "source": "−70",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "−60",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "−50",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "−40",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "−30",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "−20",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "−10",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "rrc",
+    "source": "Réponse relative (dB)",
+    "translated_label": true
+  },
+  {
+    "figure": "rrc",
+    "source": "Roll-off 0,35",
+    "translated_label": true
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "50",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "150",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "Indice du symbole RS (0–203)",
+    "translated_label": true
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "10",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "20",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "30",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "40",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "50",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "60",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "Indice du mot de code",
+    "translated_label": true
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "0 symbole corrigé",
+    "translated_label": true
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "Diagnostic IQ complet : 12 dB / 64 mots",
+    "translated_label": true
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "50",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "150",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "200",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "Indice du symbole RS (0–203)",
+    "translated_label": true
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "1",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "2",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "3",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "4",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "5",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "6",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "7",
+    "translated_label": false
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "Indice du mot de code",
+    "translated_label": true
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "2 symboles corrigés",
+    "translated_label": true
+  },
+  {
+    "figure": "rs_corrections",
+    "source": "Rejeu au rythme symbole : 6 dB / 8 mots",
+    "translated_label": true
+  },
+  {
+    "figure": "sms_flow",
+    "source": "A / origine MAP",
+    "translated_label": true
+  },
+  {
+    "figure": "sms_flow",
+    "source": "B / entité MAP",
+    "translated_label": true
+  },
+  {
+    "figure": "sms_flow",
+    "source": "0.320 s   BEGIN / TID 1 / R2 synthetic SMS",
+    "translated_label": false
+  },
+  {
+    "figure": "sms_flow",
+    "source": "0.355 s   END / TID 1",
+    "translated_label": false
+  },
+  {
+    "figure": "sms_flow",
+    "source": "5.320 s   BEGIN / TID 2 / R2 synthetic SMS",
+    "translated_label": false
+  },
+  {
+    "figure": "sms_flow",
+    "source": "5.355 s   END / TID 2",
+    "translated_label": false
+  },
+  {
+    "figure": "sms_flow",
+    "source": "5.360 s   BEGIN / TID 3 / R2 segment A",
+    "translated_label": false
+  },
+  {
+    "figure": "sms_flow",
+    "source": "5.395 s   END / TID 3",
+    "translated_label": false
+  },
+  {
+    "figure": "sms_flow",
+    "source": "5.400 s   BEGIN / TID 4 / R2 segment B",
+    "translated_label": false
+  },
+  {
+    "figure": "sms_flow",
+    "source": "5.435 s   END / TID 4",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "−4",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "−2",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "2",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "4",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "Fréquence (MHz)",
+    "translated_label": true
+  },
+  {
+    "figure": "spectrum",
+    "source": "−110",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "−100",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "−90",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "−80",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "−70",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "−60",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "DSP (dB / Hz, IQ normalisé)",
+    "translated_label": true
+  },
+  {
+    "figure": "spectrum",
+    "source": "Périodogramme de Hann : 65 536 échantillons",
+    "translated_label": true
+  },
+  {
+    "figure": "spectrum",
+    "source": "Propre",
+    "translated_label": true
+  },
+  {
+    "figure": "spectrum",
+    "source": "Perturbé",
+    "translated_label": true
+  },
+  {
+    "figure": "spectrum",
+    "source": "−4",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "−2",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "2",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "4",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "Fréquence (MHz)",
+    "translated_label": true
+  },
+  {
+    "figure": "spectrum",
+    "source": "−110",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "−100",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "−90",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "−80",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "−70",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "−60",
+    "translated_label": false
+  },
+  {
+    "figure": "spectrum",
+    "source": "DSP (dB / Hz, IQ normalisé)",
+    "translated_label": true
+  },
+  {
+    "figure": "spectrum",
+    "source": "Welch : 2 048 échantillons / recouvrement 50 %",
+    "translated_label": true
+  },
+  {
+    "figure": "spectrum",
+    "source": "Propre",
+    "translated_label": true
+  },
+  {
+    "figure": "spectrum",
+    "source": "Perturbé",
+    "translated_label": true
+  },
+  {
+    "figure": "synchronization",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "10",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "20",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "30",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "40",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "Temps symbole (ms)",
+    "translated_label": true
+  },
+  {
+    "figure": "synchronization",
+    "source": "−60",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "−40",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "−20",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "20",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "40",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "Erreur de fréquence (Hz)",
+    "translated_label": true
+  },
+  {
+    "figure": "synchronization",
+    "source": "Estimation moins les 5 kHz injectés",
+    "translated_label": true
+  },
+  {
+    "figure": "synchronization",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "10",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "20",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "30",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "40",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "Temps symbole (ms)",
+    "translated_label": true
+  },
+  {
+    "figure": "synchronization",
+    "source": "0.1",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "0.2",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "0.3",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "0.4",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "Phase de poursuite (rad)",
+    "translated_label": true
+  },
+  {
+    "figure": "synchronization",
+    "source": "Phase de correction estimée",
+    "translated_label": true
+  },
+  {
+    "figure": "synchronization",
+    "source": "20",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "30",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "40",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "50",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "60",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "70",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "80",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "90",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "Indice d’échantillon du filtre adapté",
+    "translated_label": true
+  },
+  {
+    "figure": "synchronization",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "20",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "40",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "60",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "80",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "100",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "120",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "Module de corrélation au pilote",
+    "translated_label": true
+  },
+  {
+    "figure": "synchronization",
+    "source": "Quatre phases fractionnaires",
+    "translated_label": true
+  },
+  {
+    "figure": "synchronization",
+    "source": "Fraction",
+    "translated_label": true
+  },
+  {
+    "figure": "synchronization",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "0.25",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "0.5",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "0.75",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "−0.75",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "−0.50",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "−0.25",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "0.00",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "0.25",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "0.50",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "0.75",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "Erreur de phase dirigée par décisions (rad)",
+    "translated_label": true
+  },
+  {
+    "figure": "synchronization",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "1000",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "2000",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "3000",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "4000",
+    "translated_label": false
+  },
+  {
+    "figure": "synchronization",
+    "source": "Nombre de symboles",
+    "translated_label": true
+  },
+  {
+    "figure": "synchronization",
+    "source": "Distribution du détecteur d’erreur",
+    "translated_label": true
+  },
+  {
+    "figure": "tcp_session",
+    "source": "1.010",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "1.015",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "1.020",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "1.025",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "1.030",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "Temps E1 reconstruit (s)",
+    "translated_label": true
+  },
+  {
+    "figure": "tcp_session",
+    "source": "1000",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "2000",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "3000",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "4000",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "5000",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "6000",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "7000",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "8000",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "9000",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "Numéro de séquence TCP",
+    "translated_label": true
+  },
+  {
+    "figure": "tcp_session",
+    "source": "S",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "SA",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "A",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "PA",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "A",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "PA",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "A",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "FA",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "A",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "FA",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "A",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "Session TCP HTTP ; acquittements et séquences conservés",
+    "translated_label": true
+  },
+  {
+    "figure": "tcp_session",
+    "source": "A → B",
+    "translated_label": false
+  },
+  {
+    "figure": "tcp_session",
+    "source": "B → A",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "2",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "4",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "6",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "8",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "10",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "Temps E1 (s)",
+    "translated_label": true
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "2",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "4",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "6",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "8",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "10",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "12",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "14",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "16",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "18",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "20",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "22",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "24",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "26",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "28",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "30",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "Indice d’intervalle temporel",
+    "translated_label": true
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "Fraction d’octets voisins différents par fenêtre de 10 ms",
+    "translated_label": true
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "0.0",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "0.2",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "0.4",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "0.6",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "0.8",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "1.0",
+    "translated_label": false
+  },
+  {
+    "figure": "timeslot_activity",
+    "source": "Fraction de changements",
+    "translated_label": true
+  },
+  {
+    "figure": "tls_records",
+    "source": "Liste de paquets TShark authentique — TLS 1.3",
+    "translated_label": true
+  },
+  {
+    "figure": "tls_records",
+    "source": "#34 1.060765 s Client Hello (SNI=lab.invalid)",
+    "translated_label": false
+  },
+  {
+    "figure": "tls_records",
+    "source": "#38 1.091484 s Server Hello, Change Cipher Spec, Application Data, Application Data, …",
+    "translated_label": false
+  },
+  {
+    "figure": "tls_records",
+    "source": "#40 1.113390 s Change Cipher Spec, Application Data",
+    "translated_label": false
+  },
+  {
+    "figure": "tls_records",
+    "source": "#42 1.118265 s Application Data, Application Data",
+    "translated_label": false
+  },
+  {
+    "figure": "tls_records",
+    "source": "#44 1.129968 s Application Data",
+    "translated_label": false
+  },
+  {
+    "figure": "tls_records",
+    "source": "#46 1.134593 s Application Data",
+    "translated_label": false
+  },
+  {
+    "figure": "tls_records",
+    "source": "#48 1.139500 s Application Data",
+    "translated_label": false
+  },
+  {
+    "figure": "tls_records",
+    "source": "#50 1.143484 s Application Data",
+    "translated_label": false
+  },
+  {
+    "figure": "tls_records",
+    "source": "Les enregistrements Application Data incluent la négociation chiffrée.",
+    "translated_label": true
+  },
+  {
+    "figure": "tls_records",
+    "source": "Le récepteur ne reçoit ni secrets TLS ni contenu applicatif déchiffré.",
+    "translated_label": true
+  },
+  {
+    "figure": "waterfall",
+    "source": "10",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "20",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "30",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "40",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "Temps (ms)",
+    "translated_label": true
+  },
+  {
+    "figure": "waterfall",
+    "source": "−4",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "−3",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "−2",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "−1",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "1",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "2",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "3",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "Fréquence (MHz)",
+    "translated_label": true
+  },
+  {
+    "figure": "waterfall",
+    "source": "IQ synthétique propre",
+    "translated_label": true
+  },
+  {
+    "figure": "waterfall",
+    "source": "10",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "20",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "30",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "40",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "Temps (ms)",
+    "translated_label": true
+  },
+  {
+    "figure": "waterfall",
+    "source": "−4",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "−3",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "−2",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "−1",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "0",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "1",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "2",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "3",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "Fréquence (MHz)",
+    "translated_label": true
+  },
+  {
+    "figure": "waterfall",
+    "source": "IQ synthétique perturbé",
+    "translated_label": true
+  },
+  {
+    "figure": "waterfall",
+    "source": "−100",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "−95",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "−90",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "−85",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "−80",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "−75",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "−70",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "−65",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "−60",
+    "translated_label": false
+  },
+  {
+    "figure": "waterfall",
+    "source": "DSP (dB / Hz)",
+    "translated_label": true
+  }
+]

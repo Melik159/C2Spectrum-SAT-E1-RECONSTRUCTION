@@ -1,0 +1,17 @@
+{
+  "verdict": "PASS",
+  "scope": "Display-array equivalence to retained private R3 voice figure data; not an independent voice campaign",
+  "original_array_archive_sha256": "6446bbb3a35a5cd72fb9d369f6ecce513690db18499ca647d01940a2e3942328",
+  "derivative_archive": "figures/r6_fr/spectrogram_conversation_01.npz",
+  "derivative_sha256": "6446bbb3a35a5cd72fb9d369f6ecce513690db18499ca647d01940a2e3942328",
+  "arrays_equal": {
+    "ab_reference": true,
+    "ab_frequency_hz": true,
+    "ab_time_seconds": true,
+    "ab_reconstructed": true,
+    "ba_reference": true,
+    "ba_frequency_hz": true,
+    "ba_time_seconds": true,
+    "ba_reconstructed": true
+  }
+}

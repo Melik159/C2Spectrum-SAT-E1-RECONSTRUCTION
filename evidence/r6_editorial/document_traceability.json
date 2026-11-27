@@ -1,0 +1,18 @@
+{
+  "brand_release": "v1.1-20261014",
+  "directive_sha256": "0700d0f794b52dd68f7d0bf21c9d87a8a6c1e7e2e8ed071e85c20760df383e2c",
+  "fonts": "Inter / Noto Sans / Arial; IBM Plex Mono / DejaVu Sans Mono",
+  "private_source_paths_included": false,
+  "brand_redistribution_decision": "APPROVED: two unchanged runtime logos and official LaTeX style; private templates and guides excluded",
+  "author_supplied_by_owner": "MELIK LEMARIEY",
+  "affiliation": null,
+  "edition": "R6 editorial closure",
+  "previous_checkpoint": "0efd31e7513a514cc5c3ebe51e886bbdb45edb0d",
+  "canonical_sources": [
+    "ARTICLE_FR.tex",
+    "ARTICLE_EN.tex"
+  ],
+  "scientific_campaigns_rerun": false,
+  "license_terms_modified": false,
+  "publication_authorized": false
+}

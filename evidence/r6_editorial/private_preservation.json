@@ -1,0 +1,7 @@
+{
+  "verdict": "PASS",
+  "private_tracked_files_checked": 1296,
+  "changed_private_files": 0,
+  "private_git_clean": true,
+  "scope": "Read-only comparison to the retained R6 private baseline; paths not disclosed"
+}

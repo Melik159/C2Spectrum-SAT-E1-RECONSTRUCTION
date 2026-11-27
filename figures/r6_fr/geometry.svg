@@ -1,0 +1,202 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xlink="http://www.w3.org/1999/xlink" width="504pt" height="230.4pt" viewBox="0 0 504 230.4" version="1.1">
+ <metadata>
+  <rdf:RDF>
+   <ns2:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <ns2:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </ns2:Agent>
+    </dc:creator>
+   </ns2:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 230.4  L 504 230.4  L 504 0  L 0 0  z " style="fill: #ffffff" />
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 34.928638 162.588984  L 264.963959 162.588984  L 264.963959 67.811016  L 34.928638 67.811016  z " style="fill: #ffffff" />
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m841e8ee739" d="M 0 3  C 0.795609 3 1.55874 2.683901 2.12132 2.12132  C 2.683901 1.55874 3 0.795609 3 0  C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132  C 1.55874 -2.683901 0.795609 -3 0 -3  C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132  C -2.683901 -1.55874 -3 -0.795609 -3 0  C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132  C -1.55874 2.683901 -0.795609 3 0 3  z " style="stroke: #080c0d" />
+    </defs>
+    <g clip-path="url(#p6a3c18fefd)">
+     <use xlink:href="#m841e8ee739" x="90.779473" y="102.984359" style="fill: #080c0d; stroke: #080c0d" />
+     <use xlink:href="#m841e8ee739" x="254.507808" y="123.816179" style="fill: #080c0d; stroke: #080c0d" />
+    </g>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m59c41e039c" d="M 0 0  L 0 3.5  " style="stroke: #000000; stroke-width: 0.8" />
+      </defs>
+      <g>
+       <use xlink:href="#m59c41e039c" x="72.861523" y="162.588984" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 8px; font-family: 'Inter'; text-anchor: middle" x="72.861523" y="177.338984" transform="rotate(-0 72.861523 177.338984)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m59c41e039c" x="115.942418" y="162.588984" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 8px; font-family: 'Inter'; text-anchor: middle" x="115.942418" y="177.338984" transform="rotate(-0 115.942418 177.338984)">10</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m59c41e039c" x="159.023313" y="162.588984" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 8px; font-family: 'Inter'; text-anchor: middle" x="159.023313" y="177.338984" transform="rotate(-0 159.023313 177.338984)">20</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m59c41e039c" x="202.104208" y="162.588984" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 8px; font-family: 'Inter'; text-anchor: middle" x="202.104208" y="177.338984" transform="rotate(-0 202.104208 177.338984)">30</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m59c41e039c" x="245.185103" y="162.588984" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 8px; font-family: 'Inter'; text-anchor: middle" x="245.185103" y="177.338984" transform="rotate(-0 245.185103 177.338984)">40</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 8.100px; font-family: 'Inter'; text-anchor: middle" x="149.946299" y="191.987422" transform="rotate(-0 149.946299 191.987422)">Coordonnée dans le plan (10³ km)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <defs>
+       <path id="mc71874dbfb" d="M 0 0  L -3.5 0  " style="stroke: #000000; stroke-width: 0.8" />
+      </defs>
+      <g>
+       <use xlink:href="#mc71874dbfb" x="34.928638" y="145.356626" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 8px; font-family: 'Inter'; text-anchor: end" x="27.928638" y="149.231626" transform="rotate(-0 27.928638 149.231626)">−5</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#mc71874dbfb" x="34.928638" y="123.816179" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 8px; font-family: 'Inter'; text-anchor: end" x="27.928638" y="127.691179" transform="rotate(-0 27.928638 127.691179)">0</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mc71874dbfb" x="34.928638" y="102.275732" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 8px; font-family: 'Inter'; text-anchor: end" x="27.928638" y="106.150732" transform="rotate(-0 27.928638 106.150732)">5</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#mc71874dbfb" x="34.928638" y="80.735284" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 8px; font-family: 'Inter'; text-anchor: end" x="27.928638" y="84.610284" transform="rotate(-0 27.928638 84.610284)">10</text>
+     </g>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 8.100px; font-family: 'Inter'; text-anchor: middle" x="11.71899" y="115.2" transform="rotate(-90 11.71899 115.2)">Coordonnée dans le plan (10³ km)</text>
+    </g>
+   </g>
+   <g id="line2d_10">
+    <path d="M 100.339108 123.816179  L 100.21655 121.223848  L 99.849969 118.654643  L 99.242635 116.131481  L 98.399967 113.676871  L 97.32948 111.31271  L 96.040725 109.060087  L 94.545198 106.939097  L 92.85624 104.96866  L 90.988917 103.166355  L 88.959888 101.548258  L 86.787251 100.128803  L 84.490389 98.920655  L 82.089791 97.934588  L 79.606871 97.179401  L 77.063779 96.661829  L 74.4832 96.38649  L 71.888154 96.35584  L 69.301792 96.570152  L 66.747185 97.027514  L 64.247121 97.723848  L 61.823902 98.65294  L 59.499146 99.806502  L 57.29359 101.174246  L 55.226909 102.743968  L 53.317539 104.501667  L 51.582513 106.431663  L 50.037308 108.516738  L 48.695708 110.738294  L 47.569681 113.076512  L 46.669273 115.510534  L 46.002515 118.018648  L 45.575355 120.578478  L 45.391603 123.167191  L 45.452899 125.761694  L 45.758696 128.338841  L 46.306266 130.875643  L 47.090725 133.349471  L 48.105074 135.738256  L 49.340265 138.02069  L 50.78528 140.176411  L 52.427227 142.186189  L 54.251461 144.032095  L 56.241707 145.697664  L 58.380211 147.168038  L 60.647898 148.430099  L 63.024537 149.472589  L 65.488927 150.28621  L 68.019086 150.863702  L 70.592442 151.199914  L 73.186039 151.291848  L 75.776742 151.138682  L 78.341439 150.741784  L 80.857252 150.104694  L 83.301738 149.233094  L 85.653092 148.134761  L 87.890337 146.819492  L 89.993517 145.29902  L 91.943869 143.586908  L 93.723995 141.69843  L 95.318016 139.650432  L 96.711712 137.461183  L 97.89265 135.150213  L 98.850296 132.738136  L 99.576107 130.246471  L 100.063608 127.697443  L 100.308451 125.113792  L 100.339108 123.816179  L 100.339108 123.816179  " clip-path="url(#p6a3c18fefd)" style="fill: none; stroke: #858b8f; stroke-width: 1.5; stroke-linecap: square" />
+   </g>
+   <g id="line2d_11">
+    <path d="M 72.861523 123.816179  L 254.507808 123.816179  " clip-path="url(#p6a3c18fefd)" style="fill: none; stroke-dasharray: 1.5,2.475; stroke-dashoffset: 0; stroke: #858b8f; stroke-width: 1.5" />
+   </g>
+   <g id="line2d_12">
+    <path d="M 90.779473 102.984359  L 254.507808 123.816179  " clip-path="url(#p6a3c18fefd)" style="fill: none; stroke: #d01f26; stroke-width: 1.5; stroke-linecap: square" />
+   </g>
+   <g id="patch_3">
+    <path d="M 34.928638 162.588984  L 34.928638 67.811016  " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="patch_4">
+    <path d="M 34.928638 162.588984  L 264.963959 162.588984  " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="patch_5">
+    <path d="M 100.565689 90.542635  Q 96.290193 95.978295 92.014696 101.413955  " style="fill: none; stroke: #000000; stroke-linecap: round" />
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.111px; font-family: 'Inter'; text-anchor: start" x="77.169612" y="85.043374" transform="rotate(-0 77.169612 85.043374)">Site fictif : Paris</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 209.315999 98.564067  Q 231.038905 110.702312 252.761811 122.840557  " style="fill: none; stroke: #000000; stroke-linecap: round" />
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'Inter'; text-anchor: start" x="176.255671" y="93.659553" transform="rotate(-0 176.255671 93.659553)">GEO 10° E</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10px; font-family: 'Inter'; text-anchor: middle" x="149.946299" y="61.811016" transform="rotate(-0 149.946299 61.811016)">Plan Terre–site–satellite</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Inter'; text-anchor: start" x="277.865499" y="32.172178" transform="rotate(-0 277.865499 32.172178)">Géométrie calculée</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.289px; font-family: 'Inter'; text-anchor: start" x="277.865499" y="70.320096" transform="rotate(-0 277.865499 70.320096)">Distance oblique 38 311,245 km</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.714px; font-family: 'Inter'; text-anchor: start" x="277.865499" y="97.248038" transform="rotate(-0 277.865499 97.248038)">Azimut             169,890°</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7.457px; font-family: 'Inter'; text-anchor: start" x="277.865499" y="124.175981" transform="rotate(-0 277.865499 124.175981)">Élévation           33,449°</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 7.784px; font-family: 'Inter'; text-anchor: start" x="277.865499" y="151.103923" transform="rotate(-0 277.865499 151.103923)">Délai deux trajets 255,585 ms</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.372px; font-family: 'Inter'; text-anchor: start" x="277.865499" y="178.031866" transform="rotate(-0 277.865499 178.031866)">Terre sphérique ; orbite GEO idéale</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.449px; font-family: 'Inter'; text-anchor: start" x="277.865499" y="204.959808" transform="rotate(-0 277.865499 204.959808)">Sans mesure RF ni affectation de faisceau</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6a3c18fefd">
+   <rect x="34.928638" y="67.811016" width="230.035321" height="94.777969" />
+  </clipPath>
+ </defs>
+</svg>

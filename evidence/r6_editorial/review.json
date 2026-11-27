@@ -1,0 +1,61 @@
+{
+  "edition": "R6 editorial closure",
+  "base_checkpoint": "0efd31e7513a514cc5c3ebe51e886bbdb45edb0d",
+  "EDITORIAL_QUALIFICATION": "PASS",
+  "SCIENTIFIC_QUALIFICATION": "PARTIAL",
+  "GUI_QUALIFICATION": "PASS (inherited R6 evidence; GUI unchanged)",
+  "LINUX_QUALIFICATION": "PASS (inherited R6 clean-install evidence; runtime unchanged)",
+  "WINDOWS_WSL2_QUALIFICATION": "NOT_TESTED",
+  "PUBLIC_RELEASE_READINESS": "PARTIAL",
+  "changes_fr": [
+    "Auteur confirmé dans les annexes ; aucune affiliation inventée.",
+    "Commande ./start_gui.sh voice composée avec son espace.",
+    "32 figures françaises, avec conservation des extraits protocolaires littéraux.",
+    "Placement des figures assoupli ; titres neutres d’édition scientifique.",
+    "PDF, TeX et ODT actualisés ; licence proposée livrée séparément sans modification."
+  ],
+  "changes_en": [
+    "Author confirmed in appendices; no invented affiliation.",
+    "Voice command rendered with its separating space.",
+    "32 French figure editions; literal protocol excerpts preserved.",
+    "Relaxed float barriers and neutral scientific-edition titles.",
+    "Updated PDF, TeX and ODT; proposed license supplied separately and unchanged."
+  ],
+  "article_pages": {
+    "FR": 29,
+    "EN": 28
+  },
+  "office_pages": {
+    "FR": 38,
+    "EN": 38
+  },
+  "historical_tests": {
+    "passed": 115,
+    "historical": 76,
+    "additional": 39,
+    "receipt": "evidence/r6/tests_release_integrity_summary.json",
+    "rerun_in_editorial_job": false
+  },
+  "scientific_campaigns_rerun": false,
+  "license_sha256": "3bf8cddb96f02f8203f4a7b80d9d6a8f64b5ae1680b9e8a834434407f9adc5de",
+  "license_status": "Exact proposed terms await owner review; no final new license granted",
+  "publication": {
+    "remote_created": false,
+    "push": false,
+    "external_publication": false
+  },
+  "limits": [
+    "Scientific PARTIAL and Windows NOT_TESTED are unchanged.",
+    "ODT remains an editable derivative with its own pagination and split tables.",
+    "No claim of legal certification or journal acceptance."
+  ],
+  "evidence": [
+    "document_metrics.json",
+    "visual_review.json",
+    "figure_translations.json",
+    "voice_array_comparison.json",
+    "editorial_checks.json",
+    "private_preservation.json",
+    "privacy_scan.json"
+  ]
+}

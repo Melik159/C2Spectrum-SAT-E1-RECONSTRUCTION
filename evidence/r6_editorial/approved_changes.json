@@ -1,0 +1,19 @@
+{
+  "scope": "Reviewed editorial modifications to previous payload; new figures and receipts are listed in the final release allowlist",
+  "modified_previous_members": [
+    "ARTICLE_EN.odt",
+    "ARTICLE_EN.pdf",
+    "ARTICLE_EN.tex",
+    "ARTICLE_FR.odt",
+    "ARTICLE_FR.pdf",
+    "ARTICLE_FR.tex",
+    "CHANGELOG.md",
+    "DOCUMENT_BUILD.md",
+    "appendices/r4/EN.tex",
+    "appendices/r4/FR.tex",
+    "article/r4/preamble.tex",
+    "SOURCE_PROVENANCE.csv",
+    "LICENSE_SCOPE.csv",
+    "evidence/r6/release_allowlist.json"
+  ]
+}

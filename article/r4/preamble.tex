@@ -3,7 +3,7 @@
 \usepackage{amsmath,amssymb,array,longtable,microtype,siunitx}
 \usepackage{caption,subcaption,xurl,needspace}
 \usepackage[numbers,sort&compress]{natbib}
-\usepackage[section]{placeins}
+\usepackage{placeins}
 \graphicspath{{article/r4/assets/}{figures/r4/}}
 \setlength{\headheight}{44pt}
 \setlength{\emergencystretch}{2em}
@@ -14,6 +14,7 @@
 \titleformat{\subsection}{\normalsize\bfseries\color{cgraphite}}{\thesubsection}{.6em}{}
 \newcommand{\Figure}[2]{\begin{figure}[htbp]\centering\includegraphics[width=.98\linewidth]{#1.pdf}\caption{#2}\label{fig:#1}\end{figure}}
 \newcommand{\SourcePath}[1]{{\small\path{#1}}}
+\newcommand{\Command}[1]{{\small\texttt{#1}}}
 \renewcommand{\bibsection}{\section{\refname}}
 \renewcommand{\cstwodocid}{SAT--E1 / R6 / \Edition}
 \renewcommand{\cstwodoctype}{SCIENTIFIC MANUSCRIPT / \Edition}

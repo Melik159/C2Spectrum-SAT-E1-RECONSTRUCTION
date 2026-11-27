@@ -1,13 +1,16 @@
 \documentclass[10pt,a4paper]{article}
 \newcommand{\Edition}{FR}
 \input{article/r4/preamble}
+\graphicspath{{article/r4/assets/}{figures/r6_fr/}{figures/r4/}}
 \usepackage[french]{babel}
 \frenchsetup{SmallCapsFigTabCaptions=false}
+\addto\captionsfrench{\renewcommand{\tablename}{Tableau}}
+\renewcommand{\cstwodoctype}{ARTICLE SCIENTIFIQUE / FR}
 \sisetup{locale=FR}
 \input{article/r4/tables_FR}
 \title{Des échantillons IQ synthétiques à la couche applicative :\\reconstruction contrôlée d'une liaison satellitaire E1 multiservice}
 \author{MELIK LEMARIEY}
-\date{Candidat scientifique R6 \textendash{} 27 novembre 2026}
+\date{R6 — édition scientifique \textendash{} 27 novembre 2026}
 \hypersetup{pdftitle={Des échantillons IQ synthétiques à la couche applicative : reconstruction contrôlée d’une liaison E1 multiservice satellitaire},pdfauthor={MELIK LEMARIEY},pdflang={fr-FR}}
 \begin{document}
 \maketitle\thispagestyle{fancy}
@@ -240,7 +243,7 @@ CIC & Sens & Échantillons A-law & Erreurs de bits & SHA-256 identique\\\midrule
 8 & BA & 282698 & 0 & oui\\
 \bottomrule\end{tabular}
 \caption{Intégrité des seize voies vocales synthétiques. Les valeurs proviennent du fichier CSV conservé ; l’égalité A-law n’est pas une mesure de qualité perceptuelle.}\label{tab:voice_integrity}\end{table}
-\begin{figure}[htbp]\centering\includegraphics[width=.98\linewidth]{artifacts/r3_voice_extension/figures/spectrogram_conversation_01.pdf}
+\begin{figure}[htbp]\centering\includegraphics[width=.98\linewidth]{figures/r6_fr/spectrogram_conversation_01.pdf}
 \caption{Conversation française synthétique, CIC 1 : spectrogrammes des deux sens, référence A-law décodée et reconstruction. Figure calculée sur les WAV conservés, distincte des tonalités des campagnes R3. Aucune évaluation perceptuelle humaine n’est inférée.}\label{fig:voice_conversation}\end{figure}
 L’interface R6 est un outil local de consultation, de rejeu et d’expérimentation. La consultation lit les résultats conservés ; le rejeu déplace un curseur dans leurs chronologies ; seule une commande de simulation relance le moteur isolé. Les axes et légendes sont bilingues, et chaque corpus conserve sa provenance. Les lecteurs audio natifs restent indépendants du curseur global ; la stéréo synchronise seulement les deux interlocuteurs au sein du même fichier. L’identification TLS ne donne accès à aucun secret.
 
@@ -263,6 +266,7 @@ La méthode illustrée associe des techniques physiques connues aux contrôles d
 
 \bibliographystyle{unsrtnat}\bibliography{references}
 \label{LastMainPage}
-\clearpage\appendix
+\clearpage\FloatBarrier
+\appendix
 \input{appendices/r4/FR}
 \end{document}

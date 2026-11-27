@@ -1,0 +1,37 @@
+{
+  "verdict": "PASS",
+  "scope": "Editorial changes, previous payload preservation and PDF text checks only",
+  "previous_member_hashes_checked": 819,
+  "preserved_members": 805,
+  "changed_members": [
+    "ARTICLE_EN.odt",
+    "ARTICLE_EN.pdf",
+    "ARTICLE_EN.tex",
+    "ARTICLE_FR.odt",
+    "ARTICLE_FR.pdf",
+    "ARTICLE_FR.tex",
+    "CHANGELOG.md",
+    "DOCUMENT_BUILD.md",
+    "LICENSE_SCOPE.csv",
+    "SOURCE_PROVENANCE.csv",
+    "appendices/r4/EN.tex",
+    "appendices/r4/FR.tex",
+    "article/r4/preamble.tex",
+    "evidence/r6/release_allowlist.json"
+  ],
+  "r4_plot_geometry_checks": 31,
+  "documents": [
+    {
+      "language": "FR",
+      "sha256": "abd1fb4ff5f35b85f57a93f4cea36626edeb1d6e5fc4a3665a791b1f1870cc33",
+      "editorial_text_checks": "PASS"
+    },
+    {
+      "language": "EN",
+      "sha256": "ceded5dd6319e5a3fbe0026cbdf6d0aaeaf676f8afdf599121d30fee9a5a2a56",
+      "editorial_text_checks": "PASS"
+    }
+  ],
+  "scientific_campaigns_run": 0,
+  "historical_test_suite_rerun": false
+}

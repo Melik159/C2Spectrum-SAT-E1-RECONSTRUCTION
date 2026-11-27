@@ -1,0 +1,174 @@
+Useful Eb/N₀ (dB)	Eb/N₀ utile (dB)
+Exact recovered fraction	Fraction restituée exactement
+E1 frames	Trames E1
+IP PDUs	PDU IP
+TLS transport PDUs	PDU du transport TLS
+No FEC	Sans FEC
+Conv.	Conv.
+RS + conv. + interl.	RS + conv. + entrel.
+TLS ciphertext	TLS chiffré
+Profile B	Profil B
+CHANNEL	CANAL
+AWGN + offsets	AWGN + décalages
+ISOLATED RX	RX ISOLÉ
+IQ → soft bits	IQ → métriques
+Protocol recovery	Restitution protocolaire
+EVALUATOR: compare with preserved truth	ÉVALUATEUR : comparaison à la référence
+Truth → evaluator only	Référence → évaluateur seul
+TRANSMITTER — all traffic is synthetic	ÉMETTEUR — trafic entièrement synthétique
+Bit error fraction	Fraction de bits erronés
+Post-RS zero observed at 6 / 8 dB	Zéro observé après RS à 6 / 8 dB
+(omitted on logarithmic axis)	(omis sur l’axe logarithmique)
+576 trials; 96 per point	576 essais ; 96 par point
+Before FEC	Avant FEC
+After Viterbi	Après Viterbi
+After RS (zero-fill distance)	Après RS (effacements à zéro)
+Uncoded QPSK theory	QPSK sans codage : théorie
+Ratio	Rapport
+Perfect carrier and symbol timing	Porteuse et rythme symbole parfaits
+RMS EVM	EVM quadratique
+EVM theory	EVM théorique
+SER theory	SER théorique
+UNKNOWN	INCONNU
+Prediction	Prédiction
+Truth (evaluator)	Référence (évaluateur)
+Frozen 40-case catalogue	Catalogue figé de 40 cas
+Reproduced failure index	Indice de l’échec reproduit
+Eighth angular moment	Moment angulaire d’ordre 8
+All seven failures at 14 dB	Les sept échecs à 14 dB
+Frozen cutoff .55	Seuil figé 0,55
+Post-hoc candidate .52	Candidat post hoc 0,52
+Mapped reference	Référence après mapping
+Matched filter; no sync	Filtre adapté ; sans synchro
+Recovered symbols	Symboles restitués
+Useful Eb/N₀ = 4 dB	Eb/N₀ utile = 4 dB
+Useful Eb/N₀ = 8 dB	Eb/N₀ utile = 8 dB
+Reserved	Réserve
+Fill	Bourrage
+One E1 frame = 32 octets = 256 bits = 125 µs	Une trame E1 = 32 octets = 256 bits = 125 µs
+TS0: alternating FAS / NFAS, CRC-4 multiframe	TS0 : alternance FAS / NFAS, multitrame CRC-4
+Bit position in E1 frame	Position du bit dans la trame E1
+Entropy (bit)	Entropie (bit)
+All 80 000 frames	Les 80 000 trames
+Even / FAS	Paires / FAS
+Odd / NFAS	Impaires / NFAS
+Timeslot	Intervalle temporel
+Mean bit entropy	Entropie binaire moyenne
+Time / symbol period	Temps / période symbole
+In-phase amplitude	Amplitude en phase
+Clean matched eye	Œil filtré, canal propre
+Recovered matched eye	Œil filtré après récupération
+TS0 bit (MSB first)	Bit TS0 (poids fort d’abord)
+Frame from 800	Trame depuis l’indice 800
+TS0 over two 16-frame multiframes	TS0 sur deux multitrames de 16 trames
+Even frames: FAS 0011011 in bits 2–8	Trames paires : FAS 0011011, bits 2–8
+Odd frames: NFAS bit 2 = 1	Trames impaires : NFAS, bit 2 = 1
+Even-frame bit 1: CRC-4 C₁ … C₄	Bit 1 pair : CRC-4 C₁ … C₄
+Odd bit 1: multiframe alignment / E bits	Bit 1 impair : alignement multitrame / E
+16 frames = 2 ms; 2 sub-multiframes	16 trames = 2 ms ; 2 sous-multitrames
+CRC in sub-multiframe n protects n−1	CRC de la sous-multitrame n protège n−1
+E1 payload	Charge E1
+12 000 B	12 000 octets
+Header + PN	En-tête + PN
+12 032 B	12 032 octets
+13 056 B	13 056 octets
+Interleaver flush	Vidage entrelaceur
+15 300 B	15 300 octets
+K=7 + puncture	K=7 + poinçonnage
+QPSK + pilot	QPSK + pilote
+81 732 symbols	81 732 symboles
+In-plane coordinate (10³ km)	Coordonnée dans le plan (10³ km)
+Paris model site	Site fictif : Paris
+Earth–site–satellite plane	Plan Terre–site–satellite
+Calculated geometry	Géométrie calculée
+Slant range   38,311.245 km	Distance oblique 38 311,245 km
+Azimuth       169.890°	Azimut             169,890°
+Elevation     33.449°	Élévation           33,449°
+Two-leg delay 255.585 ms	Délai deux trajets 255,585 ms
+Spherical Earth; ideal GEO orbit	Terre sphérique ; orbite GEO idéale
+No RF observation / no beam assignment	Sans mesure RF ni affectation de faisceau
+Recovered HTTP response — literal reconstructed bytes	Réponse HTTP restituée — octets littéraux reconstruits
+Body: 41 bytes; SHA-256	Corps : 41 octets ; SHA-256
+Injected nonzero byte-XOR burst length	Longueur de rafale XOR d’octets non nuls
+Mean failed RS words / 64	Mots RS en échec en moyenne / 64
+Without interleaving	Sans entrelacement
+With I=12, M=17	Avec I=12, M=17
+Reconstructed E1 time (s)	Temps E1 reconstruit (s)
+CIC 1: established call	CIC 1 : appel établi
+E1 time (s)	Temps E1 (s)
+Active PCM fraction + lane offset	Fraction PCM active + décalage de voie
+Measured PCM occupancy	Occupation PCM mesurée
+assumed	hypothèse
+Free-space	espace libre
+loss	pertes
+Other loss	Autres pertes
+model	modèle
+Cumulative decibel budget	Bilan cumulé en décibels
+Authentic TShark excerpt — reconstructed SS7 frame 1	Extrait TShark authentique — trame SS7 reconstruite 1
+Frequency (Hz)	Fréquence (Hz)
+TS1: Original A-law decoded	TS1 : référence A-law décodée
+TS2: Original A-law decoded	TS2 : référence A-law décodée
+TS1: Reconstructed A-law decoded	TS1 : reconstruction A-law décodée
+TS2: Reconstructed A-law decoded	TS2 : reconstruction A-law décodée
+PSD (dB FS / Hz)	DSP (dB FS / Hz)
+Synthetic duration (s)	Durée synthétique (s)
+Wall time / signal time	Temps de calcul / durée du signal
+Receiver peak RSS (MiB)	RSS maximal du récepteur (Mio)
+Bit position	Position du bit
+Row	Ligne
+Fold P = 256 bits	Repliement P = 256 bits
+Fold P = 259 bits	Repliement P = 259 bits
+Transport Framed	Transport tramé
+Scrambled	Embrouillé
+Rs Coded	Codé RS
+Interleaved	Entrelacé
+Punctured	Poinçonné
+Payload	Charge utile
+Coded-bit display column	Colonne des bits codés affichés
+Display row	Ligne affichée
+Hard decisions after synchronization	Décisions dures après synchronisation
+Relative reliability |metric| (not calibrated LLR)	Fiabilité relative |métrique| (LLR non étalonné)
+Decision errors against encoded reference (evaluator only)	Erreurs face à la référence codée (évaluateur seul)
+RRC coefficient	Coefficient RRC
+49 taps; unit energy	49 coefficients ; énergie unité
+Baseband frequency (MHz)	Fréquence en bande de base (MHz)
+Relative response (dB)	Réponse relative (dB)
+Roll-off 0.35	Roll-off 0,35
+RS symbol index (0–203)	Indice du symbole RS (0–203)
+Codeword index	Indice du mot de code
+0 corrected symbols	0 symbole corrigé
+Full IQ diagnostic: 12 dB / 64 words	Diagnostic IQ complet : 12 dB / 64 mots
+2 corrected symbols	2 symboles corrigés
+Symbol-domain replay: 6 dB / 8 words	Rejeu au rythme symbole : 6 dB / 8 mots
+A / MAP origin	A / origine MAP
+B / MAP peer	B / entité MAP
+Frequency (MHz)	Fréquence (MHz)
+PSD (dB / Hz, normalized IQ)	DSP (dB / Hz, IQ normalisé)
+Hann periodogram: 65 536 samples	Périodogramme de Hann : 65 536 échantillons
+Clean	Propre
+Impaired	Perturbé
+Welch: 2 048 samples / 50% overlap	Welch : 2 048 échantillons / recouvrement 50 %
+Symbol time (ms)	Temps symbole (ms)
+Frequency error (Hz)	Erreur de fréquence (Hz)
+Estimate minus injected 5 kHz	Estimation moins les 5 kHz injectés
+Tracker phase (rad)	Phase de poursuite (rad)
+Estimated correction phase	Phase de correction estimée
+Matched-filter sample index	Indice d’échantillon du filtre adapté
+Pilot correlation magnitude	Module de corrélation au pilote
+Four fractional phases	Quatre phases fractionnaires
+Fraction	Fraction
+Decision-directed phase error (rad)	Erreur de phase dirigée par décisions (rad)
+Symbol count	Nombre de symboles
+Error detector distribution	Distribution du détecteur d’erreur
+TCP sequence number	Numéro de séquence TCP
+HTTP TCP session; ACKs and sequence values preserved	Session TCP HTTP ; acquittements et séquences conservés
+Timeslot index	Indice d’intervalle temporel
+Fraction of adjacent octets changing in each 10 ms window	Fraction d’octets voisins différents par fenêtre de 10 ms
+Change fraction	Fraction de changements
+Authentic TShark packet-list excerpt — TLS 1.3	Liste de paquets TShark authentique — TLS 1.3
+Outer Application Data records also cover encrypted handshake messages.	Les enregistrements Application Data incluent la négociation chiffrée.
+No TLS traffic secrets or decrypted application content are supplied to the receiver.	Le récepteur ne reçoit ni secrets TLS ni contenu applicatif déchiffré.
+Time (ms)	Temps (ms)
+Clean synthetic IQ	IQ synthétique propre
+Impaired synthetic IQ	IQ synthétique perturbé
+PSD (dB / Hz)	DSP (dB / Hz)

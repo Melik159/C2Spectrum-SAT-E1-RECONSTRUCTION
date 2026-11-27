@@ -396,6 +396,19 @@ evidence/r6/vendor_privacy.json,Documentation/data rights reviewed by owner; no 
 evidence/r6/vendor_privacy_initial.json,Documentation/data rights reviewed by owner; no inferred blanket open-content grant
 evidence/r6/voice_reexecution.json,Documentation/data rights reviewed by owner; no inferred blanket open-content grant
 evidence/r6/wheel_privacy.json,Documentation/data rights reviewed by owner; no inferred blanket open-content grant
+evidence/r6_editorial/PREVIOUS_MANIFEST_SHA256.txt,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+evidence/r6_editorial/approved_changes.json,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+evidence/r6_editorial/document_metrics.json,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+evidence/r6_editorial/document_traceability.json,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+evidence/r6_editorial/editorial_checks.json,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+evidence/r6_editorial/figure_label_inventory.json,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+evidence/r6_editorial/figure_translations.json,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+evidence/r6_editorial/new_members.json,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+evidence/r6_editorial/privacy_scan.json,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+evidence/r6_editorial/private_preservation.json,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+evidence/r6_editorial/review.json,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+evidence/r6_editorial/visual_review.json,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+evidence/r6_editorial/voice_array_comparison.json,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
 figures/r4/ablation.npz,Documentation/data rights reviewed by owner; no inferred blanket open-content grant
 figures/r4/ablation.pdf,Documentation/data rights reviewed by owner; no inferred blanket open-content grant
 figures/r4/ablation.svg,Documentation/data rights reviewed by owner; no inferred blanket open-content grant
@@ -489,6 +502,72 @@ figures/r4/tls_records.svg,Documentation/data rights reviewed by owner; no infer
 figures/r4/waterfall.npz,Documentation/data rights reviewed by owner; no inferred blanket open-content grant
 figures/r4/waterfall.pdf,Documentation/data rights reviewed by owner; no inferred blanket open-content grant
 figures/r4/waterfall.svg,Documentation/data rights reviewed by owner; no inferred blanket open-content grant
+figures/r6_fr/ablation.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/ablation.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/architecture.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/architecture.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/ber_evm.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/ber_evm.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/classifier_limits.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/classifier_limits.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/constellations.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/constellations.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/cross_layer.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/cross_layer.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/e1_layout.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/e1_layout.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/entropy.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/entropy.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/eye.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/eye.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/fas_crc.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/fas_crc.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/fec_chain.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/fec_chain.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/geometry.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/geometry.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/http_recovery.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/http_recovery.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/interleaver.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/interleaver.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/isup_pcm.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/isup_pcm.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/link_budget.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/link_budget.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/mtp_stack.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/mtp_stack.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/pcm_spectrograms.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/pcm_spectrograms.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/performance.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/performance.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/raster_period.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/raster_period.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/raster_stages.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/raster_stages.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/reliability.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/reliability.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/rrc.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/rrc.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/rs_corrections.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/rs_corrections.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/sms_flow.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/sms_flow.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/spectrogram_conversation_01.npz,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/spectrogram_conversation_01.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/spectrogram_conversation_01.png,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/spectrogram_conversation_01.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/spectrum.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/spectrum.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/synchronization.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/synchronization.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/tcp_session.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/tcp_session.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/timeslot_activity.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/timeslot_activity.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/tls_records.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/tls_records.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/waterfall.pdf,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+figures/r6_fr/waterfall.svg,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
 gui/app.py,Historical MIT original code
 gui/assets/logo-black.svg,C2Spectrum reserved brand rights; approved unchanged inclusion
 gui/assets/logo-white.svg,C2Spectrum reserved brand rights; approved unchanged inclusion
@@ -711,6 +790,9 @@ tests/test_validation.py,Historical MIT original code
 tests_gui/test_distribution.py,New R6 contribution; proposed proprietary source-available terms pending finalization
 tests_gui/test_jobs.py,Historical MIT original code
 tests_gui/test_unit.py,Historical MIT original code
+tools/editorial/figures_fr.py,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+tools/editorial/labels_fr.tsv,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
+tools/editorial/verify.py,R6 editorial contribution; proposed proprietary terms pending finalization; original scientific/third-party rights unchanged
 tools/isolate.py,Historical MIT base preserved; eligible R6 additions proposed proprietary terms
 tools/r2_monte_carlo.py,Historical MIT original code
 tools/r4/views.py,Historical MIT original code
