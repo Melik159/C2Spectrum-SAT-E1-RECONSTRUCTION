@@ -1,0 +1,1471 @@
+{
+  "ss7": [
+    {
+      "mtp2": {
+        "li": 1
+      },
+      "unparsed": true,
+      "time": 0.000125,
+      "direction": "ab",
+      "frame": 1,
+      "bytes": 4
+    },
+    {
+      "mtp2": {
+        "li": 1
+      },
+      "unparsed": true,
+      "time": 0.000125,
+      "direction": "ba",
+      "frame": 2,
+      "bytes": 4
+    },
+    {
+      "mtp2": {
+        "li": 1
+      },
+      "unparsed": true,
+      "time": 0.001375,
+      "direction": "ab",
+      "frame": 3,
+      "bytes": 4
+    },
+    {
+      "mtp2": {
+        "li": 1
+      },
+      "unparsed": true,
+      "time": 0.001375,
+      "direction": "ba",
+      "frame": 4,
+      "bytes": 4
+    },
+    {
+      "mtp2": {
+        "li": 0
+      },
+      "unparsed": true,
+      "time": 0.002625,
+      "direction": "ab",
+      "frame": 5,
+      "bytes": 3
+    },
+    {
+      "mtp2": {
+        "li": 0
+      },
+      "unparsed": true,
+      "time": 0.002625,
+      "direction": "ba",
+      "frame": 6,
+      "bytes": 3
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 0,
+        "fib": 1,
+        "li": 20
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 1
+      },
+      "isup": {
+        "cic": 1,
+        "timeslot": 1,
+        "type": 1,
+        "message": "IAM"
+      },
+      "time": 0.020125,
+      "direction": "ab",
+      "frame": 7,
+      "bytes": 23
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 2,
+        "fib": 1,
+        "li": 20
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 2
+      },
+      "isup": {
+        "cic": 2,
+        "timeslot": 2,
+        "type": 1,
+        "message": "IAM"
+      },
+      "time": 0.02375,
+      "direction": "ab",
+      "frame": 8,
+      "bytes": 23
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 4,
+        "fib": 1,
+        "li": 20
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 3
+      },
+      "isup": {
+        "cic": 3,
+        "timeslot": 3,
+        "type": 1,
+        "message": "IAM"
+      },
+      "time": 0.027375,
+      "direction": "ab",
+      "frame": 9,
+      "bytes": 23
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 6,
+        "fib": 1,
+        "li": 20
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 4
+      },
+      "isup": {
+        "cic": 4,
+        "timeslot": 4,
+        "type": 1,
+        "message": "IAM"
+      },
+      "time": 0.031,
+      "direction": "ab",
+      "frame": 10,
+      "bytes": 23
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 0,
+        "fib": 1,
+        "li": 11
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 1
+      },
+      "isup": {
+        "cic": 1,
+        "timeslot": 1,
+        "type": 6,
+        "message": "ACM"
+      },
+      "time": 0.040125,
+      "direction": "ba",
+      "frame": 11,
+      "bytes": 14
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 3,
+        "fib": 1,
+        "li": 11
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 2
+      },
+      "isup": {
+        "cic": 2,
+        "timeslot": 2,
+        "type": 6,
+        "message": "ACM"
+      },
+      "time": 0.042625,
+      "direction": "ba",
+      "frame": 12,
+      "bytes": 14
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 6,
+        "fib": 1,
+        "li": 11
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 3
+      },
+      "isup": {
+        "cic": 3,
+        "timeslot": 3,
+        "type": 6,
+        "message": "ACM"
+      },
+      "time": 0.045125,
+      "direction": "ba",
+      "frame": 13,
+      "bytes": 14
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 1,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 1
+      },
+      "isup": {
+        "cic": 1,
+        "timeslot": 1,
+        "type": 9,
+        "message": "ANM"
+      },
+      "time": 0.060125,
+      "direction": "ba",
+      "frame": 14,
+      "bytes": 12
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 4,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 2
+      },
+      "isup": {
+        "cic": 2,
+        "timeslot": 2,
+        "type": 9,
+        "message": "ANM"
+      },
+      "time": 0.062375,
+      "direction": "ba",
+      "frame": 15,
+      "bytes": 12
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 8,
+        "fib": 1,
+        "li": 63
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 3,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 0
+      },
+      "sccp": {
+        "called": "43020008",
+        "calling": "43010008",
+        "protocol_class": 0
+      },
+      "tcap": {
+        "message": "BEGIN",
+        "transaction_id": 1,
+        "component": "INVOKE",
+        "invoke_id": 1,
+        "operation_code": 46
+      },
+      "sms": {
+        "text": "Synthetic SMS",
+        "encoding": "GSM7",
+        "concat": null,
+        "destination": "0002"
+      },
+      "time": 0.120125,
+      "direction": "ab",
+      "frame": 16,
+      "bytes": 105
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 9,
+        "fib": 1,
+        "li": 43
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 3,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 0
+      },
+      "sccp": {
+        "called": "43010008",
+        "calling": "43020008",
+        "protocol_class": 0
+      },
+      "tcap": {
+        "message": "END",
+        "transaction_id": 1,
+        "component": "RETURN_RESULT",
+        "invoke_id": 1,
+        "operation_code": 46
+      },
+      "time": 0.135125,
+      "direction": "ba",
+      "frame": 17,
+      "bytes": 46
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 9,
+        "fib": 1,
+        "li": 63
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 3,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 0
+      },
+      "sccp": {
+        "called": "43020008",
+        "calling": "43010008",
+        "protocol_class": 0
+      },
+      "tcap": {
+        "message": "BEGIN",
+        "transaction_id": 2,
+        "component": "INVOKE",
+        "invoke_id": 1,
+        "operation_code": 46
+      },
+      "sms": {
+        "text": "Essai Ω",
+        "encoding": "UCS-2",
+        "concat": null,
+        "destination": "0002"
+      },
+      "time": 0.138125,
+      "direction": "ab",
+      "frame": 18,
+      "bytes": 107
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 10,
+        "fib": 1,
+        "li": 43
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 3,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 0
+      },
+      "sccp": {
+        "called": "43010008",
+        "calling": "43020008",
+        "protocol_class": 0
+      },
+      "tcap": {
+        "message": "END",
+        "transaction_id": 2,
+        "component": "RETURN_RESULT",
+        "invoke_id": 1,
+        "operation_code": 46
+      },
+      "time": 0.153125,
+      "direction": "ba",
+      "frame": 19,
+      "bytes": 46
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 10,
+        "fib": 1,
+        "li": 63
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 3,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 0
+      },
+      "sccp": {
+        "called": "43020008",
+        "calling": "43010008",
+        "protocol_class": 0
+      },
+      "tcap": {
+        "message": "BEGIN",
+        "transaction_id": 3,
+        "component": "INVOKE",
+        "invoke_id": 1,
+        "operation_code": 46
+      },
+      "sms": {
+        "text": "Message long A",
+        "encoding": "UCS-2",
+        "concat": {
+          "reference": 7,
+          "total": 2,
+          "part": 1
+        },
+        "destination": "0002"
+      },
+      "time": 0.156125,
+      "direction": "ab",
+      "frame": 20,
+      "bytes": 127
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 11,
+        "fib": 1,
+        "li": 43
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 3,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 0
+      },
+      "sccp": {
+        "called": "43010008",
+        "calling": "43020008",
+        "protocol_class": 0
+      },
+      "tcap": {
+        "message": "END",
+        "transaction_id": 3,
+        "component": "RETURN_RESULT",
+        "invoke_id": 1,
+        "operation_code": 46
+      },
+      "time": 0.171125,
+      "direction": "ba",
+      "frame": 21,
+      "bytes": 46
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 11,
+        "fib": 1,
+        "li": 63
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 3,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 0
+      },
+      "sccp": {
+        "called": "43020008",
+        "calling": "43010008",
+        "protocol_class": 0
+      },
+      "tcap": {
+        "message": "BEGIN",
+        "transaction_id": 4,
+        "component": "INVOKE",
+        "invoke_id": 1,
+        "operation_code": 46
+      },
+      "sms": {
+        "text": "Message long B",
+        "encoding": "UCS-2",
+        "concat": {
+          "reference": 7,
+          "total": 2,
+          "part": 2
+        },
+        "destination": "0002"
+      },
+      "time": 0.174125,
+      "direction": "ab",
+      "frame": 22,
+      "bytes": 127
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 12,
+        "fib": 1,
+        "li": 43
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 3,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 0
+      },
+      "sccp": {
+        "called": "43010008",
+        "calling": "43020008",
+        "protocol_class": 0
+      },
+      "tcap": {
+        "message": "END",
+        "transaction_id": 4,
+        "component": "RETURN_RESULT",
+        "invoke_id": 1,
+        "operation_code": 46
+      },
+      "time": 0.189125,
+      "direction": "ba",
+      "frame": 23,
+      "bytes": 46
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 1,
+        "fib": 1,
+        "li": 13
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 1
+      },
+      "isup": {
+        "cic": 1,
+        "timeslot": 1,
+        "type": 12,
+        "message": "REL"
+      },
+      "time": 0.200125,
+      "direction": "ab",
+      "frame": 24,
+      "bytes": 16
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 3,
+        "fib": 1,
+        "li": 13
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 2
+      },
+      "isup": {
+        "cic": 2,
+        "timeslot": 2,
+        "type": 12,
+        "message": "REL"
+      },
+      "time": 0.202875,
+      "direction": "ab",
+      "frame": 25,
+      "bytes": 16
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 5,
+        "fib": 1,
+        "li": 13
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 3
+      },
+      "isup": {
+        "cic": 3,
+        "timeslot": 3,
+        "type": 12,
+        "message": "REL"
+      },
+      "time": 0.205625,
+      "direction": "ab",
+      "frame": 26,
+      "bytes": 16
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 7,
+        "fib": 1,
+        "li": 13
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 4
+      },
+      "isup": {
+        "cic": 4,
+        "timeslot": 4,
+        "type": 12,
+        "message": "REL"
+      },
+      "time": 0.208375,
+      "direction": "ab",
+      "frame": 27,
+      "bytes": 16
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 2,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 1
+      },
+      "isup": {
+        "cic": 1,
+        "timeslot": 1,
+        "type": 16,
+        "message": "RLC"
+      },
+      "time": 0.220125,
+      "direction": "ba",
+      "frame": 28,
+      "bytes": 12
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 5,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 2
+      },
+      "isup": {
+        "cic": 2,
+        "timeslot": 2,
+        "type": 16,
+        "message": "RLC"
+      },
+      "time": 0.222375,
+      "direction": "ba",
+      "frame": 29,
+      "bytes": 12
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 7,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 3
+      },
+      "isup": {
+        "cic": 3,
+        "timeslot": 3,
+        "type": 16,
+        "message": "RLC"
+      },
+      "time": 0.224625,
+      "direction": "ba",
+      "frame": 30,
+      "bytes": 12
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 8,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 4
+      },
+      "isup": {
+        "cic": 4,
+        "timeslot": 4,
+        "type": 16,
+        "message": "RLC"
+      },
+      "time": 0.226875,
+      "direction": "ba",
+      "frame": 31,
+      "bytes": 12
+    }
+  ],
+  "ip": [
+    {
+      "time": 0.005015625,
+      "direction": "ab",
+      "frame": 1,
+      "bytes": 31,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "IPv4"
+    },
+    {
+      "time": 0.0066875,
+      "direction": "ba",
+      "frame": 2,
+      "bytes": 31,
+      "source": "192.0.2.2",
+      "destination": "192.0.2.1",
+      "protocol": "IPv4"
+    },
+    {
+      "time": 0.00834375,
+      "direction": "ab",
+      "frame": 3,
+      "bytes": 57,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "UDP",
+      "sport": 53000,
+      "dport": 53
+    },
+    {
+      "time": 0.010421875,
+      "direction": "ba",
+      "frame": 4,
+      "bytes": 84,
+      "source": "192.0.2.2",
+      "destination": "192.0.2.1",
+      "protocol": "UDP",
+      "sport": 53,
+      "dport": 53000
+    },
+    {
+      "time": 0.01290625,
+      "direction": "ab",
+      "frame": 5,
+      "bytes": 89,
+      "source": "2001:db8::1",
+      "destination": "2001:db8::2",
+      "protocol": "UDP",
+      "sport": 12000,
+      "dport": 12001
+    },
+    {
+      "time": 0.01546875,
+      "direction": "ab",
+      "frame": 6,
+      "bytes": 40,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "HTTP",
+      "sport": 40080,
+      "dport": 80,
+      "sequence": 1000,
+      "ack": 0,
+      "flags": "S",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.01728125,
+      "direction": "ba",
+      "frame": 7,
+      "bytes": 40,
+      "source": "192.0.2.2",
+      "destination": "192.0.2.1",
+      "protocol": "HTTP",
+      "sport": 80,
+      "dport": 40080,
+      "sequence": 9000,
+      "ack": 1001,
+      "flags": "SA",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.019078125,
+      "direction": "ab",
+      "frame": 8,
+      "bytes": 40,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "HTTP",
+      "sport": 40080,
+      "dport": 80,
+      "sequence": 1001,
+      "ack": 9001,
+      "flags": "A",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.020875,
+      "direction": "ab",
+      "frame": 9,
+      "bytes": 86,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "HTTP",
+      "sport": 40080,
+      "dport": 80,
+      "sequence": 1001,
+      "ack": 9001,
+      "flags": "PA",
+      "payload_bytes": 46
+    },
+    {
+      "time": 0.02340625,
+      "direction": "ba",
+      "frame": 10,
+      "bytes": 40,
+      "source": "192.0.2.2",
+      "destination": "192.0.2.1",
+      "protocol": "HTTP",
+      "sport": 80,
+      "dport": 40080,
+      "sequence": 9001,
+      "ack": 1047,
+      "flags": "A",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.025203125,
+      "direction": "ba",
+      "frame": 11,
+      "bytes": 152,
+      "source": "192.0.2.2",
+      "destination": "192.0.2.1",
+      "protocol": "HTTP",
+      "sport": 80,
+      "dport": 40080,
+      "sequence": 9001,
+      "ack": 1047,
+      "flags": "PA",
+      "payload_bytes": 112
+    },
+    {
+      "time": 0.028765625,
+      "direction": "ab",
+      "frame": 12,
+      "bytes": 40,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "HTTP",
+      "sport": 40080,
+      "dport": 80,
+      "sequence": 1047,
+      "ack": 9113,
+      "flags": "A",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.0305625,
+      "direction": "ab",
+      "frame": 13,
+      "bytes": 40,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "HTTP",
+      "sport": 40080,
+      "dport": 80,
+      "sequence": 1047,
+      "ack": 9113,
+      "flags": "FA",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.032375,
+      "direction": "ba",
+      "frame": 14,
+      "bytes": 40,
+      "source": "192.0.2.2",
+      "destination": "192.0.2.1",
+      "protocol": "HTTP",
+      "sport": 80,
+      "dport": 40080,
+      "sequence": 9113,
+      "ack": 1048,
+      "flags": "A",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.034171875,
+      "direction": "ba",
+      "frame": 15,
+      "bytes": 40,
+      "source": "192.0.2.2",
+      "destination": "192.0.2.1",
+      "protocol": "HTTP",
+      "sport": 80,
+      "dport": 40080,
+      "sequence": 9113,
+      "ack": 1048,
+      "flags": "FA",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.035984375,
+      "direction": "ab",
+      "frame": 16,
+      "bytes": 40,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "HTTP",
+      "sport": 40080,
+      "dport": 80,
+      "sequence": 1048,
+      "ack": 9114,
+      "flags": "A",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.03778125,
+      "direction": "ab",
+      "frame": 17,
+      "bytes": 40,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "TLS",
+      "sport": 40443,
+      "dport": 443,
+      "sequence": 1000,
+      "ack": 0,
+      "flags": "S",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.03959375,
+      "direction": "ba",
+      "frame": 18,
+      "bytes": 40,
+      "source": "192.0.2.2",
+      "destination": "192.0.2.1",
+      "protocol": "TLS",
+      "sport": 443,
+      "dport": 40443,
+      "sequence": 9000,
+      "ack": 1001,
+      "flags": "SA",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.041390625,
+      "direction": "ab",
+      "frame": 19,
+      "bytes": 40,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "TLS",
+      "sport": 40443,
+      "dport": 443,
+      "sequence": 1001,
+      "ack": 9001,
+      "flags": "A",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.043203125,
+      "direction": "ab",
+      "frame": 20,
+      "bytes": 1240,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "TLS",
+      "sport": 40443,
+      "dport": 443,
+      "sequence": 1001,
+      "ack": 9001,
+      "flags": "PA",
+      "payload_bytes": 1200
+    },
+    {
+      "time": 0.063921875,
+      "direction": "ba",
+      "frame": 21,
+      "bytes": 40,
+      "source": "192.0.2.2",
+      "destination": "192.0.2.1",
+      "protocol": "TLS",
+      "sport": 443,
+      "dport": 40443,
+      "sequence": 9001,
+      "ack": 2201,
+      "flags": "A",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.065734375,
+      "direction": "ab",
+      "frame": 22,
+      "bytes": 320,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "TLS",
+      "sport": 40443,
+      "dport": 443,
+      "sequence": 2201,
+      "ack": 9001,
+      "flags": "PA",
+      "payload_bytes": 280
+    },
+    {
+      "time": 0.07196875,
+      "direction": "ba",
+      "frame": 23,
+      "bytes": 40,
+      "source": "192.0.2.2",
+      "destination": "192.0.2.1",
+      "protocol": "TLS",
+      "sport": 443,
+      "dport": 40443,
+      "sequence": 9001,
+      "ack": 2481,
+      "flags": "A",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.073765625,
+      "direction": "ba",
+      "frame": 24,
+      "bytes": 1240,
+      "source": "192.0.2.2",
+      "destination": "192.0.2.1",
+      "protocol": "TLS",
+      "sport": 443,
+      "dport": 40443,
+      "sequence": 9001,
+      "ack": 2481,
+      "flags": "PA",
+      "payload_bytes": 1200
+    },
+    {
+      "time": 0.094625,
+      "direction": "ab",
+      "frame": 25,
+      "bytes": 40,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "TLS",
+      "sport": 40443,
+      "dport": 443,
+      "sequence": 2481,
+      "ack": 10201,
+      "flags": "A",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.096421875,
+      "direction": "ba",
+      "frame": 26,
+      "bytes": 1193,
+      "source": "192.0.2.2",
+      "destination": "192.0.2.1",
+      "protocol": "TLS",
+      "sport": 443,
+      "dport": 40443,
+      "sequence": 10201,
+      "ack": 2481,
+      "flags": "PA",
+      "payload_bytes": 1153
+    },
+    {
+      "time": 0.116515625,
+      "direction": "ab",
+      "frame": 27,
+      "bytes": 40,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "TLS",
+      "sport": 40443,
+      "dport": 443,
+      "sequence": 2481,
+      "ack": 11354,
+      "flags": "A",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.118328125,
+      "direction": "ab",
+      "frame": 28,
+      "bytes": 120,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "TLS",
+      "sport": 40443,
+      "dport": 443,
+      "sequence": 2481,
+      "ack": 11354,
+      "flags": "PA",
+      "payload_bytes": 80
+    },
+    {
+      "time": 0.12140625,
+      "direction": "ba",
+      "frame": 29,
+      "bytes": 40,
+      "source": "192.0.2.2",
+      "destination": "192.0.2.1",
+      "protocol": "TLS",
+      "sport": 443,
+      "dport": 40443,
+      "sequence": 11354,
+      "ack": 2561,
+      "flags": "A",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.123203125,
+      "direction": "ba",
+      "frame": 30,
+      "bytes": 550,
+      "source": "192.0.2.2",
+      "destination": "192.0.2.1",
+      "protocol": "TLS",
+      "sport": 443,
+      "dport": 40443,
+      "sequence": 11354,
+      "ack": 2561,
+      "flags": "PA",
+      "payload_bytes": 510
+    },
+    {
+      "time": 0.13309375,
+      "direction": "ab",
+      "frame": 31,
+      "bytes": 40,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "TLS",
+      "sport": 40443,
+      "dport": 443,
+      "sequence": 2561,
+      "ack": 11864,
+      "flags": "A",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.13490625,
+      "direction": "ab",
+      "frame": 32,
+      "bytes": 105,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "TLS",
+      "sport": 40443,
+      "dport": 443,
+      "sequence": 2561,
+      "ack": 11864,
+      "flags": "PA",
+      "payload_bytes": 65
+    },
+    {
+      "time": 0.137734375,
+      "direction": "ba",
+      "frame": 33,
+      "bytes": 40,
+      "source": "192.0.2.2",
+      "destination": "192.0.2.1",
+      "protocol": "TLS",
+      "sport": 443,
+      "dport": 40443,
+      "sequence": 11864,
+      "ack": 2626,
+      "flags": "A",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.139546875,
+      "direction": "ba",
+      "frame": 34,
+      "bytes": 121,
+      "source": "192.0.2.2",
+      "destination": "192.0.2.1",
+      "protocol": "TLS",
+      "sport": 443,
+      "dport": 40443,
+      "sequence": 11864,
+      "ack": 2626,
+      "flags": "PA",
+      "payload_bytes": 81
+    },
+    {
+      "time": 0.142625,
+      "direction": "ab",
+      "frame": 35,
+      "bytes": 40,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "TLS",
+      "sport": 40443,
+      "dport": 443,
+      "sequence": 2626,
+      "ack": 11945,
+      "flags": "A",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.1444375,
+      "direction": "ab",
+      "frame": 36,
+      "bytes": 64,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "TLS",
+      "sport": 40443,
+      "dport": 443,
+      "sequence": 2626,
+      "ack": 11945,
+      "flags": "PA",
+      "payload_bytes": 24
+    },
+    {
+      "time": 0.146625,
+      "direction": "ba",
+      "frame": 37,
+      "bytes": 40,
+      "source": "192.0.2.2",
+      "destination": "192.0.2.1",
+      "protocol": "TLS",
+      "sport": 443,
+      "dport": 40443,
+      "sequence": 11945,
+      "ack": 2650,
+      "flags": "A",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.148421875,
+      "direction": "ba",
+      "frame": 38,
+      "bytes": 64,
+      "source": "192.0.2.2",
+      "destination": "192.0.2.1",
+      "protocol": "TLS",
+      "sport": 443,
+      "dport": 40443,
+      "sequence": 11945,
+      "ack": 2650,
+      "flags": "PA",
+      "payload_bytes": 24
+    },
+    {
+      "time": 0.150609375,
+      "direction": "ab",
+      "frame": 39,
+      "bytes": 40,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "TLS",
+      "sport": 40443,
+      "dport": 443,
+      "sequence": 2650,
+      "ack": 11969,
+      "flags": "A",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.152421875,
+      "direction": "ab",
+      "frame": 40,
+      "bytes": 40,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "TLS",
+      "sport": 40443,
+      "dport": 443,
+      "sequence": 2650,
+      "ack": 11969,
+      "flags": "FA",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.15421875,
+      "direction": "ba",
+      "frame": 41,
+      "bytes": 40,
+      "source": "192.0.2.2",
+      "destination": "192.0.2.1",
+      "protocol": "TLS",
+      "sport": 443,
+      "dport": 40443,
+      "sequence": 11969,
+      "ack": 2651,
+      "flags": "A",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.15603125,
+      "direction": "ba",
+      "frame": 42,
+      "bytes": 40,
+      "source": "192.0.2.2",
+      "destination": "192.0.2.1",
+      "protocol": "TLS",
+      "sport": 443,
+      "dport": 40443,
+      "sequence": 11969,
+      "ack": 2651,
+      "flags": "FA",
+      "payload_bytes": 0
+    },
+    {
+      "time": 0.15784375,
+      "direction": "ab",
+      "frame": 43,
+      "bytes": 40,
+      "source": "192.0.2.1",
+      "destination": "192.0.2.2",
+      "protocol": "TLS",
+      "sport": 40443,
+      "dport": 443,
+      "sequence": 2651,
+      "ack": 11970,
+      "flags": "A",
+      "payload_bytes": 0
+    }
+  ],
+  "messages": [
+    {
+      "text": "Synthetic SMS",
+      "encoding": "GSM7",
+      "concat": null,
+      "destination": "0002",
+      "time": 0.120125,
+      "direction": "ab",
+      "transaction": 1,
+      "segments": 1,
+      "complete": true,
+      "transactions": [
+        1
+      ]
+    },
+    {
+      "text": "Essai Ω",
+      "encoding": "UCS-2",
+      "concat": null,
+      "destination": "0002",
+      "time": 0.138125,
+      "direction": "ab",
+      "transaction": 2,
+      "segments": 1,
+      "complete": true,
+      "transactions": [
+        2
+      ]
+    },
+    {
+      "text": "Message long AMessage long B",
+      "encoding": "UCS-2",
+      "time": 0.156125,
+      "direction": "ab",
+      "destination": "0002",
+      "reference": 7,
+      "segments": 2,
+      "complete": true,
+      "transactions": [
+        3,
+        4
+      ]
+    }
+  ],
+  "http": {
+    "bytes": 41,
+    "sha256": "731025c1cf6fbd824c6ef1aaab6b6a6a8a0e14d3fa55d0f4b3c97f6a59fa1b55",
+    "text": "{\"experiment\":\"SAT-E1\",\"synthetic\":true}\n"
+  },
+  "source_hashes": {
+    "gui/data/historical_1/ab.e1.gz": "790ca211efb6281747b677d7c5298e15a8c97129a49e227ce735d265cd64099f",
+    "gui/data/historical_1/ba.e1.gz": "ad78fa5c41c71ac6529368c304db2063ace9ac21fc9681edad92b4ef6e92f923"
+  },
+  "receiver_only": true
+}

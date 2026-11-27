@@ -1,0 +1,90 @@
+\section{Experimental domains and retained qualification}
+\label{app:domains}
+The frozen scientific dataset is checkpoint \texttt{c0ac4b0}. Its results are preserved byte for byte; publication work adds views and documentation. Technical qualification remains \textbf{PARTIAL}. The manuscript is prepared for private scientific review, not accepted by a journal, externally published or approved as a hardware certification.
+
+\begin{table}[h]\centering\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{31mm}XXX@{}}\toprule
+Experiment & Actually traversed & Information known & Interpretation boundary\\\midrule
+Full 10/60/300 s, AB/BA & Services, E1, all profile-B coding, RRC IQ, channel, receiver, services & Public profile, pilot, air slots, allocation; offsets estimated & One impairment condition; repeated workload; no general blind or hardware claim\\
+576 Monte-Carlo trials & RS, convolutional code, punctured QPSK symbols, AWGN, decoding & Perfect symbol timing and carrier & No IQ acquisition, interleaver or protocol-level service metric\\
+90 ablation trials & One-second E1, selected codes, symbol AWGN, actual service PDU parsing & Known carrier/timing and framing convention & Per-block useful energy; final-block overhead; three seeds per direction\\
+384 burst observations & RS and optional interleaving with byte XOR disturbances & Codeword/branch alignment & Post-demodulation error experiment; no analog channel or application workload\\
+40 modulation cases & Finite BPSK/QPSK/8PSK/rejection catalogue & Catalogue and experimental bounds & Seven retained 8PSK failures; post-hoc candidate is not new validation\\\bottomrule
+\end{tabularx}
+\caption{Experiments must be compared within their actual traversal domain. They cannot be pooled as independent trials of one complete receiver.}
+\end{table}
+
+The original normative matrix has 14 component requirements, including nine historical PASS and five PARTIAL verdicts. They are not 14 complete standards. Selected binary vectors, alternative algorithms, software interoperability and RF/IF hardware conformance are different evidence categories. Full-text local reads covered selected G.704/G.706 and EN 300 421 clauses; the complete ISO/IEC 13818-1 text was unavailable. No equipment compliance claim is added by editorial revision.
+
+\section{Revision history and negative evidence}
+\label{app:history}
+The initial integration established a short synthetic end-to-end path. The subsequent qualification added CRC-4, service/state tests, symbol-domain Monte Carlo and finite hypothesis experiments. Earlier long temporal service tests bypassed IQ and FEC; they are not retrospectively counted as complete waveform tests. The 56 tests at the R2 checkpoint passed on replay. Consolidation then produced the six complete streams and a 69-test regression at R3.
+
+Several corrections affect interpretation. The earlier confidence claim below 1\% at 6 dB was withdrawn because correlated frames and bytes cannot replace independent trials. The RS-failure counter merges decoder exceptions and accepted wrong words; the historical records cannot separate them. Fifteen of each Monte-Carlo payload's 47 frame-sized blocks have unnormalized TS0. The old four-slice service proxy is not a recovered protocol transaction.
+
+The initial long-run launcher created different TLS sessions for the two directions. Per-direction exactness did not validate a bidirectional TLS session. Its outputs were retained and the complete run was regenerated with a shared session per duration. The authoritative experiment is the one referenced by \SourcePath{results/r3/long_duration.json}. The 10-second BA seed range overlaps the first 214 bursts of 60-second AB, so these are not independent realizations.
+
+Independent comparison found two implementation defects. Group boundaries reset DVB-S pulse-filter and puncturing state, and some rates left an unhandled odd QPSK bit. State was retained and all five rate grouping tests passed within the declared floating tolerance. Separately, FFprobe exposed stuffing after the declared PES payload; adaptation-field stuffing enabled exact FFmpeg extraction. Initial failures and floating-point test adjustments remain archived. These repairs do not imply that the full profile-B path is DVB-S.
+
+An initial ablation acceptance policy could count a zero-filled erased span as a valid original zero sequence. The corrected policy rejects any HDLC unit touching an erasure, including its flags. All initial and corrected outcomes remain available. Very long byte bursts can make interleaving worse, and the small last block can be lost even at the highest tested useful-bit energy. These are retained findings, not removed outliers.
+
+The finite hypothesis LOT names must not be interpreted as completion of the broader research program. The modulation test operates on symbol constellations; the rate test uses known-start rectangular pulses; the FEC label test relies on length; service classification sees extracted channels; the transport challenge sees decoded transport. None supplies an independent unknown-IQ challenge with general FEC discovery. The seven frozen 8PSK failures and the undeployed post-hoc threshold remain visible in the main discussion.
+
+\section{Reproducibility and figure provenance}
+\label{app:repro}
+The private research archive preserves the original reports, test receipts and full revision history. The R6 candidate is a separate allowlisted export containing scientific modules, compact numeric records, synthetic voice and reconstructed PCAPNG. Anonymized metadata derivatives are explicitly identified; protected normative texts and internal documentary templates are excluded. No original private evidence is overwritten.
+
+The full long IQ streams were processed in blocks and hashed. Retained compressed receiver E1 supports exact recorded replay; fresh TLS generation changes cryptographic randomness. Existing R4 arrays supply the RF and raster figures without rerunning R3. New voice spectrograms use the separately qualified conversation WAV files. Figures remain evidence for their stated processing domain, not independent protocol identifiers.
+
+Use \SourcePath{INSTALL_LINUX.md}, \SourcePath{INSTALL_WINDOWS.md} and the R6 platform matrix. The application starts with \SourcePath{./start_gui.sh}; new modem runs require an explicit simulation command. The segmented voice command is \SourcePath{./start_gui.sh voice}. Tests and integrity verification are separate commands. A portable isolation adapter removes the historical hardcoded virtual-environment path while leaving all 76 historical test sources unchanged.
+
+Article source compilation uses XeLaTeX, BibTeX and the referenced formatting assets. The owner approved inclusion of the unchanged official logos and document style under reserved brand rights; private templates and guides are excluded. Inter falls back to Noto Sans; IBM Plex Mono falls back to DejaVu Sans Mono. No standalone brand-font package is distributed. Updated PDFs and editable sources are reviewed separately from scientific qualification.
+
+\section{Bibliographic and documentary audit}
+The methodological PDF was obtained directly from the supplied local path. Its title and metadata identify version 1.0, 15 August 2026; section 19 and the pages containing figures 12--18 were read and visually inspected. No image or numeric result from those examples is reused. The bibliography omits an author for that reference because none was supplied. Authors and affiliations for the present manuscript also remain unset.
+
+The G.704, G.706, G.711, ETSI and RFC catalogue entries were checked against primary sources where accessible. The methodological bibliography lists G.706 as March 1991; the authoritative catalogue and retained PDF identify April 1991, which is used here. Direct Eutelsat retrieval returned HTTP 403; the operator's indexed fleet page and brochure corroborated the retained orbital/coverage reference. The Welch publisher page required JavaScript; its bibliographic information is retained from the supplied bibliography, with the full title corroborated by an accessible copy of the original paper. General textbook entries are inherited bibliographic references, not newly reviewed complete textbooks. Version limitations for SS7/MAP/SMS remain explicit in the project catalogue.
+
+The C2Spectrum documentary extension v1.1 supplies the original colors, logo and A4 style. Its resolved private release and directive SHA-256 are recorded in \SourcePath{evidence/r6/document_traceability.json}. Inter is the body face; DejaVu Sans Mono is the documented monospace fallback. The editable office exports are derived from these TeX sources and are not expected to reproduce TeX pagination exactly. Venue selection and owner authorization remain prerequisites for any external submission.
+
+\section{Acronym glossary}
+\small
+\begin{longtable}{@{}p{24mm}p{133mm}@{}}\toprule
+Acronym & Meaning in this article\\\midrule\endhead
+ACM / ANM & Address Complete Message / Answer Message (ISUP).\\
+AIS / RAI & Alarm Indication Signal / Remote Alarm Indication; full equipment procedures are not qualified here.\\
+AWGN & Additive white Gaussian noise.\\
+BER / SER & Bit-error ratio / symbol-error ratio, with explicitly stated denominators.\\
+CCS / CAS & Common-channel signalling / channel-associated signalling.\\
+CIC & Circuit Identification Code; mapped to a PCM timeslot by the laboratory convention.\\
+CRC / FCS & Cyclic redundancy check / frame check sequence.\\
+DC & Direct-current offset in the complex-baseband model.\\
+DVB-S & Digital Video Broadcasting, first-generation satellite system.\\
+E1 & Framed \qty{2.048}{\mega\bit\per\second} primary digital multiplex.\\
+EIRP & Equivalent isotropically radiated power.\\
+EVM & Error-vector magnitude.\\
+FAS / NFAS & Frame-alignment signal / non-FAS frame.\\
+FEC & Forward error correction.\\
+GEO & Geostationary Earth orbit in the geometry model.\\
+HDLC / PPP & High-level data link control / Point-to-Point Protocol.\\
+HTTP / IP & Hypertext Transfer Protocol / Internet Protocol.\\
+IAM / REL / RLC & Initial Address / Release / Release Complete messages.\\
+IQ & In-phase and quadrature complex samples.\\
+ISUP & ISDN User Part of SS7.\\
+LLR & Log-likelihood ratio; distinct from an uncalibrated soft metric.\\
+MAP / TCAP & Mobile Application Part / Transaction Capabilities Application Part.\\
+MTP2 / MTP3 & Message Transfer Part levels 2 and 3.\\
+PAT / PMT / PID & Program Association Table / Program Map Table / packet identifier.\\
+PCAPNG & Packet capture next-generation file format.\\
+PCM & Pulse-code modulation, here A-law at \qty{8}{\kilo\hertz}.\\
+PDU / PES & Protocol data unit / packetized elementary stream.\\
+PSD & Power spectral density.\\
+QPSK / 8PSK & Four-phase / eight-phase shift keying.\\
+RRC / RS / RSS & Root-raised cosine / Reed--Solomon / resident set size.\\
+SCCP / SS7 & Signalling Connection Control Part / Signalling System No. 7.\\
+SMS / TCP / TLS & Short Message Service / Transmission Control Protocol / Transport Layer Security.\\
+TPDU / TS & Transfer-protocol data unit (SMS) / E1 timeslot, or MPEG transport stream when specified.\\
+UCS-2 / UDP & Two-octet character encoding / User Datagram Protocol.\\\bottomrule
+\end{longtable}
+
+\section{R6 distribution} Candidate public sources follow an explicit allowlist. Anonymized metadata are labeled derivatives. Private scientific evidence remains intact. Approved brand resources are listed separately; unresolved rights still prevent external publication.

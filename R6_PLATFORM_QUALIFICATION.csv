@@ -1,0 +1,24 @@
+platform,feature,verdict,evidence,limitation
+Ubuntu 22.04.5 x86-64,Clean isolated Python 3.14.4 installation,PASS,evidence/r6/installation.json,Native clean project; existing OS prerequisites; no general hardware qualification
+Ubuntu 22.04.5 x86-64,System Python preserved,PASS,evidence/r6/system_python_before.txt; evidence/r6/system_python_after.txt,Native clean project; existing OS prerequisites; no general hardware qualification
+Ubuntu 22.04.5 x86-64,Bubblewrap receiver isolation,PASS,evidence/r6/doctor.json; evidence/r6/test-results.xml,Native clean project; existing OS prerequisites; no general hardware qualification
+Ubuntu 22.04.5 x86-64,FFmpeg TShark eSpeak NG,PASS,evidence/r6/installation.json; evidence/r6/test-results.xml,Native clean project; existing OS prerequisites; no general hardware qualification
+Ubuntu 22.04.5 x86-64,76 historical plus 39 GUI/distribution tests,PASS,evidence/r6/tests_release_integrity_summary.json,Native clean project; existing OS prerequisites; no general hardware qualification
+Ubuntu 22.04.5 x86-64,FR EN and dark light navigation,PASS,evidence/r6/browser_matrix.json,Native clean project; existing OS prerequisites; no general hardware qualification
+Ubuntu 22.04.5 x86-64,RF binary figures corpus navigation,PASS,evidence/r6/browser_deep.json,Native clean project; existing OS prerequisites; no general hardware qualification
+Ubuntu 22.04.5 x86-64,Recorded replay controls,PASS,evidence/r6/browser_deep.json,Native clean project; existing OS prerequisites; no general hardware qualification
+Ubuntu 22.04.5 x86-64,Simulation pause resume stop,PASS,evidence/r6/browser_deep.json,Native clean project; existing OS prerequisites; no general hardware qualification
+Ubuntu 22.04.5 x86-64,Downloads CSV HTML PCAPNG guides,PASS,evidence/r6/browser_exports.json,Native clean project; existing OS prerequisites; no general hardware qualification
+Ubuntu 22.04.5 x86-64,Synthetic conversations playback,PASS,evidence/r6/browser_voice.json,Native clean project; existing OS prerequisites; no general hardware qualification
+Ubuntu 22.04.5 x86-64,Full segmented voice IQ execution,PASS,evidence/r6/voice_reexecution.json,Native clean project; existing OS prerequisites; no general hardware qualification
+Ubuntu 22.04.5 x86-64,Snapshot without Git,PASS,evidence/r6/tests_release_integrity_summary.json,Native clean project; existing OS prerequisites; no general hardware qualification
+Ubuntu 22.04.5 x86-64,Source and archive integrity,PASS,MANIFEST_SHA256.txt; evidence/SCIENCE_SHA256.txt,Native clean project; existing OS prerequisites; no general hardware qualification
+Windows 11 / Windows 10 build 19041+ with WSL2,WSL2 detection and Ubuntu selection,NOT_TESTED,Start-C2Spectrum.ps1; INSTALL_WINDOWS.md,No real Windows host; build floor is a technical prerequisite not a security-support claim
+Windows 11 / Windows 10 build 19041+ with WSL2,Installation and localhost forwarding,NOT_TESTED,Start-C2Spectrum.ps1; INSTALL_WINDOWS.md,No real Windows host; build floor is a technical prerequisite not a security-support claim
+Windows 11 / Windows 10 build 19041+ with WSL2,Bubblewrap user mount network namespaces,NOT_TESTED,Start-C2Spectrum.ps1; INSTALL_WINDOWS.md,No real Windows host; build floor is a technical prerequisite not a security-support claim
+Windows 11 / Windows 10 build 19041+ with WSL2,Audio downloads replay and simulation,NOT_TESTED,Start-C2Spectrum.ps1; INSTALL_WINDOWS.md,No real Windows host; build floor is a technical prerequisite not a security-support claim
+Windows 11 / Windows 10 build 19041+ with WSL2,Start stop lifecycle,NOT_TESTED,Start-C2Spectrum.ps1; INSTALL_WINDOWS.md,No real Windows host; build floor is a technical prerequisite not a security-support claim
+PowerShell 7.4.22 on Linux,Parser syntax check,PASS,evidence/r6/powershell_parser.json,Does not execute Windows APIs; not PowerShell 5.1 or WSL runtime qualification
+All selected payloads,Privacy metadata and signature inspection,PASS,evidence/r6/privacy_scan.json,Documented scope only
+Documentation,Public standalone article compilation,PASS,R6_LICENSE_REVIEW.md,Approved unchanged style included; compiled PDF and editable sources; typography documented
+Ubuntu 22.04.5 x86-64,Owned server lifecycle and immediate restart,PASS,evidence/r6/server_lifecycle.json,No forced kill or unrelated process termination

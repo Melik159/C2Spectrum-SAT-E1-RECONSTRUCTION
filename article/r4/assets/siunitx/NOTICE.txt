@@ -1,0 +1,7 @@
+siunitx 3.4.14 (2025-07-09), unmodified runtime files.
+License: LPPL 1.3c, as identified by the Debian TeX Live package license list.
+Original generated-file source names are listed at the top of siunitx.sty.
+Distribution source: texlive-science_2025.20260124-1_all.deb; SHA-256 in results/r4/build_environment.json.
+This private compilation bundle is not a modified upstream release.
+Upstream source project: https://github.com/josephwright/siunitx
+No font files are included.

@@ -1,0 +1,437 @@
+{
+  "verdict": "PASS",
+  "playback_checks": [
+    {
+      "conversation": "conversation_01",
+      "language": "fr-FR",
+      "reference": false,
+      "direction": "AB",
+      "time": 0.039143,
+      "duration": 17.298,
+      "error": null
+    },
+    {
+      "conversation": "conversation_01",
+      "language": "fr-FR",
+      "reference": false,
+      "direction": "BA",
+      "time": 0.013331,
+      "duration": 17.298,
+      "error": null
+    },
+    {
+      "conversation": "conversation_01",
+      "language": "fr-FR",
+      "reference": false,
+      "direction": "stereo",
+      "time": 0.107705,
+      "duration": 17.298,
+      "error": null
+    },
+    {
+      "conversation": "conversation_01",
+      "language": "fr-FR",
+      "reference": true,
+      "direction": "AB",
+      "time": 0.061034,
+      "duration": 17.298,
+      "error": null
+    },
+    {
+      "conversation": "conversation_01",
+      "language": "fr-FR",
+      "reference": true,
+      "direction": "BA",
+      "time": 0.103584,
+      "duration": 17.298,
+      "error": null
+    },
+    {
+      "conversation": "conversation_01",
+      "language": "fr-FR",
+      "reference": true,
+      "direction": "stereo",
+      "time": 0.10408,
+      "duration": 17.298,
+      "error": null
+    },
+    {
+      "conversation": "conversation_02",
+      "language": "en-GB",
+      "reference": false,
+      "direction": "AB",
+      "time": 0.145597,
+      "duration": 23.0045,
+      "error": null
+    },
+    {
+      "conversation": "conversation_02",
+      "language": "en-GB",
+      "reference": false,
+      "direction": "BA",
+      "time": 0.125781,
+      "duration": 23.0045,
+      "error": null
+    },
+    {
+      "conversation": "conversation_02",
+      "language": "en-GB",
+      "reference": false,
+      "direction": "stereo",
+      "time": 0.104728,
+      "duration": 23.0045,
+      "error": null
+    },
+    {
+      "conversation": "conversation_02",
+      "language": "en-GB",
+      "reference": true,
+      "direction": "AB",
+      "time": 0.105295,
+      "duration": 23.0045,
+      "error": null
+    },
+    {
+      "conversation": "conversation_02",
+      "language": "en-GB",
+      "reference": true,
+      "direction": "BA",
+      "time": 0.11285,
+      "duration": 23.0045,
+      "error": null
+    },
+    {
+      "conversation": "conversation_02",
+      "language": "en-GB",
+      "reference": true,
+      "direction": "stereo",
+      "time": 0.110638,
+      "duration": 23.0045,
+      "error": null
+    },
+    {
+      "conversation": "conversation_03",
+      "language": "es-ES",
+      "reference": false,
+      "direction": "AB",
+      "time": 0.153975,
+      "duration": 18.158,
+      "error": null
+    },
+    {
+      "conversation": "conversation_03",
+      "language": "es-ES",
+      "reference": false,
+      "direction": "BA",
+      "time": 0.134925,
+      "duration": 18.158,
+      "error": null
+    },
+    {
+      "conversation": "conversation_03",
+      "language": "es-ES",
+      "reference": false,
+      "direction": "stereo",
+      "time": 0.106334,
+      "duration": 18.158,
+      "error": null
+    },
+    {
+      "conversation": "conversation_03",
+      "language": "es-ES",
+      "reference": true,
+      "direction": "AB",
+      "time": 0.103563,
+      "duration": 18.158,
+      "error": null
+    },
+    {
+      "conversation": "conversation_03",
+      "language": "es-ES",
+      "reference": true,
+      "direction": "BA",
+      "time": 0.098844,
+      "duration": 18.158,
+      "error": null
+    },
+    {
+      "conversation": "conversation_03",
+      "language": "es-ES",
+      "reference": true,
+      "direction": "stereo",
+      "time": 0.013451,
+      "duration": 18.158,
+      "error": null
+    },
+    {
+      "conversation": "conversation_04",
+      "language": "de-DE",
+      "reference": false,
+      "direction": "AB",
+      "time": 0.108262,
+      "duration": 19.5895,
+      "error": null
+    },
+    {
+      "conversation": "conversation_04",
+      "language": "de-DE",
+      "reference": false,
+      "direction": "BA",
+      "time": 0.099237,
+      "duration": 19.5895,
+      "error": null
+    },
+    {
+      "conversation": "conversation_04",
+      "language": "de-DE",
+      "reference": false,
+      "direction": "stereo",
+      "time": 0.107758,
+      "duration": 19.5895,
+      "error": null
+    },
+    {
+      "conversation": "conversation_04",
+      "language": "de-DE",
+      "reference": true,
+      "direction": "AB",
+      "time": 0.100286,
+      "duration": 19.5895,
+      "error": null
+    },
+    {
+      "conversation": "conversation_04",
+      "language": "de-DE",
+      "reference": true,
+      "direction": "BA",
+      "time": 0.101505,
+      "duration": 19.5895,
+      "error": null
+    },
+    {
+      "conversation": "conversation_04",
+      "language": "de-DE",
+      "reference": true,
+      "direction": "stereo",
+      "time": 0.107507,
+      "duration": 19.5895,
+      "error": null
+    },
+    {
+      "conversation": "conversation_05",
+      "language": "it-IT",
+      "reference": false,
+      "direction": "AB",
+      "time": 0.101877,
+      "duration": 14.79175,
+      "error": null
+    },
+    {
+      "conversation": "conversation_05",
+      "language": "it-IT",
+      "reference": false,
+      "direction": "BA",
+      "time": 0.009026,
+      "duration": 14.79175,
+      "error": null
+    },
+    {
+      "conversation": "conversation_05",
+      "language": "it-IT",
+      "reference": false,
+      "direction": "stereo",
+      "time": 0.107234,
+      "duration": 14.79175,
+      "error": null
+    },
+    {
+      "conversation": "conversation_05",
+      "language": "it-IT",
+      "reference": true,
+      "direction": "AB",
+      "time": 0.102283,
+      "duration": 14.79175,
+      "error": null
+    },
+    {
+      "conversation": "conversation_05",
+      "language": "it-IT",
+      "reference": true,
+      "direction": "BA",
+      "time": 0.107213,
+      "duration": 14.79175,
+      "error": null
+    },
+    {
+      "conversation": "conversation_05",
+      "language": "it-IT",
+      "reference": true,
+      "direction": "stereo",
+      "time": 0.108095,
+      "duration": 14.79175,
+      "error": null
+    },
+    {
+      "conversation": "conversation_06",
+      "language": "pt-PT",
+      "reference": false,
+      "direction": "AB",
+      "time": 0.104869,
+      "duration": 26.168875,
+      "error": null
+    },
+    {
+      "conversation": "conversation_06",
+      "language": "pt-PT",
+      "reference": false,
+      "direction": "BA",
+      "time": 0.102807,
+      "duration": 26.168875,
+      "error": null
+    },
+    {
+      "conversation": "conversation_06",
+      "language": "pt-PT",
+      "reference": false,
+      "direction": "stereo",
+      "time": 0.118773,
+      "duration": 26.168875,
+      "error": null
+    },
+    {
+      "conversation": "conversation_06",
+      "language": "pt-PT",
+      "reference": true,
+      "direction": "AB",
+      "time": 0.105659,
+      "duration": 26.168875,
+      "error": null
+    },
+    {
+      "conversation": "conversation_06",
+      "language": "pt-PT",
+      "reference": true,
+      "direction": "BA",
+      "time": 0.105516,
+      "duration": 26.168875,
+      "error": null
+    },
+    {
+      "conversation": "conversation_06",
+      "language": "pt-PT",
+      "reference": true,
+      "direction": "stereo",
+      "time": 0.108219,
+      "duration": 26.168875,
+      "error": null
+    },
+    {
+      "conversation": "conversation_07",
+      "language": "nl-NL",
+      "reference": false,
+      "direction": "AB",
+      "time": 0.04234,
+      "duration": 21.632375,
+      "error": null
+    },
+    {
+      "conversation": "conversation_07",
+      "language": "nl-NL",
+      "reference": false,
+      "direction": "BA",
+      "time": 0.014715,
+      "duration": 21.632375,
+      "error": null
+    },
+    {
+      "conversation": "conversation_07",
+      "language": "nl-NL",
+      "reference": false,
+      "direction": "stereo",
+      "time": 0.102542,
+      "duration": 21.632375,
+      "error": null
+    },
+    {
+      "conversation": "conversation_07",
+      "language": "nl-NL",
+      "reference": true,
+      "direction": "AB",
+      "time": 0.104552,
+      "duration": 21.632375,
+      "error": null
+    },
+    {
+      "conversation": "conversation_07",
+      "language": "nl-NL",
+      "reference": true,
+      "direction": "BA",
+      "time": 0.129127,
+      "duration": 21.632375,
+      "error": null
+    },
+    {
+      "conversation": "conversation_07",
+      "language": "nl-NL",
+      "reference": true,
+      "direction": "stereo",
+      "time": 0.105103,
+      "duration": 21.632375,
+      "error": null
+    },
+    {
+      "conversation": "conversation_08",
+      "language": "pl-PL",
+      "reference": false,
+      "direction": "AB",
+      "time": 0.250173,
+      "duration": 35.33725,
+      "error": null
+    },
+    {
+      "conversation": "conversation_08",
+      "language": "pl-PL",
+      "reference": false,
+      "direction": "BA",
+      "time": 0.106459,
+      "duration": 35.33725,
+      "error": null
+    },
+    {
+      "conversation": "conversation_08",
+      "language": "pl-PL",
+      "reference": false,
+      "direction": "stereo",
+      "time": 0.134139,
+      "duration": 35.33725,
+      "error": null
+    },
+    {
+      "conversation": "conversation_08",
+      "language": "pl-PL",
+      "reference": true,
+      "direction": "AB",
+      "time": 0.057005,
+      "duration": 35.33725,
+      "error": null
+    },
+    {
+      "conversation": "conversation_08",
+      "language": "pl-PL",
+      "reference": true,
+      "direction": "BA",
+      "time": 0.104102,
+      "duration": 35.33725,
+      "error": null
+    },
+    {
+      "conversation": "conversation_08",
+      "language": "pl-PL",
+      "reference": true,
+      "direction": "stereo",
+      "time": 0.102238,
+      "duration": 35.33725,
+      "error": null
+    }
+  ]
+}

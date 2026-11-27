@@ -1,0 +1,12 @@
+{
+  "verdict": "PASS",
+  "tests": 115,
+  "historical": 76,
+  "additional": 39,
+  "failures": 0,
+  "skipped": 0,
+  "elapsed_seconds": 47.109,
+  "git_present": false,
+  "platform": "Ubuntu 22.04.5 x86-64",
+  "source_sha256": "246a18d8b6bccffc66815d24ec0a5753be9dae67a92a1c97515df18205a94b1a"
+}

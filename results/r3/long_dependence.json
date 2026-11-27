@@ -1,0 +1,4 @@
+{
+  "seed_collision": "10 s BA seeds 970000..970213 coincide with first 214 seeds of 60 s AB; remaining complete runs use other seeds",
+  "inference": "one fixed realization per duration/direction; no six-run independence or confidence guarantee; waveform/channel qualification only"
+}

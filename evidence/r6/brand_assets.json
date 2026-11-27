@@ -1,0 +1,37 @@
+[
+  {
+    "path": "gui/assets/logo-white.svg",
+    "sha256": "7ef3a5a0e47d574f1029d6fd72cf7cbba82c2da566999b7427de633cd60ff6c5",
+    "source": "Official unchanged SVG or LaTeX style",
+    "owner_authorization": "Explicit R6 conversation approval, 27 November 2026",
+    "license": "C2Spectrum brand rights reserved"
+  },
+  {
+    "path": "gui/assets/logo-black.svg",
+    "sha256": "7c0e64881bb1b81dc0e5c7c76b9f2ebffb1980069b4f5620369c527464276e88",
+    "source": "Official unchanged SVG or LaTeX style",
+    "owner_authorization": "Explicit R6 conversation approval, 27 November 2026",
+    "license": "C2Spectrum brand rights reserved"
+  },
+  {
+    "path": "article/r4/assets/c2s-document.sty",
+    "sha256": "c51df1ae6c7c2ae0fcae65464c9ffad001593772d6d88315c13f86ae285f541a",
+    "source": "Official unchanged SVG or LaTeX style",
+    "owner_authorization": "Explicit R6 conversation approval, 27 November 2026",
+    "license": "C2Spectrum brand rights reserved"
+  },
+  {
+    "path": "article/r4/assets/c2-logo-white.svg",
+    "sha256": "7ef3a5a0e47d574f1029d6fd72cf7cbba82c2da566999b7427de633cd60ff6c5",
+    "source": "Official unchanged SVG or LaTeX style",
+    "owner_authorization": "Explicit R6 conversation approval, 27 November 2026",
+    "license": "C2Spectrum brand rights reserved"
+  },
+  {
+    "path": "article/r4/assets/c2-logo-white.pdf",
+    "sha256": "b8d84bc5ceb63628fa39f27888bbb2e654a1f45313323d00518c7a5a5d4c02e3",
+    "source": "Existing faithful PDF rendering of the unchanged official white SVG",
+    "owner_authorization": "Explicit R6 conversation approval, 27 November 2026",
+    "license": "C2Spectrum brand rights reserved"
+  }
+]

@@ -1,0 +1,1 @@
+eSpeak NG 1.52.0 source archive is unmodified. During the local build, cmake/deps.cmake changes the libsonic fallback else() into elseif (USE_LIBSONIC). This prevents fetching unused libsonic when USE_LIBSONIC=OFF. No synthesis algorithm or retained audio is changed. Modified build source remains in .private/r6/espeak-source; original source and GPL notice are supplied.

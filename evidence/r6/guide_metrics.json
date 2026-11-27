@@ -1,0 +1,37 @@
+{
+  "verdict": "PASS",
+  "documents": [
+    {
+      "language": "FR",
+      "kind": "TeX",
+      "pages": 2,
+      "sha256": "0a1f7ed5e14ba1049557ffb1317aeee6bce3f256259881df68856226bed2a804",
+      "out_of_page_words": 0,
+      "odt_missing_prose_tokens": 0
+    },
+    {
+      "language": "FR",
+      "kind": "ODT",
+      "pages": 3,
+      "sha256": "d53c0a4e4bf8ece3f45057ea5e1484c6e04315cae34fb12a9e97d369af57a23e",
+      "out_of_page_words": 0,
+      "odt_missing_prose_tokens": 0
+    },
+    {
+      "language": "EN",
+      "kind": "TeX",
+      "pages": 2,
+      "sha256": "183bc8ddcdb85a81aa7455fd8fb07f45b44d77f4de69288b9a83db0dbe997105",
+      "out_of_page_words": 0,
+      "odt_missing_prose_tokens": 0
+    },
+    {
+      "language": "EN",
+      "kind": "ODT",
+      "pages": 3,
+      "sha256": "b8ad43262852349f1be21ed26f459fe5c6daeb553c8ce05c11805640214783f4",
+      "out_of_page_words": 0,
+      "odt_missing_prose_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this unpublished R6 candidate using the metadata below. No DOI or remote repository has been assigned."
+type: software
+title: "C2Spectrum SAT-E1: Synthetic Multiservice Satellite Communications Laboratory"
+version: "R6-candidate"
+authors:
+  - family-names: "LEMARIEY"
+    given-names: "MELIK"
+date-released: "2026-11-27"
+abstract: "Entirely synthetic bidirectional E1/IQ reconstruction, recorded results explorer and controlled simulations. Scientific qualification remains PARTIAL. No external release has been performed."

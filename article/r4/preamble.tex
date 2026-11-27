@@ -1,0 +1,26 @@
+% Common formatting only. Scientific prose has one canonical TeX source per language.
+\usepackage{c2s-document}
+\usepackage{amsmath,amssymb,array,longtable,microtype,siunitx}
+\usepackage{caption,subcaption,xurl,needspace}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[section]{placeins}
+\graphicspath{{article/r4/assets/}{figures/r4/}}
+\setlength{\headheight}{44pt}
+\setlength{\emergencystretch}{2em}
+\sisetup{detect-all,group-minimum-digits=4}
+\DeclareSIUnit{\symb}{sym}
+\captionsetup{font=small,labelfont=bf,justification=justified,singlelinecheck=false}
+\titleformat{\section}{\Large\bfseries\color{cgraphite}}{\color{csignal}\thesection}{.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{cgraphite}}{\thesubsection}{.6em}{}
+\newcommand{\Figure}[2]{\begin{figure}[htbp]\centering\includegraphics[width=.98\linewidth]{#1.pdf}\caption{#2}\label{fig:#1}\end{figure}}
+\newcommand{\SourcePath}[1]{{\small\path{#1}}}
+\renewcommand{\bibsection}{\section{\refname}}
+\renewcommand{\cstwodocid}{SAT--E1 / R6 / \Edition}
+\renewcommand{\cstwodoctype}{SCIENTIFIC MANUSCRIPT / \Edition}
+\fancyfoot[L]{{\scriptsize\color{cmuted}\cstwodocid\enspace /\enspace 27.11.2026}}
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
+\setlength{\floatsep}{10pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{.9}\renewcommand{\bottomfraction}{.85}
+\renewcommand{\textfraction}{.08}\renewcommand{\floatpagefraction}{.75}
+\hypersetup{citecolor=cgraphite}
+\renewcommand{\tabularxcolumn}[1]{>{\raggedright\arraybackslash}p{#1}}

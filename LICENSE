@@ -1,0 +1,17 @@
+C2Spectrum SAT-E1 — R6 proprietary source-available candidate
+PROPOSED TERMS FOR OWNER REVIEW — NOT A PUBLIC RELEASE
+
+Rights holder supplied by the owner: MELIK LEMARIEY.
+
+Owner-selected direction: proprietary license with source available for inspection.
+These proposed terms apply only to eligible C2Spectrum-owned R6 additions, documents and original assets that are not already subject to another license.
+
+1. Under the proposed release terms, recipients may inspect the covered source and run an unmodified local copy for personal, educational and non-commercial research on synthetic data. No telemetry or external service is required.
+2. Redistribution, publication of modified covered works, commercial exploitation and use of C2Spectrum marks outside this laboratory require the owner's separate written permission. Platform-required viewing/forking rights must be accounted for before any public GitHub publication.
+3. Historical code carrying the preserved MIT notice remains governed by that notice. Nothing here revokes, narrows or replaces existing MIT or third-party grants. See LICENSES/ORIGINAL_CODE_MIT.txt and LICENSE_SCOPE.csv.
+4. Third-party software retains its own terms. Brand resources have reserved rights and the scoped owner approval recorded in LICENSES/C2SPECTRUM_BRAND_NOTICE.md.
+5. The laboratory is experimental. No warranty of accuracy, fitness, normative certification or hardware compatibility is offered, to the extent permitted by applicable law.
+
+The owner must finalize eligibility of contributions and exact terms before publication. This candidate does not itself issue a finalized new public license or authorize uploading the repository. No jurisdiction, legal entity or author is invented.
+
+FR — Orientation choisie : licence propriétaire, code consultable. Les clauses ci-dessus constituent un projet à valider avant publication. Elles visent les contributions R6 éligibles et n’annulent aucun droit MIT ou tiers préexistant. La consultation du code et l’exécution locale non commerciale sont proposées ; la redistribution, les versions modifiées, l’exploitation commerciale et l’usage autonome de la marque nécessitent un accord distinct. Titulaire indiqué : MELIK LEMARIEY. Le texte juridique définitif et le périmètre des contributions restent à confirmer.

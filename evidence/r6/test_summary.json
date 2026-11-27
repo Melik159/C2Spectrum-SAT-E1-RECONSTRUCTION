@@ -1,0 +1,20 @@
+{
+  "verdict": "PASS",
+  "suite_attributes": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "111",
+    "time": "58.479"
+  },
+  "groups": {
+    "historical": 76,
+    "gui_and_distribution": 35
+  },
+  "source_sha256": "a2f31212334eaa1a604527cf1e1ede2df7f440952240629b145a0360ebd5c7c1",
+  "python": "3.14.4",
+  "platform": "Ubuntu 22.04.5 x86-64; Linux 6.8",
+  "no_test_deselection": true,
+  "git_present": false
+}

@@ -1,0 +1,561 @@
+[
+  {
+    "id": "conversation_01",
+    "cic": 1,
+    "language": "fr-FR",
+    "speaker_a": {
+      "voice": "fr-fr+f2",
+      "rate": 154,
+      "pitch": 62
+    },
+    "speaker_b": {
+      "voice": "fr-fr+m2",
+      "rate": 148,
+      "pitch": 38
+    },
+    "turns": [
+      {
+        "speaker": "a",
+        "text": "Bonjour. Le laboratoire confirme que la ligne synthétique est ouverte.",
+        "silence_after_seconds": 0.42,
+        "turn_index": 0,
+        "direction": "ab",
+        "start_seconds": 0.0,
+        "speech_duration_seconds": 3.950375,
+        "source_samples": 87105,
+        "telephone_samples": 31603
+      },
+      {
+        "speaker": "b",
+        "text": "Reçu. Je vérifie la voie numéro un et le niveau audio.",
+        "silence_after_seconds": 0.65,
+        "turn_index": 1,
+        "direction": "ba",
+        "start_seconds": 4.370375,
+        "speech_duration_seconds": 3.468875,
+        "source_samples": 76487,
+        "telephone_samples": 27751
+      },
+      {
+        "speaker": "a",
+        "text": "Le message de contrôle est clair. Nous pouvons terminer cet essai fictif.",
+        "silence_after_seconds": 0.35,
+        "turn_index": 2,
+        "direction": "ab",
+        "start_seconds": 8.48925,
+        "speech_duration_seconds": 3.977125,
+        "source_samples": 87695,
+        "telephone_samples": 31817
+      },
+      {
+        "speaker": "b",
+        "text": "Confirmation reçue. Je libère le circuit après cette réponse.",
+        "silence_after_seconds": 0.55,
+        "turn_index": 3,
+        "direction": "ba",
+        "start_seconds": 12.816375,
+        "speech_duration_seconds": 3.931625,
+        "source_samples": 86690,
+        "telephone_samples": 31453
+      }
+    ],
+    "dialogue_duration_seconds": 17.298000000000002,
+    "native_sample_rate_hz": 22050
+  },
+  {
+    "id": "conversation_02",
+    "cic": 2,
+    "language": "en-GB",
+    "speaker_a": {
+      "voice": "en-gb+f3",
+      "rate": 166,
+      "pitch": 66
+    },
+    "speaker_b": {
+      "voice": "en-gb+m3",
+      "rate": 142,
+      "pitch": 34
+    },
+    "turns": [
+      {
+        "speaker": "a",
+        "text": "Good morning. This is a fictional channel integrity conversation.",
+        "silence_after_seconds": 0.3,
+        "turn_index": 0,
+        "direction": "ab",
+        "start_seconds": 0.0,
+        "speech_duration_seconds": 3.663375,
+        "source_samples": 80775,
+        "telephone_samples": 29307
+      },
+      {
+        "speaker": "b",
+        "text": "Good morning. I can hear the synthetic announcement without interruption.",
+        "silence_after_seconds": 0.8,
+        "turn_index": 1,
+        "direction": "ba",
+        "start_seconds": 3.9633749999999996,
+        "speech_duration_seconds": 4.8175,
+        "source_samples": 106225,
+        "telephone_samples": 38540
+      },
+      {
+        "speaker": "a",
+        "text": "Please confirm the second circuit and the quiet interval that follows.",
+        "silence_after_seconds": 1.1,
+        "turn_index": 2,
+        "direction": "ab",
+        "start_seconds": 9.580874999999999,
+        "speech_duration_seconds": 3.962625,
+        "source_samples": 87375,
+        "telephone_samples": 31701
+      },
+      {
+        "speaker": "b",
+        "text": "Circuit two is confirmed. The long pause was observed correctly.",
+        "silence_after_seconds": 0.25,
+        "turn_index": 3,
+        "direction": "ba",
+        "start_seconds": 14.6435,
+        "speech_duration_seconds": 4.554375,
+        "source_samples": 100423,
+        "telephone_samples": 36435
+      },
+      {
+        "speaker": "a",
+        "text": "Thank you. The laboratory exchange is now complete.",
+        "silence_after_seconds": 0.45,
+        "turn_index": 4,
+        "direction": "ab",
+        "start_seconds": 19.447875,
+        "speech_duration_seconds": 3.106625,
+        "source_samples": 68499,
+        "telephone_samples": 24853
+      }
+    ],
+    "dialogue_duration_seconds": 23.0045,
+    "native_sample_rate_hz": 22050
+  },
+  {
+    "id": "conversation_03",
+    "cic": 3,
+    "language": "es-ES",
+    "speaker_a": {
+      "voice": "es+f4",
+      "rate": 158,
+      "pitch": 69
+    },
+    "speaker_b": {
+      "voice": "es+m4",
+      "rate": 151,
+      "pitch": 36
+    },
+    "turns": [
+      {
+        "speaker": "a",
+        "text": "Hola. Esta conversación es completamente artificial y local.",
+        "silence_after_seconds": 0.55,
+        "turn_index": 0,
+        "direction": "ab",
+        "start_seconds": 0.0,
+        "speech_duration_seconds": 4.212625,
+        "source_samples": 92887,
+        "telephone_samples": 33701
+      },
+      {
+        "speaker": "b",
+        "text": "Entendido. La tercera vía está activa para la prueba.",
+        "silence_after_seconds": 0.4,
+        "turn_index": 1,
+        "direction": "ba",
+        "start_seconds": 4.762625,
+        "speech_duration_seconds": 3.776375,
+        "source_samples": 83267,
+        "telephone_samples": 30211
+      },
+      {
+        "speaker": "a",
+        "text": "Escucho la respuesta y registro un breve silencio.",
+        "silence_after_seconds": 0.95,
+        "turn_index": 2,
+        "direction": "ab",
+        "start_seconds": 8.939,
+        "speech_duration_seconds": 3.088625,
+        "source_samples": 68103,
+        "telephone_samples": 24709
+      },
+      {
+        "speaker": "b",
+        "text": "La señal continúa estable. Podemos cerrar la llamada sintética.",
+        "silence_after_seconds": 0.5,
+        "turn_index": 3,
+        "direction": "ba",
+        "start_seconds": 12.977625,
+        "speech_duration_seconds": 4.680375,
+        "source_samples": 103202,
+        "telephone_samples": 37443
+      }
+    ],
+    "dialogue_duration_seconds": 18.158,
+    "native_sample_rate_hz": 22050
+  },
+  {
+    "id": "conversation_04",
+    "cic": 4,
+    "language": "de-DE",
+    "speaker_a": {
+      "voice": "de+f5",
+      "rate": 146,
+      "pitch": 64
+    },
+    "speaker_b": {
+      "voice": "de+m5",
+      "rate": 139,
+      "pitch": 32
+    },
+    "turns": [
+      {
+        "speaker": "a",
+        "text": "Guten Tag. Der vierte synthetische Sprachkanal ist jetzt verbunden.",
+        "silence_after_seconds": 0.45,
+        "turn_index": 0,
+        "direction": "ab",
+        "start_seconds": 0.0,
+        "speech_duration_seconds": 4.729625,
+        "source_samples": 104286,
+        "telephone_samples": 37837
+      },
+      {
+        "speaker": "b",
+        "text": "Bestätigt. Ich höre die künstliche Stimme und keine echte Person.",
+        "silence_after_seconds": 0.7,
+        "turn_index": 1,
+        "direction": "ba",
+        "start_seconds": 5.179625000000001,
+        "speech_duration_seconds": 4.75725,
+        "source_samples": 104895,
+        "telephone_samples": 38058
+      },
+      {
+        "speaker": "a",
+        "text": "Bitte prüfen Sie die Pause und danach den letzten kurzen Satz.",
+        "silence_after_seconds": 1.25,
+        "turn_index": 2,
+        "direction": "ab",
+        "start_seconds": 10.636875,
+        "speech_duration_seconds": 3.824,
+        "source_samples": 84318,
+        "telephone_samples": 30592
+      },
+      {
+        "speaker": "b",
+        "text": "Die Pause ist korrekt. Der Test kann beendet werden.",
+        "silence_after_seconds": 0.3,
+        "turn_index": 3,
+        "direction": "ba",
+        "start_seconds": 15.710875,
+        "speech_duration_seconds": 3.578625,
+        "source_samples": 78908,
+        "telephone_samples": 28629
+      }
+    ],
+    "dialogue_duration_seconds": 19.5895,
+    "native_sample_rate_hz": 22050
+  },
+  {
+    "id": "conversation_05",
+    "cic": 5,
+    "language": "it-IT",
+    "speaker_a": {
+      "voice": "it+f1",
+      "rate": 172,
+      "pitch": 58
+    },
+    "speaker_b": {
+      "voice": "it+m1",
+      "rate": 160,
+      "pitch": 41
+    },
+    "turns": [
+      {
+        "speaker": "a",
+        "text": "Buongiorno. Iniziamo una breve conversazione di laboratorio.",
+        "silence_after_seconds": 0.25,
+        "turn_index": 0,
+        "direction": "ab",
+        "start_seconds": 0.0,
+        "speech_duration_seconds": 3.762375,
+        "source_samples": 82960,
+        "telephone_samples": 30099
+      },
+      {
+        "speaker": "b",
+        "text": "Ricevuto. Il quinto circuito trasporta soltanto dati sintetici.",
+        "silence_after_seconds": 0.35,
+        "turn_index": 1,
+        "direction": "ba",
+        "start_seconds": 4.0123750000000005,
+        "speech_duration_seconds": 4.50625,
+        "source_samples": 99362,
+        "telephone_samples": 36050
+      },
+      {
+        "speaker": "a",
+        "text": "La risposta è chiara e il controllo è concluso.",
+        "silence_after_seconds": 0.4,
+        "turn_index": 2,
+        "direction": "ab",
+        "start_seconds": 8.868625,
+        "speech_duration_seconds": 2.5415,
+        "source_samples": 56038,
+        "telephone_samples": 20332
+      },
+      {
+        "speaker": "b",
+        "text": "Confermo la chiusura della chiamata immaginaria.",
+        "silence_after_seconds": 0.2,
+        "turn_index": 3,
+        "direction": "ba",
+        "start_seconds": 11.810125,
+        "speech_duration_seconds": 2.781625,
+        "source_samples": 61334,
+        "telephone_samples": 22253
+      }
+    ],
+    "dialogue_duration_seconds": 14.79175,
+    "native_sample_rate_hz": 22050
+  },
+  {
+    "id": "conversation_06",
+    "cic": 6,
+    "language": "pt-PT",
+    "speaker_a": {
+      "voice": "pt+f2",
+      "rate": 150,
+      "pitch": 67
+    },
+    "speaker_b": {
+      "voice": "pt+m6",
+      "rate": 145,
+      "pitch": 35
+    },
+    "turns": [
+      {
+        "speaker": "a",
+        "text": "Bom dia. Esta chamada foi criada apenas para o laboratório local.",
+        "silence_after_seconds": 0.6,
+        "turn_index": 0,
+        "direction": "ab",
+        "start_seconds": 0.0,
+        "speech_duration_seconds": 4.82175,
+        "source_samples": 106317,
+        "telephone_samples": 38574
+      },
+      {
+        "speaker": "b",
+        "text": "Compreendido. A sexta via está sincronizada com a sinalização.",
+        "silence_after_seconds": 0.85,
+        "turn_index": 1,
+        "direction": "ba",
+        "start_seconds": 5.421749999999999,
+        "speech_duration_seconds": 4.97575,
+        "source_samples": 109713,
+        "telephone_samples": 39806
+      },
+      {
+        "speaker": "a",
+        "text": "Vou aguardar um momento antes de enviar a confirmação final.",
+        "silence_after_seconds": 1.3,
+        "turn_index": 2,
+        "direction": "ab",
+        "start_seconds": 11.247499999999999,
+        "speech_duration_seconds": 4.31425,
+        "source_samples": 95128,
+        "telephone_samples": 34514
+      },
+      {
+        "speaker": "b",
+        "text": "O silêncio foi recebido. Continuo a ouvir a voz artificial.",
+        "silence_after_seconds": 0.45,
+        "turn_index": 3,
+        "direction": "ba",
+        "start_seconds": 16.86175,
+        "speech_duration_seconds": 4.869625,
+        "source_samples": 107374,
+        "telephone_samples": 38957
+      },
+      {
+        "speaker": "a",
+        "text": "Perfeito. Podemos libertar o circuito de teste.",
+        "silence_after_seconds": 0.5,
+        "turn_index": 4,
+        "direction": "ab",
+        "start_seconds": 22.181375000000003,
+        "speech_duration_seconds": 3.487375,
+        "source_samples": 76894,
+        "telephone_samples": 27899
+      }
+    ],
+    "dialogue_duration_seconds": 26.168750000000003,
+    "native_sample_rate_hz": 22050
+  },
+  {
+    "id": "conversation_07",
+    "cic": 7,
+    "language": "nl-NL",
+    "speaker_a": {
+      "voice": "nl+f3",
+      "rate": 163,
+      "pitch": 61
+    },
+    "speaker_b": {
+      "voice": "nl+m7",
+      "rate": 147,
+      "pitch": 37
+    },
+    "turns": [
+      {
+        "speaker": "a",
+        "text": "Goedendag. Dit is een verzonnen gesprek voor kanaal zeven.",
+        "silence_after_seconds": 0.5,
+        "turn_index": 0,
+        "direction": "ab",
+        "start_seconds": 0.0,
+        "speech_duration_seconds": 3.748625,
+        "source_samples": 82656,
+        "telephone_samples": 29989
+      },
+      {
+        "speaker": "b",
+        "text": "Begrepen. Ik controleer de timing van de kunstmatige woorden.",
+        "silence_after_seconds": 0.75,
+        "turn_index": 1,
+        "direction": "ba",
+        "start_seconds": 4.2486250000000005,
+        "speech_duration_seconds": 4.27125,
+        "source_samples": 94180,
+        "telephone_samples": 34170
+      },
+      {
+        "speaker": "a",
+        "text": "Na deze zin volgt een langere stille periode voor de meting.",
+        "silence_after_seconds": 1.55,
+        "turn_index": 2,
+        "direction": "ab",
+        "start_seconds": 9.269875,
+        "speech_duration_seconds": 3.43175,
+        "source_samples": 75670,
+        "telephone_samples": 27454
+      },
+      {
+        "speaker": "b",
+        "text": "De stilte is voorbij en de verbinding blijft stabiel.",
+        "silence_after_seconds": 0.4,
+        "turn_index": 3,
+        "direction": "ba",
+        "start_seconds": 14.251625,
+        "speech_duration_seconds": 3.493,
+        "source_samples": 77019,
+        "telephone_samples": 27944
+      },
+      {
+        "speaker": "a",
+        "text": "Dan sluiten we de proef af zonder echte communicatie.",
+        "silence_after_seconds": 0.35,
+        "turn_index": 4,
+        "direction": "ab",
+        "start_seconds": 18.144625,
+        "speech_duration_seconds": 3.137625,
+        "source_samples": 69184,
+        "telephone_samples": 25101
+      }
+    ],
+    "dialogue_duration_seconds": 21.632250000000003,
+    "native_sample_rate_hz": 22050
+  },
+  {
+    "id": "conversation_08",
+    "cic": 8,
+    "language": "pl-PL",
+    "speaker_a": {
+      "voice": "pl+f4",
+      "rate": 144,
+      "pitch": 65
+    },
+    "speaker_b": {
+      "voice": "pl+m4",
+      "rate": 138,
+      "pitch": 33
+    },
+    "turns": [
+      {
+        "speaker": "a",
+        "text": "Dzień dobry. Ósmy kanał przenosi wyłącznie sztuczną rozmowę testową.",
+        "silence_after_seconds": 0.65,
+        "turn_index": 0,
+        "direction": "ab",
+        "start_seconds": 0.0,
+        "speech_duration_seconds": 5.70675,
+        "source_samples": 125833,
+        "telephone_samples": 45654
+      },
+      {
+        "speaker": "b",
+        "text": "Potwierdzam. Głos został wygenerowany lokalnie bez nagrania człowieka.",
+        "silence_after_seconds": 0.55,
+        "turn_index": 1,
+        "direction": "ba",
+        "start_seconds": 6.356750000000001,
+        "speech_duration_seconds": 6.073375,
+        "source_samples": 133916,
+        "telephone_samples": 48587
+      },
+      {
+        "speaker": "a",
+        "text": "Sprawdzam dłuższą wypowiedź, przerwę oraz zgodność czasu z sygnalizacją.",
+        "silence_after_seconds": 1.2,
+        "turn_index": 2,
+        "direction": "ab",
+        "start_seconds": 12.980125000000001,
+        "speech_duration_seconds": 6.00225,
+        "source_samples": 132347,
+        "telephone_samples": 48018
+      },
+      {
+        "speaker": "b",
+        "text": "Wynik słyszalny jest poprawny. Czekam na ostatnie zdanie.",
+        "silence_after_seconds": 0.9,
+        "turn_index": 3,
+        "direction": "ba",
+        "start_seconds": 20.182375,
+        "speech_duration_seconds": 5.307375,
+        "source_samples": 117026,
+        "telephone_samples": 42459
+      },
+      {
+        "speaker": "a",
+        "text": "Ostatnie zdanie jest krótkie i całkowicie fikcyjne.",
+        "silence_after_seconds": 0.3,
+        "turn_index": 4,
+        "direction": "ab",
+        "start_seconds": 26.38975,
+        "speech_duration_seconds": 4.069125,
+        "source_samples": 89723,
+        "telephone_samples": 32553
+      },
+      {
+        "speaker": "b",
+        "text": "Kończę połączenie laboratoryjne i zwalniam obwód.",
+        "silence_after_seconds": 0.45,
+        "turn_index": 5,
+        "direction": "ba",
+        "start_seconds": 30.758875,
+        "speech_duration_seconds": 4.128375,
+        "source_samples": 91029,
+        "telephone_samples": 33027
+      }
+    ],
+    "dialogue_duration_seconds": 35.33725,
+    "native_sample_rate_hz": 22050
+  }
+]

@@ -1,0 +1,344 @@
+{
+  "method": "Welch spectrum over complete PCM16 reference, including scheduled silence",
+  "pass_threshold_energy_fraction_300_3400_hz": 0.995,
+  "minimum_energy_fraction_300_3400_hz": 0.9976590627461174,
+  "files": [
+    {
+      "conversation": "conversation_01",
+      "direction": "ab",
+      "source_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 22050,
+        "samples": 381421
+      },
+      "telephone_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 8000,
+        "samples": 138384,
+        "peak_pcm16": 18496,
+        "clipped_samples": 0,
+        "energy_fraction_300_3400_hz": 0.9995548506465478
+      },
+      "alaw_octets": 138384,
+      "alaw_matches_sample_count": true
+    },
+    {
+      "conversation": "conversation_01",
+      "direction": "ba",
+      "source_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 22050,
+        "samples": 381421
+      },
+      "telephone_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 8000,
+        "samples": 138384,
+        "peak_pcm16": 18317,
+        "clipped_samples": 0,
+        "energy_fraction_300_3400_hz": 0.9982662949309623
+      },
+      "alaw_octets": 138384,
+      "alaw_matches_sample_count": true
+    },
+    {
+      "conversation": "conversation_02",
+      "direction": "ab",
+      "source_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 22050,
+        "samples": 507250
+      },
+      "telephone_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 8000,
+        "samples": 184036,
+        "peak_pcm16": 19005,
+        "clipped_samples": 0,
+        "energy_fraction_300_3400_hz": 0.9994245406033145
+      },
+      "alaw_octets": 184036,
+      "alaw_matches_sample_count": true
+    },
+    {
+      "conversation": "conversation_02",
+      "direction": "ba",
+      "source_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 22050,
+        "samples": 507250
+      },
+      "telephone_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 8000,
+        "samples": 184036,
+        "peak_pcm16": 19005,
+        "clipped_samples": 0,
+        "energy_fraction_300_3400_hz": 0.9993407581168008
+      },
+      "alaw_octets": 184036,
+      "alaw_matches_sample_count": true
+    },
+    {
+      "conversation": "conversation_03",
+      "direction": "ab",
+      "source_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 22050,
+        "samples": 400384
+      },
+      "telephone_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 8000,
+        "samples": 145264,
+        "peak_pcm16": 19005,
+        "clipped_samples": 0,
+        "energy_fraction_300_3400_hz": 0.9998943850276768
+      },
+      "alaw_octets": 145264,
+      "alaw_matches_sample_count": true
+    },
+    {
+      "conversation": "conversation_03",
+      "direction": "ba",
+      "source_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 22050,
+        "samples": 400384
+      },
+      "telephone_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 8000,
+        "samples": 145264,
+        "peak_pcm16": 19005,
+        "clipped_samples": 0,
+        "energy_fraction_300_3400_hz": 0.9991370135845367
+      },
+      "alaw_octets": 145264,
+      "alaw_matches_sample_count": true
+    },
+    {
+      "conversation": "conversation_04",
+      "direction": "ab",
+      "source_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 22050,
+        "samples": 431949
+      },
+      "telephone_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 8000,
+        "samples": 156716,
+        "peak_pcm16": 17919,
+        "clipped_samples": 0,
+        "energy_fraction_300_3400_hz": 0.9998181831190891
+      },
+      "alaw_octets": 156716,
+      "alaw_matches_sample_count": true
+    },
+    {
+      "conversation": "conversation_04",
+      "direction": "ba",
+      "source_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 22050,
+        "samples": 431949
+      },
+      "telephone_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 8000,
+        "samples": 156716,
+        "peak_pcm16": 19005,
+        "clipped_samples": 0,
+        "energy_fraction_300_3400_hz": 0.998265703921764
+      },
+      "alaw_octets": 156716,
+      "alaw_matches_sample_count": true
+    },
+    {
+      "conversation": "conversation_05",
+      "direction": "ab",
+      "source_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 22050,
+        "samples": 326159
+      },
+      "telephone_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 8000,
+        "samples": 118334,
+        "peak_pcm16": 19005,
+        "clipped_samples": 0,
+        "energy_fraction_300_3400_hz": 0.9998887904272922
+      },
+      "alaw_octets": 118334,
+      "alaw_matches_sample_count": true
+    },
+    {
+      "conversation": "conversation_05",
+      "direction": "ba",
+      "source_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 22050,
+        "samples": 326159
+      },
+      "telephone_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 8000,
+        "samples": 118334,
+        "peak_pcm16": 19005,
+        "clipped_samples": 0,
+        "energy_fraction_300_3400_hz": 0.9981303347106207
+      },
+      "alaw_octets": 118334,
+      "alaw_matches_sample_count": true
+    },
+    {
+      "conversation": "conversation_06",
+      "direction": "ab",
+      "source_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 22050,
+        "samples": 577021
+      },
+      "telephone_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 8000,
+        "samples": 209351,
+        "peak_pcm16": 19005,
+        "clipped_samples": 0,
+        "energy_fraction_300_3400_hz": 0.999957741821491
+      },
+      "alaw_octets": 209351,
+      "alaw_matches_sample_count": true
+    },
+    {
+      "conversation": "conversation_06",
+      "direction": "ba",
+      "source_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 22050,
+        "samples": 577021
+      },
+      "telephone_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 8000,
+        "samples": 209351,
+        "peak_pcm16": 19005,
+        "clipped_samples": 0,
+        "energy_fraction_300_3400_hz": 0.9976590627461174
+      },
+      "alaw_octets": 209351,
+      "alaw_matches_sample_count": true
+    },
+    {
+      "conversation": "conversation_07",
+      "direction": "ab",
+      "source_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 22050,
+        "samples": 476992
+      },
+      "telephone_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 8000,
+        "samples": 173059,
+        "peak_pcm16": 19005,
+        "clipped_samples": 0,
+        "energy_fraction_300_3400_hz": 0.9997049305529808
+      },
+      "alaw_octets": 173059,
+      "alaw_matches_sample_count": true
+    },
+    {
+      "conversation": "conversation_07",
+      "direction": "ba",
+      "source_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 22050,
+        "samples": 476992
+      },
+      "telephone_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 8000,
+        "samples": 173059,
+        "peak_pcm16": 19005,
+        "clipped_samples": 0,
+        "energy_fraction_300_3400_hz": 0.9982691643375955
+      },
+      "alaw_octets": 173059,
+      "alaw_matches_sample_count": true
+    },
+    {
+      "conversation": "conversation_08",
+      "direction": "ab",
+      "source_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 22050,
+        "samples": 779187
+      },
+      "telephone_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 8000,
+        "samples": 282698,
+        "peak_pcm16": 19005,
+        "clipped_samples": 0,
+        "energy_fraction_300_3400_hz": 0.9999481001606524
+      },
+      "alaw_octets": 282698,
+      "alaw_matches_sample_count": true
+    },
+    {
+      "conversation": "conversation_08",
+      "direction": "ba",
+      "source_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 22050,
+        "samples": 779187
+      },
+      "telephone_wav": {
+        "channels": 1,
+        "sample_width_bytes": 2,
+        "sample_rate_hz": 8000,
+        "samples": 282698,
+        "peak_pcm16": 19005,
+        "clipped_samples": 0,
+        "energy_fraction_300_3400_hz": 0.9997904248479895
+      },
+      "alaw_octets": 282698,
+      "alaw_matches_sample_count": true
+    }
+  ],
+  "verdict": "PASS"
+}

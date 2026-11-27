@@ -1,0 +1,116 @@
+{
+  "checks": [
+    {
+      "name": "IQ FFT",
+      "exceptions": []
+    },
+    {
+      "name": "IQ DSP de Welch",
+      "exceptions": []
+    },
+    {
+      "name": "IQ Waterfall",
+      "exceptions": []
+    },
+    {
+      "name": "IQ Constellations",
+      "exceptions": []
+    },
+    {
+      "name": "IQ Diagramme de l’œil",
+      "exceptions": []
+    },
+    {
+      "name": "IQ Fréquence et phase",
+      "exceptions": []
+    },
+    {
+      "name": "binary Périodes 256 / 259",
+      "exceptions": []
+    },
+    {
+      "name": "binary FAS / NFAS / CRC-4",
+      "exceptions": []
+    },
+    {
+      "name": "binary Entropie",
+      "exceptions": []
+    },
+    {
+      "name": "binary Fiabilité",
+      "exceptions": []
+    },
+    {
+      "name": "binary Corrections RS",
+      "exceptions": []
+    },
+    {
+      "name": "science Ablation FEC",
+      "exceptions": []
+    },
+    {
+      "name": "science 8PSK",
+      "exceptions": []
+    },
+    {
+      "name": "science Entrelacement",
+      "exceptions": []
+    },
+    {
+      "name": "science Inter-couches",
+      "exceptions": []
+    },
+    {
+      "name": "overview R3 · 10 s",
+      "exceptions": []
+    },
+    {
+      "name": "overview R3 · 60 s",
+      "exceptions": []
+    },
+    {
+      "name": "overview R3 · 300 s",
+      "exceptions": []
+    },
+    {
+      "name": "overview VOIX / VOICE · 38 s",
+      "exceptions": []
+    },
+    {
+      "name": "overview Monte-Carlo · 576",
+      "exceptions": []
+    },
+    {
+      "name": "overview Ablation · 90",
+      "exceptions": []
+    },
+    {
+      "name": "voice signaling",
+      "exceptions": []
+    },
+    {
+      "name": "voice polish",
+      "exceptions": []
+    },
+    {
+      "stereo_audio": {
+        "time": 0.940705,
+        "paused": false,
+        "duration": 35.33725,
+        "error": null
+      }
+    },
+    {
+      "replay": "PASS",
+      "paused_position": "En pause · 1.51 / 38 s"
+    },
+    {
+      "browser_job_controls": "PASS"
+    },
+    {
+      "name": "simulation controls",
+      "exceptions": []
+    }
+  ],
+  "page_errors": []
+}

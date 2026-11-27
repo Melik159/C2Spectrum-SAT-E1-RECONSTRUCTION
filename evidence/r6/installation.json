@@ -1,0 +1,18 @@
+{
+  "verdict": "PASS",
+  "platform": "Ubuntu 22.04.5 x86-64",
+  "installation": "Fresh directory without .git, .venv or previous project runtime; existing OS dependencies",
+  "command": "./start_gui.sh setup --offline",
+  "system_python_before": "Python 3.10.12",
+  "system_python_after": "Python 3.10.12",
+  "private_python": "3.14.4",
+  "espeak_source_version": "1.52.0",
+  "espeak_built_locally": true,
+  "pip_check_pass": true,
+  "setup_raw_log_sha256": "04ae21536376d2235196fe6cc9482bfbe1b821192f19dbf033a62835ecf29cff",
+  "no_system_package_changes": true,
+  "qualifying_port": 8502,
+  "default_port": 8501,
+  "browser_sandbox_enabled": true,
+  "windows_host_available": false
+}

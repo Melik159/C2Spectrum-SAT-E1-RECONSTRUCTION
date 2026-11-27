@@ -1,0 +1,26 @@
+[
+  {
+    "archive": "chromium-1255.tar.gz",
+    "sha256": "632cc29847da9d5f2e6a309cce98aae61002a0ce8cce56444ff04bd9bee3f01a",
+    "members": 298,
+    "private_signature_findings": 0,
+    "verdict": "PASS",
+    "scope": "private-origin signatures; upstream public authorship/license metadata intentionally retained"
+  },
+  {
+    "archive": "espeak-ng-1.52.0-source.tar.gz",
+    "sha256": "bb4338102ff3b49a81423da8a1a158b420124b055b60fa76cfb4b18677130a23",
+    "members": 2820,
+    "private_signature_findings": 0,
+    "verdict": "PASS",
+    "scope": "private-origin signatures; upstream public authorship/license metadata intentionally retained"
+  },
+  {
+    "archive": "python-3.14.4.tar.gz",
+    "sha256": "fe9a9c32d13870af632cbac3dfc7528ae53597e94472aa4c7d6a42e8166136cd",
+    "members": 4804,
+    "private_signature_findings": 1,
+    "verdict": "FAIL",
+    "scope": "private-origin signatures; upstream public authorship/license metadata intentionally retained"
+  }
+]

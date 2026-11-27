@@ -1,0 +1,27 @@
+\newcommand{\LongTable}{%
+\begin{tabular}{@{}rrrcrr@{}}\toprule
+Duration / s & Direction & E1 bits & Errors / erased & Wall / s & RX / MiB\\\midrule
+10 & AB & \num{20480000} & 0 / 0 & 85.1 & 284.7 \\
+10 & BA & \num{20480000} & 0 / 0 & 83.4 & 284.5 \\
+60 & AB & \num{122880000} & 0 / 0 & 477.0 & 285.1 \\
+60 & BA & \num{122880000} & 0 / 0 & 480.6 & 285.0 \\
+300 & AB & \num{614400000} & 0 / 0 & 2401.8 & 286.9 \\
+300 & BA & \num{614400000} & 0 / 0 & 2409.0 & 286.8 \\
+\bottomrule\end{tabular}}
+\newcommand{\ServiceTable}{%
+\begin{tabular}{@{}rrrrrrr@{}}\toprule
+s & SS7 units & Calls & SMS & IP packets & HTTP & TLS PDUs\\\midrule
+10 & 36 & 6 & 4/4 & 67 & \checkmark & 27/27 \\
+60 & 216 & 36 & 24/24 & 187 & \checkmark & 27/27 \\
+300 & 1080 & 180 & 120/120 & 763 & \checkmark & 27/27 \\
+\bottomrule\end{tabular}}
+\newcommand{\StatisticsTable}{%
+\begin{tabular}{@{}rrrrr@{}}\toprule
+$E_s/N_0$/dB & Pre-FEC BER & Post-Viterbi BER & RS failure fraction & E1 exact fraction\\\midrule
+-2 & \num{0.212849} & \num{0.492033} & \num{1} & \num{0} \\
+0 & \num{0.158017} & \num{0.459924} & \num{1} & \num{0} \\
+2 & \num{0.10349} & \num{0.312568} & \num{1} & \num{0} \\
+4 & \num{0.0563456} & \num{0.0515161} & \num{0.921875} & \num{0.066711} \\
+6 & \num{0.0230646} & \num{0.000686147} & \num{0} & \num{1} \\
+8 & \num{0.0060719} & \num{2.39354e-06} & \num{0} & \num{1} \\
+\bottomrule\end{tabular}}

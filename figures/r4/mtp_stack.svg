@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="504pt" height="316.8pt" viewBox="0 0 504 316.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 316.8 
+L 504 316.8 
+L 504 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Inter'; text-anchor: start" x="7.980235" y="14.826985" transform="rotate(-0 7.980235 14.826985)">Authentic TShark excerpt — reconstructed SS7 frame 1</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans Mono'" transform="translate(7.980235 37.202025)">Message Transfer Part Level 2</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans Mono'" transform="translate(7.980235 45.843994)">    .111 1111 = Backward sequence number: 127</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans Mono'" transform="translate(7.980235 54.485962)">    1... .... = Backward indicator bit: 1</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans Mono'" transform="translate(7.980235 63.127931)">    .000 0000 = Forward sequence number: 0</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans Mono'" transform="translate(7.980235 71.7699)">    1... .... = Forward indicator bit: 1</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans Mono'" transform="translate(7.980235 80.411869)">    ..01 0100 = Length Indicator: 20</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans Mono'" transform="translate(7.980235 89.053275)">    00.. .... = Spare: 0</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans Mono'" transform="translate(7.980235 97.733494)">Message Transfer Part Level 3</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans Mono'" transform="translate(7.980235 106.375462)">    Service information octet</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans Mono'" transform="translate(7.980235 115.055681)">        10.. .... = Network indicator: National network (0x2)</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans Mono'" transform="translate(7.980235 123.697087)">        ..00 .... = Spare: 0x0</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans Mono'" transform="translate(7.980235 132.339056)">        .... 0101 = Service indicator: ISUP (0x5)</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans Mono'" transform="translate(7.980235 141.019275)">    Routing label</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans Mono'" transform="translate(7.980235 149.660681)">        .... .... .... .... ..00 0000 0000 0010 = DPC: 2</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans Mono'" transform="translate(7.980235 158.302087)">        .... 0000 0000 0000 01.. .... .... .... = OPC: 1</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans Mono'" transform="translate(7.980235 166.982306)">        0001 .... .... .... .... .... .... .... = Signalling Link Selector: 1</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans Mono'" transform="translate(7.980235 175.623712)">ISDN User Part</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans Mono'" transform="translate(7.980235 184.265119)">    CIC: 1</text>
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans Mono'" transform="translate(7.980235 192.945337)">    Message Type: Initial address (1)</text>
+   </g>
+  </g>
+ </g>
+</svg>

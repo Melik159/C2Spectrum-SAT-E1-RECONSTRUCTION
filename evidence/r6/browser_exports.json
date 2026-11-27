@@ -1,0 +1,25 @@
+[
+  {
+    "csv_bytes": 370106,
+    "sha256": "864e6d93cb33ad5a0486d6d81200b6a7b473cb165cfdd2892fcf4c1b9618c29d"
+  },
+  {
+    "offline_html_bytes": 5090049
+  },
+  {
+    "pcap_sha256": "3ebaa83ccb8d54a74466b3f8e698f48446820caeb7b6119e66176474e6ad57fa"
+  },
+  {
+    "guide_download_exact": true
+  },
+  {
+    "article_source_download_exact": true
+  },
+  {
+    "article_pdf_download_exact": true
+  },
+  {
+    "new_job_iq": true,
+    "source": "R5-187e0fab-0ee3-4433-9a27-a5bfc8782e01/first_ab.npz"
+  }
+]

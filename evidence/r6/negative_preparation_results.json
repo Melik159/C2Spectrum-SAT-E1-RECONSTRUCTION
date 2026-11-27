@@ -1,0 +1,44 @@
+[
+  {
+    "stage": "vendor privacy first signature set",
+    "result": "FAIL",
+    "cause": "Numeric host-name fragment matched an unrelated upstream locale key",
+    "disposition": "Retained initial result; reviewed contextual signatures; upstream bytes unchanged"
+  },
+  {
+    "stage": "all-conversation audio test first attempt",
+    "result": "FAIL",
+    "cause": "Test incorrectly assumed every conversation WAV lasts 38 s; 38 s is the multiplex campaign duration",
+    "disposition": "Expected audio duration now read from the corresponding retained WAV; input corpus unchanged"
+  },
+  {
+    "stage": "all-conversation audio test second attempt",
+    "result": "FAIL",
+    "cause": "Browser play attempted during media source loading after rerender",
+    "disposition": "Explicit loadeddata wait and reload; sandbox remains enabled; all 48 audio checks then pass"
+  },
+  {
+    "stage": "initial ODT export",
+    "result": "FAIL",
+    "cause": "Generic conversion omitted abstract and bibliography, lost heading style and oversized the new voice figure; guide XML encoding label also required correction",
+    "disposition": "Retained negative derivatives privately; reused the existing scientific ODT conversion with canonical references, MathML, official master and explicit figure width"
+  },
+  {
+    "stage": "Immediate background server restart",
+    "result": "FAIL",
+    "cause": "Port preflight treated a recently closed socket in TIME_WAIT as an active listener",
+    "disposition": "Enable SO_REUSEADDR for the preflight only; actual active-listener conflicts still fail; lifecycle test now includes immediate restart"
+  },
+  {
+    "stage": "User-guide PDF visual review",
+    "result": "FAIL",
+    "cause": "Unbounded two-column table clipped prose; inherited footer date and stale document description required correction",
+    "disposition": "Wrap bounded columns; regenerate from corrected canonical Markdown; update edition footer; disable Pandoc highlighting without its standalone preamble"
+  },
+  {
+    "stage": "Final browser export automation",
+    "result": "FAIL",
+    "cause": "A transient Streamlit rerender exposed two matching export labels to a strict locator",
+    "disposition": "Scope the click to the first chart export; actual downloaded CSV, HTML, PCAPNG and PDF contents remain verified"
+  }
+]

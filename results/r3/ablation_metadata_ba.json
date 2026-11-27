@@ -1,0 +1,11 @@
+{
+  "run": "experiments/R3-ablation-1795771053",
+  "trials": 45,
+  "direction": "ba",
+  "source_bytes": 256000,
+  "domain": "complex QPSK symbol AWGN, perfect timing/carrier, no IQ/RRC acquisition",
+  "energy": "Es=1; Eb/N0 includes actual code rate, tail bits, interleaver flushing and final padding; uncoded information bit includes E1 framing",
+  "services": "exact valid PDU multiset counts, not complete bidirectional session/transaction counts",
+  "erasure_policy": "explicit mask; excluded from accepted BER, counted as missing frame/service",
+  "seeds_paired_across_architectures": true
+}

@@ -1,0 +1,414 @@
+{
+  "config": {
+    "uuid": "R3-bb5228ae-70cf-4cb6-a703-b7a3bc4e560c",
+    "git": "cdadac0f25b6258be5d9c70d28d6042da4968e4f",
+    "durations": [
+      10,
+      60,
+      300
+    ],
+    "directions": [
+      "ab",
+      "ba"
+    ],
+    "profile": "B",
+    "sample_rate": 8000000,
+    "burst_samples": 375000,
+    "seed_formula": "370000+duration*10000+direction_offset(0/500000)+sequence",
+    "state": "carrier, byte ingress, sequence, CRC4 and HDLC; intentional protocol burst resets",
+    "retention": "E1 and first/failed IQ bursts; hash of full IQ stream; no full IQ disk accumulation",
+    "source_hashes": {
+      "src/dvbs/__init__.py": "865d4ce44e4e88b3654658c838344ffcad4aa6285fe717da128f6cc45ea28a86",
+      "src/dvbs/profile.py": "5b5f918e920e5d63043ab76bcc7286c80f1edc28c2869b2233a34b6931467bd3",
+      "src/scenario/__init__.py": "298bfc811026775b0a59229b1976ede0871d1548948914374c8e8a17653d8fc2",
+      "src/scenario/streaming.py": "b86ca24b479766a9259e784f21af7b5479a56ac6015f57a0c4c6cd6225e7f83c",
+      "src/protocols/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/protocols/ss7.py": "36813611fae2d4ea7270cdd209a434dd6bfa803191d3fbfa503b85807d86d3e5",
+      "src/protocols/validate.py": "c86bcf130a9ce271dcfadb7d6a06085597e5abe189408f8c82fb5947af8d7940",
+      "src/protocols/wire.py": "a8be7574cf5275d23b0eb5d47765529798bf459f403bc6e577dd05a82fff2f31",
+      "src/mpegts/__init__.py": "ffaf7d30c95435d22e4cc194243a4de6c7d0a3b2acbadb894adac09207283563",
+      "src/mpegts/core.py": "4b5e9a5c67dfe21ece30cbd21a45d8ca97fdd53e77ed82d4f0d85d088b172b88",
+      "src/services/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/services/voice.py": "74bf996aca1e5d827931f8ecccdee9d463ac053c8e8414c74ab3241103ff6ea5",
+      "src/services/network.py": "51fdc2724022fbc89ff066ad7469dc93b092933c070656a11b178f96614f6617",
+      "src/channel/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/channel/model.py": "f32cac771ab8018f7bfcf20d7f74c530d41fd368340db89ff2d9f19fd27fcec6",
+      "src/fec/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/fec/core.py": "f8448345fa158cc4f763845cf472bd0911462bedc0597688e5e820c770c8712b",
+      "src/receiver/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/receiver/reconstruct.py": "53df7403061e459f5d9c24213c9c34e3dba56e802902a9515fdece7f752c6de3",
+      "src/receiver/streaming_iq.py": "2352f763bb919f304478d1a0924fedc9d1d1573368bd8d95669f5b2e9a5fb6e8",
+      "src/receiver/dsp.py": "42999e836b576f08a3f38f3926005be8938022bd8dbad1b1ac8625ed78a8e2f5",
+      "src/receiver/blind.py": "e5cd3a614b96f4d02e03b4b96dfd8ffb0637f6e3c2a88b542d345baf8fe9534e",
+      "src/evaluator/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/evaluator/compare.py": "7bbce1524661dc0c514204a236dca27bf94bfd9ca06995d647e99af04e9666ac",
+      "src/evaluator/satellite.py": "2c4efeee62204465f90045177cb4337a1650e4dc3b7db14e11954bc2d8d32167",
+      "src/framing/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/framing/burst.py": "d4e8ef644962ac83cc35f3523c460927422f8abd02e94f2d3a434f734f028802",
+      "src/transmitter/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/transmitter/generate.py": "4328df972c719eec365f991f1b6e5b368caaac8b82a4993edaaafbc4eac1e0c9",
+      "src/modulation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/modulation/qpsk.py": "7615460aa2173729fba011090c6aede1cb9be277681433a3e6160dcc128c160d",
+      "src/e1/g704.py": "6a2c624292c369dc1d9109f32349b178104309b0e786df20687594f2bdca90b1",
+      "src/e1/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/e1/mux.py": "218972b38e230a05461fd1c3ab4b0a7c5b7e38fcf405e9ae8c76697518a7e55e",
+      "tools/r3_long_duration.py": "cd20ecafb55f5e9509eecf49cad8b564facacce1407c935e9861d05491ef65ef"
+    }
+  },
+  "runs": [
+    {
+      "duration_seconds": 10,
+      "direction": "ab",
+      "bursts": 214,
+      "reference_bits": 20480000,
+      "bit_errors_on_received": 0,
+      "erased_bits": 0,
+      "pcm_octet_errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_sha256": "50dc3921f2c18af33b70adb7fc6fa872e2c5cf2c3ef5df02f1aba7502d33750a",
+      "iq_sha256": "2b6b56064057d32dcfc6f7338c30e9d311e0f3938629bb02d08cadc9662b023f",
+      "iq_bytes_processed": 642000000,
+      "cpu_tx_evaluator_seconds": 40.044850178,
+      "wall_seconds": 85.13059724494815,
+      "maxrss_tx_evaluator_kib": 259780,
+      "receiver": {
+        "incomplete_samples_bytes": 0,
+        "crc_checks": 9999,
+        "crc_errors": 0,
+        "fas_errors": 0,
+        "frames": 80000,
+        "invalid_hdlc": 0,
+        "cpu_seconds": 43.462060969,
+        "wall_seconds": 83.20336575992405,
+        "maxrss_kib": 291576,
+        "iq_sha256": "2b6b56064057d32dcfc6f7338c30e9d311e0f3938629bb02d08cadc9662b023f",
+        "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+      },
+      "services": {
+        "ss7": {
+          "reference": 16,
+          "recovered_matching": 16,
+          "extra": 0
+        },
+        "ppp": {
+          "reference": 35,
+          "recovered_matching": 35,
+          "extra": 0
+        }
+      },
+      "complete_chain": true,
+      "profile": "B",
+      "channel": {
+        "esn0_db": 12,
+        "cfo_hz": 5000,
+        "delay_samples": 3.25,
+        "iq_gain": 0.02,
+        "dc": 0.002
+      },
+      "verdict": "PASS"
+    },
+    {
+      "duration_seconds": 10,
+      "direction": "ba",
+      "bursts": 214,
+      "reference_bits": 20480000,
+      "bit_errors_on_received": 0,
+      "erased_bits": 0,
+      "pcm_octet_errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_sha256": "a542c27d56bcd6fb7d160c58a9200179472be395dc31136464868030fd3101f1",
+      "iq_sha256": "b9d2ce78c84588c8f1ec065f94c58a90ab79deafc87f2d83cb56507b155d248c",
+      "iq_bytes_processed": 642000000,
+      "cpu_tx_evaluator_seconds": 39.087643641,
+      "wall_seconds": 83.41477869916707,
+      "maxrss_tx_evaluator_kib": 259720,
+      "receiver": {
+        "incomplete_samples_bytes": 0,
+        "crc_checks": 9999,
+        "crc_errors": 0,
+        "fas_errors": 0,
+        "frames": 80000,
+        "invalid_hdlc": 0,
+        "cpu_seconds": 42.727459100999994,
+        "wall_seconds": 81.48770626541227,
+        "maxrss_kib": 291332,
+        "iq_sha256": "b9d2ce78c84588c8f1ec065f94c58a90ab79deafc87f2d83cb56507b155d248c",
+        "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+      },
+      "services": {
+        "ss7": {
+          "reference": 20,
+          "recovered_matching": 20,
+          "extra": 0
+        },
+        "ppp": {
+          "reference": 32,
+          "recovered_matching": 32,
+          "extra": 0
+        }
+      },
+      "complete_chain": true,
+      "profile": "B",
+      "channel": {
+        "esn0_db": 12,
+        "cfo_hz": 5000,
+        "delay_samples": 3.25,
+        "iq_gain": 0.02,
+        "dc": 0.002
+      },
+      "verdict": "PASS"
+    },
+    {
+      "duration_seconds": 60,
+      "direction": "ab",
+      "bursts": 1280,
+      "reference_bits": 122880000,
+      "bit_errors_on_received": 0,
+      "erased_bits": 0,
+      "pcm_octet_errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_sha256": "cb08c03727f79f24284dc7ee5faf5d798cf28ee96fff12be3a76973909102b09",
+      "iq_sha256": "0e27a3c3724028d87b0ca0c308c470c03688eca1525914ba3029ca089f0faecd",
+      "iq_bytes_processed": 3840000000,
+      "cpu_tx_evaluator_seconds": 229.361155771,
+      "wall_seconds": 476.96482631377876,
+      "maxrss_tx_evaluator_kib": 259968,
+      "receiver": {
+        "incomplete_samples_bytes": 0,
+        "crc_checks": 59999,
+        "crc_errors": 0,
+        "fas_errors": 0,
+        "frames": 480000,
+        "invalid_hdlc": 0,
+        "cpu_seconds": 245.127130152,
+        "wall_seconds": 475.1157064046711,
+        "maxrss_kib": 291924,
+        "iq_sha256": "0e27a3c3724028d87b0ca0c308c470c03688eca1525914ba3029ca089f0faecd",
+        "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+      },
+      "services": {
+        "ss7": {
+          "reference": 96,
+          "recovered_matching": 96,
+          "extra": 0
+        },
+        "ppp": {
+          "reference": 95,
+          "recovered_matching": 95,
+          "extra": 0
+        }
+      },
+      "complete_chain": true,
+      "profile": "B",
+      "channel": {
+        "esn0_db": 12,
+        "cfo_hz": 5000,
+        "delay_samples": 3.25,
+        "iq_gain": 0.02,
+        "dc": 0.002
+      },
+      "verdict": "PASS"
+    },
+    {
+      "duration_seconds": 60,
+      "direction": "ba",
+      "bursts": 1280,
+      "reference_bits": 122880000,
+      "bit_errors_on_received": 0,
+      "erased_bits": 0,
+      "pcm_octet_errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_sha256": "615aa05a30891d5c0ee5b9ffae2912f48d6fdd95de9a94b3db44a07711548137",
+      "iq_sha256": "bfcd719e14ad90821f8b105d3b9db2c289fba99a214f929f9c18283a6c479430",
+      "iq_bytes_processed": 3840000000,
+      "cpu_tx_evaluator_seconds": 230.897561993,
+      "wall_seconds": 480.56698413565755,
+      "maxrss_tx_evaluator_kib": 259900,
+      "receiver": {
+        "incomplete_samples_bytes": 0,
+        "crc_checks": 59999,
+        "crc_errors": 0,
+        "fas_errors": 0,
+        "frames": 480000,
+        "invalid_hdlc": 0,
+        "cpu_seconds": 247.380123422,
+        "wall_seconds": 478.7176834521815,
+        "maxrss_kib": 291872,
+        "iq_sha256": "bfcd719e14ad90821f8b105d3b9db2c289fba99a214f929f9c18283a6c479430",
+        "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+      },
+      "services": {
+        "ss7": {
+          "reference": 120,
+          "recovered_matching": 120,
+          "extra": 0
+        },
+        "ppp": {
+          "reference": 92,
+          "recovered_matching": 92,
+          "extra": 0
+        }
+      },
+      "complete_chain": true,
+      "profile": "B",
+      "channel": {
+        "esn0_db": 12,
+        "cfo_hz": 5000,
+        "delay_samples": 3.25,
+        "iq_gain": 0.02,
+        "dc": 0.002
+      },
+      "verdict": "PASS"
+    },
+    {
+      "duration_seconds": 300,
+      "direction": "ab",
+      "bursts": 6400,
+      "reference_bits": 614400000,
+      "bit_errors_on_received": 0,
+      "erased_bits": 0,
+      "pcm_octet_errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_sha256": "42a048d200cbc82c7057b2af8a5cbfb2e421764557c34c02b83234ae50743aaf",
+      "iq_sha256": "24ca6f9dac0e78b480221e0db69d85526ed624e7d091066525f6ff962c19e753",
+      "iq_bytes_processed": 19200000000,
+      "cpu_tx_evaluator_seconds": 1161.752823189,
+      "wall_seconds": 2401.805500322953,
+      "maxrss_tx_evaluator_kib": 260944,
+      "receiver": {
+        "incomplete_samples_bytes": 0,
+        "crc_checks": 299999,
+        "crc_errors": 0,
+        "fas_errors": 0,
+        "frames": 2400000,
+        "invalid_hdlc": 0,
+        "cpu_seconds": 1231.982736895,
+        "wall_seconds": 2400.065806790255,
+        "maxrss_kib": 293792,
+        "iq_sha256": "24ca6f9dac0e78b480221e0db69d85526ed624e7d091066525f6ff962c19e753",
+        "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+      },
+      "services": {
+        "ss7": {
+          "reference": 480,
+          "recovered_matching": 480,
+          "extra": 0
+        },
+        "ppp": {
+          "reference": 383,
+          "recovered_matching": 383,
+          "extra": 0
+        }
+      },
+      "complete_chain": true,
+      "profile": "B",
+      "channel": {
+        "esn0_db": 12,
+        "cfo_hz": 5000,
+        "delay_samples": 3.25,
+        "iq_gain": 0.02,
+        "dc": 0.002
+      },
+      "verdict": "PASS"
+    },
+    {
+      "duration_seconds": 300,
+      "direction": "ba",
+      "bursts": 6400,
+      "reference_bits": 614400000,
+      "bit_errors_on_received": 0,
+      "erased_bits": 0,
+      "pcm_octet_errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_sha256": "9af0d69b5ec57d890a1fbceeabce56f6e0069cbb8d5e6e1f9e78c9d747e78564",
+      "iq_sha256": "dfbf0953638275bf59658b8ab7c5d18415aaa3299b2221c88bc309b73c625e4c",
+      "iq_bytes_processed": 19200000000,
+      "cpu_tx_evaluator_seconds": 1165.949223269,
+      "wall_seconds": 2408.996289368719,
+      "maxrss_tx_evaluator_kib": 260764,
+      "receiver": {
+        "incomplete_samples_bytes": 0,
+        "crc_checks": 299999,
+        "crc_errors": 0,
+        "fas_errors": 0,
+        "frames": 2400000,
+        "invalid_hdlc": 0,
+        "cpu_seconds": 1234.696554145,
+        "wall_seconds": 2407.084158372134,
+        "maxrss_kib": 293640,
+        "iq_sha256": "dfbf0953638275bf59658b8ab7c5d18415aaa3299b2221c88bc309b73c625e4c",
+        "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+      },
+      "services": {
+        "ss7": {
+          "reference": 600,
+          "recovered_matching": 600,
+          "extra": 0
+        },
+        "ppp": {
+          "reference": 380,
+          "recovered_matching": 380,
+          "extra": 0
+        }
+      },
+      "complete_chain": true,
+      "profile": "B",
+      "channel": {
+        "esn0_db": 12,
+        "cfo_hz": 5000,
+        "delay_samples": 3.25,
+        "iq_gain": 0.02,
+        "dc": 0.002
+      },
+      "verdict": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "frozen_inputs_all_identical": true,
+  "frozen_cases": 40,
+  "original_failures": [
+    {
+      "case_id": "LOT2-007",
+      "seed": 965433,
+      "truth": "8PSK",
+      "expected": "8PSK",
+      "original": "UNKNOWN",
+      "posthoc": "8PSK",
+      "input_sha256": "8e5c2492405230eb5d2703cc89fe699e8e6e27eea8e83f3f5c14f38c58400524",
+      "snr_db": 14,
+      "amplitude_cv": 0.1426563681905055,
+      "coherence_2": 0.012386049573519856,
+      "coherence_4": 0.012647938691566761,
+      "coherence_8": 0.5263372281124828,
+      "high_snr_coherence8_approx": 0.5288917640463399
+    },
+    {
+      "case_id": "LOT2-012",
+      "seed": 1005028,
+      "truth": "8PSK",
+      "expected": "8PSK",
+      "original": "UNKNOWN",
+      "posthoc": "8PSK",
+      "input_sha256": "7fd6f810b09cffc6379add118c473605a127603a834435248c5f8fbbe2c4145a",
+      "snr_db": 14,
+      "amplitude_cv": 0.13782705398845166,
+      "coherence_2": 0.007700063220482987,
+      "coherence_4": 0.01908622755822554,
+      "coherence_8": 0.5202554450166562,
+      "high_snr_coherence8_approx": 0.5288917640463399
+    },
+    {
+      "case_id": "LOT2-017",
+      "seed": 1044623,
+      "truth": "8PSK",
+      "expected": "8PSK",
+      "original": "UNKNOWN",
+      "posthoc": "8PSK",
+      "input_sha256": "e8c9b93d9115d921025a8fdceffb08acbea68190d69f3655617e4cef0246a945",
+      "snr_db": 14,
+      "amplitude_cv": 0.1370311874472211,
+      "coherence_2": 0.013203247797971952,
+      "coherence_4": 0.013440542051380722,
+      "coherence_8": 0.5353384879920371,
+      "high_snr_coherence8_approx": 0.5288917640463399
+    },
+    {
+      "case_id": "LOT2-022",
+      "seed": 1084218,
+      "truth": "8PSK",
+      "expected": "8PSK",
+      "original": "UNKNOWN",
+      "posthoc": "UNKNOWN",
+      "input_sha256": "770ad90868de56bc7aca6ba09e4b691a75c859d626b141dd44ad0190e2c86578",
+      "snr_db": 14,
+      "amplitude_cv": 0.13671837803040382,
+      "coherence_2": 0.024640157190630247,
+      "coherence_4": 0.010881648086873625,
+      "coherence_8": 0.5168801659928496,
+      "high_snr_coherence8_approx": 0.5288917640463399
+    },
+    {
+      "case_id": "LOT2-027",
+      "seed": 1123813,
+      "truth": "8PSK",
+      "expected": "8PSK",
+      "original": "UNKNOWN",
+      "posthoc": "UNKNOWN",
+      "input_sha256": "1b680a043d7f5db97d3a6eb096d9649aaf7141b5f39cc5403200a06bc86e0c9a",
+      "snr_db": 14,
+      "amplitude_cv": 0.13944837510483404,
+      "coherence_2": 0.02650666940889589,
+      "coherence_4": 0.021796219563626578,
+      "coherence_8": 0.5186578360804672,
+      "high_snr_coherence8_approx": 0.5288917640463399
+    },
+    {
+      "case_id": "LOT2-032",
+      "seed": 1163408,
+      "truth": "8PSK",
+      "expected": "8PSK",
+      "original": "UNKNOWN",
+      "posthoc": "8PSK",
+      "input_sha256": "abf0733b75b385c13fab90a3b5bb2686928ceeebf3e810a7b1dc609f71ff8d44",
+      "snr_db": 14,
+      "amplitude_cv": 0.1400016715801579,
+      "coherence_2": 0.03439346452414277,
+      "coherence_4": 0.004975325477941256,
+      "coherence_8": 0.530182615025899,
+      "high_snr_coherence8_approx": 0.5288917640463399
+    },
+    {
+      "case_id": "LOT2-037",
+      "seed": 1203003,
+      "truth": "8PSK",
+      "expected": "8PSK",
+      "original": "UNKNOWN",
+      "posthoc": "8PSK",
+      "input_sha256": "8c19c030b64831494473c1f3f7b73479f95b890d7fce7e1e0f7a8bb80e289b1e",
+      "snr_db": 14,
+      "amplitude_cv": 0.13858446447559933,
+      "coherence_2": 0.030372488026921336,
+      "coherence_4": 0.06967274777601704,
+      "coherence_8": 0.5232070059481518,
+      "high_snr_coherence8_approx": 0.5288917640463399
+    }
+  ],
+  "posthoc_threshold": 0.52,
+  "development_grid": [
+    {
+      "threshold": 0.3,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.31,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.32,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.33,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.33999999999999997,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.35,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.36,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.37,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.38,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.39,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.4,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.41000000000000003,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.42000000000000004,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.43000000000000005,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.44,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.45,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.46,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.47000000000000003,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.48000000000000004,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.49,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.5,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.51,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.52,
+      "correct": 30,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.53,
+      "correct": 28,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.54,
+      "correct": 25,
+      "false_positive": 0
+    },
+    {
+      "threshold": 0.55,
+      "correct": 24,
+      "false_positive": 0
+    }
+  ],
+  "confusion": {
+    "original": [
+      {
+        "truth": "8PSK",
+        "prediction": "8PSK",
+        "count": 1
+      },
+      {
+        "truth": "8PSK",
+        "prediction": "UNKNOWN",
+        "count": 7
+      },
+      {
+        "truth": "BPSK",
+        "prediction": "BPSK",
+        "count": 8
+      },
+      {
+        "truth": "QPSK",
+        "prediction": "QPSK",
+        "count": 8
+      },
+      {
+        "truth": "UNKNOWN",
+        "prediction": "UNKNOWN",
+        "count": 16
+      }
+    ],
+    "posthoc": [
+      {
+        "truth": "8PSK",
+        "prediction": "8PSK",
+        "count": 6
+      },
+      {
+        "truth": "8PSK",
+        "prediction": "UNKNOWN",
+        "count": 2
+      },
+      {
+        "truth": "BPSK",
+        "prediction": "BPSK",
+        "count": 8
+      },
+      {
+        "truth": "QPSK",
+        "prediction": "QPSK",
+        "count": 8
+      },
+      {
+        "truth": "UNKNOWN",
+        "prediction": "UNKNOWN",
+        "count": 16
+      }
+    ]
+  },
+  "original_accuracy": 0.825,
+  "posthoc_accuracy": 0.95,
+  "revision_status": "post-hoc candidate; no production classifier change; no new independent validation claim",
+  "cause": "8th angular moment attenuated by AWGN at 14 dB; approximate exp(-m^2/(4*EsN0)) near fixed .55 cutoff; amplitude CV gate is not the failing gate",
+  "distinct_from_dvbs": true
+}

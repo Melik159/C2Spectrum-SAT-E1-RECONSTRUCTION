@@ -1,0 +1,77 @@
+{
+  "config": {
+    "scenario": "voice",
+    "seconds": 38.0,
+    "esn0_db": 12.0,
+    "awgn": true,
+    "cfo_hz": 5000.0,
+    "delay": 3.25,
+    "iq_gain": 0.02,
+    "dc": 0.002,
+    "seed": 4710000
+  },
+  "runs": [
+    {
+      "direction": "ab",
+      "reference_bits": 77824000,
+      "bit_errors": 0,
+      "erased_bits": 0,
+      "e1_exact": true,
+      "crc_errors": 0,
+      "crc_checks": 37999,
+      "fas_errors": 0,
+      "frames": 304000,
+      "continuous_crc_interpretation": true,
+      "ss7_units": 16,
+      "ppp_units": 0,
+      "invalid_hdlc": 0,
+      "receiver_sha256": "6e0ccf556153259090cc35d9dbaff1bbb3c831196cad3ef600235e0044d04d81",
+      "rss_kib": 291440,
+      "services": {
+        "direction": "ab",
+        "receiver_only": true,
+        "timestamps_valid": true,
+        "time_convention": "relative to surviving E1 bytes; gaps are not reconstructed",
+        "ip_packets": 0,
+        "http_bytes": 0,
+        "http_sha256": null,
+        "tls_secrets_available": false
+      }
+    },
+    {
+      "direction": "ba",
+      "reference_bits": 77824000,
+      "bit_errors": 0,
+      "erased_bits": 0,
+      "e1_exact": true,
+      "crc_errors": 0,
+      "crc_checks": 37999,
+      "fas_errors": 0,
+      "frames": 304000,
+      "continuous_crc_interpretation": true,
+      "ss7_units": 24,
+      "ppp_units": 0,
+      "invalid_hdlc": 0,
+      "receiver_sha256": "b14644f8a482d0b41895985500f94fac7499e4a46c7e09c80e229711df1651e7",
+      "rss_kib": 291256,
+      "services": {
+        "direction": "ba",
+        "receiver_only": true,
+        "timestamps_valid": true,
+        "time_convention": "relative to surviving E1 bytes; gaps are not reconstructed",
+        "ip_packets": 0,
+        "http_bytes": 0,
+        "http_sha256": null,
+        "tls_secrets_available": false
+      }
+    }
+  ],
+  "segments": 6,
+  "acquisition_restarts_between_segments": true,
+  "profile": "B",
+  "verdict": "PASS",
+  "qualification": "EXPERIMENTAL",
+  "packet_timestamps": "relative to surviving E1 bytes; invalid as original chronology when erased gaps exist",
+  "historical_results_modified": false,
+  "wall_seconds": 684.8670671249274
+}

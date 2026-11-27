@@ -1,0 +1,76 @@
+{
+  "verdict": "PASS",
+  "review_date": "2026-11-27",
+  "method": "Full-page rendering and contact-sheet inspection, plus pixel-file comparison and reinspection of all changed final pages; mechanical text/bounds checks are separate",
+  "articles": [
+    {
+      "document": "ARTICLE_EN",
+      "format": "owner_documents",
+      "pages": 29,
+      "changed_pages": [
+        "page-01.png",
+        "page-02.png",
+        "page-29.png"
+      ],
+      "pdf_sha256": "7dd026e993f20ba893a26de91806b583a0729fd90ae617b20e8480edba1ec867",
+      "visual_review": "All pages reviewed; final changed-page renders inspected after author and link-color updates"
+    },
+    {
+      "document": "ARTICLE_FR",
+      "format": "owner_documents",
+      "pages": 30,
+      "changed_pages": [
+        "page-01.png",
+        "page-02.png",
+        "page-03.png",
+        "page-04.png",
+        "page-05.png",
+        "page-06.png",
+        "page-07.png",
+        "page-08.png",
+        "page-09.png"
+      ],
+      "pdf_sha256": "7458d4f9d3334e79f4981dce72130fb12074cd119e1a31ba1828409d7f946516",
+      "visual_review": "All pages reviewed; final changed-page renders inspected after author and link-color updates"
+    },
+    {
+      "document": "ARTICLE_EN",
+      "format": "office_render",
+      "pages": 38,
+      "changed_pages": [
+        "page-01.png",
+        "page-33.png",
+        "page-34.png",
+        "page-37.png"
+      ],
+      "pdf_sha256": "50bc2742da4ff492a7a10b2bba76a5c13e0f3ecff3a76eed0ef3a73e99920f3d",
+      "visual_review": "All pages reviewed; final changed-page renders inspected after author and link-color updates"
+    },
+    {
+      "document": "ARTICLE_FR",
+      "format": "office_render",
+      "pages": 38,
+      "changed_pages": [
+        "page-01.png",
+        "page-02.png",
+        "page-03.png",
+        "page-33.png",
+        "page-34.png"
+      ],
+      "pdf_sha256": "709a6162fabf3c8da1de7aa8cf654d3277a13deae737be4c5a51f071b2446775",
+      "visual_review": "All pages reviewed; final changed-page renders inspected after author and link-color updates"
+    }
+  ],
+  "guides": {
+    "TeX_pages": [
+      2,
+      2
+    ],
+    "ODT_pages": [
+      3,
+      3
+    ],
+    "all_pages_reviewed": true
+  },
+  "limitations": "Editorial/technical review, not peer review or publisher acceptance"
+}

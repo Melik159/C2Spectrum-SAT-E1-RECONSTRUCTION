@@ -1,0 +1,2528 @@
+[
+  {
+    "path": "ARTICLE_EN.tex",
+    "source_sha256": "ff4fa5b286058ed4ada9c91c20ba1c3ff4efd4456b69c0b4ed7028ccdde6f898",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "ARTICLE_FR.tex",
+    "source_sha256": "2830216a8df9092ee7ac1d64cde5586f5fd2ae2ef7a7a0c6d809fb642b3e8867",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "appendices/r4/EN.tex",
+    "source_sha256": "7d51be3229ad65c5c170adfbd8a4a0492ca83566ee26c272ca285115df278cd4",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "appendices/r4/FR.tex",
+    "source_sha256": "5a6c852a36dd57e3aace6cde8994dbf291ec6e746b4c68c1bf8626f3def17f1e",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "article/r4/assets/siunitx/COPYRIGHT",
+    "source_sha256": "d7f9a14c6f223e71df0329ad164351d2188291cc20a385a30c83f21eaa42de61",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "article/r4/assets/siunitx/LPPL.txt",
+    "source_sha256": "565545b9d56394e8b78fa57330d97992c6f4e7238a81e9268348c1553b05b328",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "article/r4/assets/siunitx/NOTICE.txt",
+    "source_sha256": "89ecd413fd241c3a240dc8c92f2a7f7b56ef113caf9fe24e7403e5e70e23a685",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "article/r4/assets/siunitx/siunitx-abbreviations.cfg",
+    "source_sha256": "526bb8393497ad31f50ab801c87cd964ee51d74e4fcc9c7c394080109ccbf52b",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "article/r4/assets/siunitx/siunitx-binary.cfg",
+    "source_sha256": "ff0d94b367bdc4ad9df678074ec452b8791bc5bb8c26bdbd8eb0fc54a3fb878b",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "article/r4/assets/siunitx/siunitx.sty",
+    "source_sha256": "a27b92e649d442933c6442a1da2eb01589545108d77bea758d12ea8d6f25eba7",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "article/r4/preamble.tex",
+    "source_sha256": "a6bd642ebfc79d491cd0eff5ed175f025d3c2ab0d2a96f88e962da97e541f47b",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "article/r4/tables_EN.tex",
+    "source_sha256": "1f90e7b557996bb558ad75da139b2f52b7b14df0a7c0f673bd661d90d249376c",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "article/r4/tables_FR.tex",
+    "source_sha256": "1e261399824d992e848bf6de45d711ff10738b080cb47aadb0a455907dfd44d7",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/dialogues_timing.json",
+    "source_sha256": "c7a85a07f5655c6050b9969f2b5b32960679d5c614b0d469e63ed67d1189db1d",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/figures/hellschreiber_conversation_01.pdf",
+    "source_sha256": "590e51412bc44efbfc1456013e98401485821549af5801e430bf09f82c8936eb",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/figures/hellschreiber_conversation_02.pdf",
+    "source_sha256": "00d4ec59e8b24f7058e79eeba523e114a53858ec1a4aae29bb076bae631ba31d",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/figures/hellschreiber_conversation_03.pdf",
+    "source_sha256": "a09011b98ead9ead99308c7af74f71137bed48fb93c32dc0af7b0e0feb6717da",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/figures/hellschreiber_conversation_04.pdf",
+    "source_sha256": "4c964ec033c23c325b04ec70a56e5fb692419c8c08108b2b71a1520bb9b87075",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/figures/hellschreiber_conversation_05.pdf",
+    "source_sha256": "ed4351b1de062ec0368ed947e27dd3fd08154956e8bbaa2d5d4f98df8638b169",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/figures/hellschreiber_conversation_06.pdf",
+    "source_sha256": "654d9f8da590aac95f0935326cce0ca46d5b781ef39cfb3e3a42fb4ccc3ce445",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/figures/hellschreiber_conversation_07.pdf",
+    "source_sha256": "2a8e999e6db418bb73ac74ce623f4803f90a16f6c53132f9a57759aeb394b061",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/figures/hellschreiber_conversation_08.pdf",
+    "source_sha256": "e645b6293f7c1304e8c064704bcfb4b5f0a60c810a7ea58bcfafa3cabb02ddb5",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/figures/spectrogram_conversation_01.pdf",
+    "source_sha256": "b86c07b25929f9d372bb8fd76baa9dfe45654c8a0619473281c792b36f46bb95",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/figures/spectrogram_conversation_02.pdf",
+    "source_sha256": "cd345749831c948228731a31b05005b5d9fcb981926d64dedad499083cb97058",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/figures/spectrogram_conversation_03.pdf",
+    "source_sha256": "2495b1eb7f244aa32e9c99dcafa2f6c6075a5fd883e43b468206f63f8f6a6eb2",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/figures/spectrogram_conversation_04.pdf",
+    "source_sha256": "5833e55a2130fe6cffe052b388034620c9a6d07b4fc4455df403259e97ab0434",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/figures/spectrogram_conversation_05.pdf",
+    "source_sha256": "296dd93143ddbd0ad3ba6089f5252193941b5acc1d300ac7d33628dc20845a43",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/figures/spectrogram_conversation_06.pdf",
+    "source_sha256": "c21ffb59933fa4dfaee225da8b305bd46188e9b7d6c6a40300ffde441a2863d1",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/figures/spectrogram_conversation_07.pdf",
+    "source_sha256": "bf66ca2f9c2bf925c7220d793a0c72181fdfdac949596cbbc36bb33fb4f8b19e",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/figures/spectrogram_conversation_08.pdf",
+    "source_sha256": "aeadf066c46e159aa2577f209b7a6fc87f372a27298a0170cf6d5e57f51f0328",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/generated_wav/conversation_01_ab_source.wav",
+    "source_sha256": "26407245e59677005693c5c9d4dccdc2c57b988fbf6145acc3dfe3dea3a79e38",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/generated_wav/conversation_01_ba_source.wav",
+    "source_sha256": "dcd04cce087a924ab4df622598376c361fc82076da63bb11a5699f9ab2be1696",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/generated_wav/conversation_02_ab_source.wav",
+    "source_sha256": "14fd26e44f05dc7cab3a8e907191b76f5c4af06ef5610ccf41d318d70fc62e2d",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/generated_wav/conversation_02_ba_source.wav",
+    "source_sha256": "d17e3faab48aa347d9a3b4e9b7d6fac7a9c204f5ad5471f8aeffe92f8fa26cfc",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/generated_wav/conversation_03_ab_source.wav",
+    "source_sha256": "fcd6b6867f6df19b889ab5399b608c84ab49b36c4ff41fcfe02f5b734b1d695f",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/generated_wav/conversation_03_ba_source.wav",
+    "source_sha256": "1234dad4c643b47b1c88abbe26db80823b8d452e54e19ce52668811a10a56cb8",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/generated_wav/conversation_04_ab_source.wav",
+    "source_sha256": "996d38fd89e404919ac5b2d5d771022f7a11a1f8523426397a8fcd84f67ead82",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/generated_wav/conversation_04_ba_source.wav",
+    "source_sha256": "75e15dde05b9c5f355bed5ae9d2d0fab5fe99720444b4791af061e655f84a693",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/generated_wav/conversation_05_ab_source.wav",
+    "source_sha256": "43540de7789e1df90d1b9c65b864c6ca37d2c5bbfbb824950bdaefdaf9c4e83d",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/generated_wav/conversation_05_ba_source.wav",
+    "source_sha256": "c399da947d45e615c354b270246d62f8a5d0d595bbef6675d701b7b41308d6db",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/generated_wav/conversation_06_ab_source.wav",
+    "source_sha256": "1982f080b555cfa21e8219ec0a7b3fbf037d469fcb01273820905b494fed9bdf",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/generated_wav/conversation_06_ba_source.wav",
+    "source_sha256": "e72cabbe7fc43e472ecfd2cfaabcbf0e3f2ee7cf313250ac9e51c1dd69f6dab4",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/generated_wav/conversation_07_ab_source.wav",
+    "source_sha256": "9a98a9f5179c296ae8cd254786d27d2cc0be0bb1feb440d5296a871eac976291",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/generated_wav/conversation_07_ba_source.wav",
+    "source_sha256": "0eb689eedf34d3ded1ff8ee8fbc3ac51397121e51d914e6d8931c92b6c2b5851",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/generated_wav/conversation_08_ab_source.wav",
+    "source_sha256": "a9bac639808efcdafc2ca96255d4eb9571d505605c5e7f191f3eb27823263672",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/generated_wav/conversation_08_ba_source.wav",
+    "source_sha256": "86078ea76415b9eacdf5dbbd96e67c2444502a26b81599f71c723b7d390ff418",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_alaw/conversation_01_ab.alaw",
+    "source_sha256": "ac0989990b0478cb309d34ea54433c834d570597d0b6d406cc424f040b7d727b",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_alaw/conversation_01_ba.alaw",
+    "source_sha256": "a46551b159e70dfd25157fdb5a68b9a1df893889e8465389de1b119b923b8361",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_alaw/conversation_02_ab.alaw",
+    "source_sha256": "dd509bb2aa324608bae7d5ace8480cbb039e47ad898302560acbc92da57e1e84",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_alaw/conversation_02_ba.alaw",
+    "source_sha256": "c3cd22b6f47ce3cf236bffa9cc05f178a19ba0a750139f05d8dc29ed20d864d5",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_alaw/conversation_03_ab.alaw",
+    "source_sha256": "1e537caa39738926d4edbcb78b8276882528ecd8ce74327d55202383e7847b1e",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_alaw/conversation_03_ba.alaw",
+    "source_sha256": "5b7eaee0a9e57cb34b97b6070a424ad565f6fc09c8b43c702ea1275fe7ad0af2",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_alaw/conversation_04_ab.alaw",
+    "source_sha256": "8a1a5e45196cc62200a6137968bbb7561b8238f05d078e270b30448014e344fd",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_alaw/conversation_04_ba.alaw",
+    "source_sha256": "00150add4b8eec543a410b6c6fd5fd819db718b7b4dbf338d17abcbee1ba8c1a",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_alaw/conversation_05_ab.alaw",
+    "source_sha256": "556a3768d79e616da8a56cd74deb704034097e65e6842c46394c8811a635c132",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_alaw/conversation_05_ba.alaw",
+    "source_sha256": "1e46355338853edc218801e94a24c7f2b5bb566fc37db0f8b95bc8b7603c2820",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_alaw/conversation_06_ab.alaw",
+    "source_sha256": "77037a94b96a9771eae3d0fe5da05e5886f255d1f2a261d788af13dd4f3ae176",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_alaw/conversation_06_ba.alaw",
+    "source_sha256": "6f7f8f7846eee726e6b134accfdbc2bb8846283cb9aa219ae939bf24d769863e",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_alaw/conversation_07_ab.alaw",
+    "source_sha256": "4249487470f9ca2b9bf305ab6b83cfec8adc7fb2757dc8448dda6c8f78bf02ca",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_alaw/conversation_07_ba.alaw",
+    "source_sha256": "b3fc2fc4821990e8dc3fcf05cd406de9f6e9f273e76c0bc431b4385af77f928a",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_alaw/conversation_08_ab.alaw",
+    "source_sha256": "78f3e6e9781e9d2c960c226ae2da98a06fce3477a8d4035015a3b0231e8bee08",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_alaw/conversation_08_ba.alaw",
+    "source_sha256": "01afe4798d0d27d9bf7e62217675c19770b7abbe84bec8d9cbe9f585a191f857",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_wav/conversation_01_ab.wav",
+    "source_sha256": "c7603c98306edf4124a03327d93eb7fd0a74eabcf574250f28644cf8a99bb6f5",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_wav/conversation_01_ba.wav",
+    "source_sha256": "7e185e7437d3556c59869240e99df220c8c8ac739ee6201db31b48025caa894b",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_wav/conversation_02_ab.wav",
+    "source_sha256": "bc6eef8b5e9f777d978112b87fd8b16adef4f63e6ac45204bf4518d546e818fb",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_wav/conversation_02_ba.wav",
+    "source_sha256": "514ed4e3c5e9ed75e10261c8561cec97f9087075f58e4a011b000d2db7e52469",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_wav/conversation_03_ab.wav",
+    "source_sha256": "16f5de16f305ae69d65262426d4d4bcfe459f4dcb4e53421400d64b5475ae781",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_wav/conversation_03_ba.wav",
+    "source_sha256": "6196ca4323d64b58f4c81871716bd561781a4f2859f8f691f1c615a5ae9dde6a",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_wav/conversation_04_ab.wav",
+    "source_sha256": "6595d1dc6565e43440ff864fe7193edc4d803ca5f7a84a44c01e05d292191d50",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_wav/conversation_04_ba.wav",
+    "source_sha256": "b7f6e38c8bc6ec605a3fee630bc56cef846e41cbfc49acbcf5300087f504a451",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_wav/conversation_05_ab.wav",
+    "source_sha256": "1b82dd4d79bf2c0ba6d247f4f024abbcf8e46c172c6d948d1a72e73873564aa5",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_wav/conversation_05_ba.wav",
+    "source_sha256": "f1cf4d9ea2d9cbebff9b0146070320b642b14fccacf3f211a281cd4519a005b8",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_wav/conversation_06_ab.wav",
+    "source_sha256": "eaad401ceb9e3143568d16a382e762cda1a28767ffe26d12ea29e31de52e426f",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_wav/conversation_06_ba.wav",
+    "source_sha256": "9f1ad8e779afbcaa134c32b2172d63c68185264c8aba27ff37e23cd11e875f44",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_wav/conversation_07_ab.wav",
+    "source_sha256": "19dc7b3b7a8e0b104934e560730e157afab3a3ca8d144a2293a4df61a3779cb2",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_wav/conversation_07_ba.wav",
+    "source_sha256": "ada70d78839b016090bb33bbdb8b5f92c03251490b6ef5b486a6696b70bb6ec0",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_wav/conversation_08_ab.wav",
+    "source_sha256": "ce1e2748d4aa2a71a67631c66d49a7e1d2448866f7cfc76170ddd76435dcdc31",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reconstructed_wav/conversation_08_ba.wav",
+    "source_sha256": "a08613a29445c129f14beb91756f3aaad2b2a3640374532491135fe9c186ef59",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_alaw/conversation_01_ab.alaw",
+    "source_sha256": "ac0989990b0478cb309d34ea54433c834d570597d0b6d406cc424f040b7d727b",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_alaw/conversation_01_ba.alaw",
+    "source_sha256": "a46551b159e70dfd25157fdb5a68b9a1df893889e8465389de1b119b923b8361",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_alaw/conversation_02_ab.alaw",
+    "source_sha256": "dd509bb2aa324608bae7d5ace8480cbb039e47ad898302560acbc92da57e1e84",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_alaw/conversation_02_ba.alaw",
+    "source_sha256": "c3cd22b6f47ce3cf236bffa9cc05f178a19ba0a750139f05d8dc29ed20d864d5",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_alaw/conversation_03_ab.alaw",
+    "source_sha256": "1e537caa39738926d4edbcb78b8276882528ecd8ce74327d55202383e7847b1e",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_alaw/conversation_03_ba.alaw",
+    "source_sha256": "5b7eaee0a9e57cb34b97b6070a424ad565f6fc09c8b43c702ea1275fe7ad0af2",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_alaw/conversation_04_ab.alaw",
+    "source_sha256": "8a1a5e45196cc62200a6137968bbb7561b8238f05d078e270b30448014e344fd",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_alaw/conversation_04_ba.alaw",
+    "source_sha256": "00150add4b8eec543a410b6c6fd5fd819db718b7b4dbf338d17abcbee1ba8c1a",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_alaw/conversation_05_ab.alaw",
+    "source_sha256": "556a3768d79e616da8a56cd74deb704034097e65e6842c46394c8811a635c132",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_alaw/conversation_05_ba.alaw",
+    "source_sha256": "1e46355338853edc218801e94a24c7f2b5bb566fc37db0f8b95bc8b7603c2820",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_alaw/conversation_06_ab.alaw",
+    "source_sha256": "77037a94b96a9771eae3d0fe5da05e5886f255d1f2a261d788af13dd4f3ae176",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_alaw/conversation_06_ba.alaw",
+    "source_sha256": "6f7f8f7846eee726e6b134accfdbc2bb8846283cb9aa219ae939bf24d769863e",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_alaw/conversation_07_ab.alaw",
+    "source_sha256": "4249487470f9ca2b9bf305ab6b83cfec8adc7fb2757dc8448dda6c8f78bf02ca",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_alaw/conversation_07_ba.alaw",
+    "source_sha256": "b3fc2fc4821990e8dc3fcf05cd406de9f6e9f273e76c0bc431b4385af77f928a",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_alaw/conversation_08_ab.alaw",
+    "source_sha256": "78f3e6e9781e9d2c960c226ae2da98a06fce3477a8d4035015a3b0231e8bee08",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_alaw/conversation_08_ba.alaw",
+    "source_sha256": "01afe4798d0d27d9bf7e62217675c19770b7abbe84bec8d9cbe9f585a191f857",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_01_ab_alaw_decoded.wav",
+    "source_sha256": "c7603c98306edf4124a03327d93eb7fd0a74eabcf574250f28644cf8a99bb6f5",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_01_ab_telephone.wav",
+    "source_sha256": "edccbd841c04d49c8f33f35793fbd34442c32ba024108ee5d3e9ae7c17eda8c6",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_01_ba_alaw_decoded.wav",
+    "source_sha256": "7e185e7437d3556c59869240e99df220c8c8ac739ee6201db31b48025caa894b",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_01_ba_telephone.wav",
+    "source_sha256": "4782eee729e42380f50a206b688871a433ba12b517a95163081ec185a3bbad2f",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_02_ab_alaw_decoded.wav",
+    "source_sha256": "bc6eef8b5e9f777d978112b87fd8b16adef4f63e6ac45204bf4518d546e818fb",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_02_ab_telephone.wav",
+    "source_sha256": "eda226a8185077cac5200296491f01944442233e7456348d32f505245089acbd",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_02_ba_alaw_decoded.wav",
+    "source_sha256": "514ed4e3c5e9ed75e10261c8561cec97f9087075f58e4a011b000d2db7e52469",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_02_ba_telephone.wav",
+    "source_sha256": "64a3b86d96649e9348ebf81633c8c62e83e78f9f04cf73182744c7c56b58f083",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_03_ab_alaw_decoded.wav",
+    "source_sha256": "16f5de16f305ae69d65262426d4d4bcfe459f4dcb4e53421400d64b5475ae781",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_03_ab_telephone.wav",
+    "source_sha256": "15aa8da67108afb9638ffb6d4fa872bc7a1aae7c12aaba9de099c8a8d63b4e3a",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_03_ba_alaw_decoded.wav",
+    "source_sha256": "6196ca4323d64b58f4c81871716bd561781a4f2859f8f691f1c615a5ae9dde6a",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_03_ba_telephone.wav",
+    "source_sha256": "2cfcec7833fd67c9e54efb9e17f49fae5bfbdd6f04c3e3bb8e2d9eb4672f3001",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_04_ab_alaw_decoded.wav",
+    "source_sha256": "6595d1dc6565e43440ff864fe7193edc4d803ca5f7a84a44c01e05d292191d50",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_04_ab_telephone.wav",
+    "source_sha256": "7f98f75f688215fffb1b452a71516fda1651aabacfc5bf5f01b812bf568bb38b",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_04_ba_alaw_decoded.wav",
+    "source_sha256": "b7f6e38c8bc6ec605a3fee630bc56cef846e41cbfc49acbcf5300087f504a451",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_04_ba_telephone.wav",
+    "source_sha256": "61bd20d4769da89e99a3fb725e4573ab129cf571ecd74f3074281bb9a612f58c",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_05_ab_alaw_decoded.wav",
+    "source_sha256": "1b82dd4d79bf2c0ba6d247f4f024abbcf8e46c172c6d948d1a72e73873564aa5",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_05_ab_telephone.wav",
+    "source_sha256": "dec7e2cf7b630fb50a2cecb98d612740784b67f16360d14df272dc9d1bb80505",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_05_ba_alaw_decoded.wav",
+    "source_sha256": "f1cf4d9ea2d9cbebff9b0146070320b642b14fccacf3f211a281cd4519a005b8",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_05_ba_telephone.wav",
+    "source_sha256": "c3acf068ec7a83ffcfc0289f7bc274d8596656c1fe28adc6d36cfe5d6ae5ae4f",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_06_ab_alaw_decoded.wav",
+    "source_sha256": "eaad401ceb9e3143568d16a382e762cda1a28767ffe26d12ea29e31de52e426f",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_06_ab_telephone.wav",
+    "source_sha256": "b408ef03306212aa7fc5cc3b5dcdae4bed2a816e23506cefff07ae0ddcbbcb6c",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_06_ba_alaw_decoded.wav",
+    "source_sha256": "9f1ad8e779afbcaa134c32b2172d63c68185264c8aba27ff37e23cd11e875f44",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_06_ba_telephone.wav",
+    "source_sha256": "669f259e01ba48faff43048828e699eb8fd892310fcd691ee079c4afc4a3566a",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_07_ab_alaw_decoded.wav",
+    "source_sha256": "19dc7b3b7a8e0b104934e560730e157afab3a3ca8d144a2293a4df61a3779cb2",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_07_ab_telephone.wav",
+    "source_sha256": "a549738505e810fe037ff60e04b21e747c3640cab77e4d0d30d6c404b458cd61",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_07_ba_alaw_decoded.wav",
+    "source_sha256": "ada70d78839b016090bb33bbdb8b5f92c03251490b6ef5b486a6696b70bb6ec0",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_07_ba_telephone.wav",
+    "source_sha256": "b312865eabaacdbc98b6b37f6a0bede13ee5d5042d7ee1a0f033cd385c431957",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_08_ab_alaw_decoded.wav",
+    "source_sha256": "ce1e2748d4aa2a71a67631c66d49a7e1d2448866f7cfc76170ddd76435dcdc31",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_08_ab_telephone.wav",
+    "source_sha256": "b8a0a2860b85c4d8fd6630e0c3413a3dfed8c44d28991e7bb5bf92343552c095",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_08_ba_alaw_decoded.wav",
+    "source_sha256": "a08613a29445c129f14beb91756f3aaad2b2a3640374532491135fe9c186ef59",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "artifacts/r3_voice_extension/reference_wav/conversation_08_ba_telephone.wav",
+    "source_sha256": "657335a0644876f58602273f5e64801a50ef62265068f51073785f456bdc2237",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/ablation.npz",
+    "source_sha256": "0d42cd80b3138f9a2e248fcf49a9b572b525f6289cd0df3e7b2f357005ba0a6b",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/ablation.pdf",
+    "source_sha256": "69d7b75a85836ba5b0333e52988c5a66be944f016ebbf4061e6ef3ac3b76bb99",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/ablation.svg",
+    "source_sha256": "b1c11778f6b746ec76d2ca40737ca71962817d9b58a037a5625ddba03d8e66bf",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/architecture.npz",
+    "source_sha256": "948d2f191a56879e70ea3c2e0d55935b4231e0bab470586b0b264104c6120854",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/architecture.pdf",
+    "source_sha256": "7273df200631f934d4a078d2cdfeb1f0967090d6debc3ab6464d5f8ee9397b8b",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/architecture.svg",
+    "source_sha256": "a7344e8906a84d6639ab07420156cc1c70a3be4e1488503bca964d61fad25a2e",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/ber_evm.npz",
+    "source_sha256": "6addf884edd3f6774503a5b56081f9d5ab2f09a0769745ffa94b4846aa820d70",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/ber_evm.pdf",
+    "source_sha256": "63eee9702ea0ebacbd77cf564488c89e0e4ae3e09695909651bb35a4ebee348e",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/ber_evm.svg",
+    "source_sha256": "bd129fd3e55b21784ac758215aaa8c8473dd3f6c930f0836808fee0b48a7f888",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/classifier_limits.npz",
+    "source_sha256": "688c01cb51f6e42861a71a525597ab38a9d6393b31d8e319bbfdbdc0e3412193",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/classifier_limits.pdf",
+    "source_sha256": "bee960a7e9668ada7eac0f5ea89be2edbf6d28edc8a3e333946db1bdf55ba3c0",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/classifier_limits.svg",
+    "source_sha256": "9a07c912ecf50ed72d32d5103dcdc2370972e4fb5ea9b19e148b9d8f7ef05229",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/constellations.npz",
+    "source_sha256": "c5c8a6ad9c5f793492a0c2c01fc7a82b19639222e6f2eed63ea9d228265e1b35",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/constellations.pdf",
+    "source_sha256": "8d530c8d454acbd7740a674328ce677d512a1b9f701b1461bcc31a8fa006294a",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/constellations.svg",
+    "source_sha256": "d83c771ac08a138cb651dc6e0776018969a1df2112a0f3f5b8f1724d5d3c2c17",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/cross_layer.npz",
+    "source_sha256": "900e842f5356375e728d2a497aebc619252d014c03d5fe4ee1ca3cd1a23f8d5f",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/cross_layer.pdf",
+    "source_sha256": "2ed98b9bb5f33d39789fa6caacee4e79678c18184181a8ac5ea91d289caa01dc",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/cross_layer.svg",
+    "source_sha256": "bcf4fc6d328b4bc789e52b53b29c09f28e2c235b3b2a97d452245ba206dd9413",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/e1_layout.npz",
+    "source_sha256": "4b1d97eed54be1ba84b647ae5c9529d6b1ced59a34c09efb5432e100b109b85e",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/e1_layout.pdf",
+    "source_sha256": "482039a942d0140119d145676679693b06534bf67fec6b8f73f895fc57c36758",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/e1_layout.svg",
+    "source_sha256": "e9ec0c264b8456edcae3f96f18ba1d8c2faec48a54fb1aa1f10b64cfc7fdb296",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/entropy.npz",
+    "source_sha256": "3ec826d8d6e7e5a7561f9ee0e8776ba0bc91ceab34bec1aee1938e8b768a37df",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/entropy.pdf",
+    "source_sha256": "f1c9c189090591eb2cf4ca489d1bc2837a81e098d70c2dfccc620ad6e53c78ce",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/entropy.svg",
+    "source_sha256": "2fffeee3289f00ec1cd015e05f71fc75df5ab504bb76656df6da4c570a1da97d",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/eye.npz",
+    "source_sha256": "251d595b51e27235ec447a8db933fce3e172ce74e822af2060b1092edce65a57",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/eye.pdf",
+    "source_sha256": "085402d7b84ce413d829feee19ab4234ea6c4de7c64cf3c738d5b538977967b9",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/eye.svg",
+    "source_sha256": "7644dfa6589d295ed8065f504b40d544247d750471910e0584c499860bf504f1",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/fas_crc.npz",
+    "source_sha256": "5d17aed988baa088cb71f789499b344232ff3fc80f3b270351edf7202c8639fc",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/fas_crc.pdf",
+    "source_sha256": "17e805100f029883aebfc07bf78ae865676db5e682ffc677b12680567360a4de",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/fas_crc.svg",
+    "source_sha256": "e4fe4a3eb4bfd5b7b6b323babc80c5a6a2ca3004548021dbd91080fbd3bca5a8",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/fec_chain.npz",
+    "source_sha256": "9cf3744640eed3da018dd175f9f9bfa03fed4448ca4ebf6e02db4d5ec1102822",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/fec_chain.pdf",
+    "source_sha256": "059e668a842e9a84facc36ce51f0971159989504db6a944ddf45cbd31ddb3bce",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/fec_chain.svg",
+    "source_sha256": "36eb2e720e457918d35aa1aab4a41a9563f46a4a32ccb15b89e3592cf4c21376",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/geometry.npz",
+    "source_sha256": "f9bb68c45d4d90a3b0c457bfc7aebda8739c650d098b3b873690568b7facebcd",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/geometry.pdf",
+    "source_sha256": "c75860580b5c96d32158f93945e56c1ad900ca1931d0ea1005090c2988bd6a06",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/geometry.svg",
+    "source_sha256": "04487e60297376144189c3127fd188e1adb614a7f4278c66b04ff31b3a684c6a",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/http_recovery.npz",
+    "source_sha256": "3bdba83a9cd3535e6c119be61b6dc52e46aef2df79f2c7ae29032d95b2ae95a6",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/http_recovery.pdf",
+    "source_sha256": "2821f26d483869fded26ae787473fffccba9d5503156edbc6687163382fc4468",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/http_recovery.svg",
+    "source_sha256": "de3db07b36e353e6cfaa0fa3f79d14e8df6be80b8b463693eacd8e61f337a30a",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/interleaver.npz",
+    "source_sha256": "1a03990f8983517843a9f164ea5dc2636d7bf412a58f26d851a1fe0fed676081",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/interleaver.pdf",
+    "source_sha256": "2987666ee77484420e5f78e7f57a38250ffcb123dffe3f8a499fc2d380b9a4bd",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/interleaver.svg",
+    "source_sha256": "00fb50bf3913b87ef17016c1acf1a1383e15ebc155580f2c10f1107656c26735",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/isup_pcm.npz",
+    "source_sha256": "fe28964d6fd642b866648c494eb7c83ce072246d8157a74826a73dccb2508cce",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/isup_pcm.pdf",
+    "source_sha256": "69f29db919002c0fccd77ae1c91cc497d34d27f5146e77889bb0f9f5897f09a7",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/isup_pcm.svg",
+    "source_sha256": "dda72e427433f5a8f6ba6180554d0ad6df33375cf686fa16d8d4a0f4555a2069",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/link_budget.npz",
+    "source_sha256": "3faa8ae92e4b72b643ea4bfa7e5b982104ada88918b6de2956cc1aa25758ee85",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/link_budget.pdf",
+    "source_sha256": "4eb29694f822a7aa76c8bcbfbc92c58c4a9d327448ea4a7d584f94862f0d7c10",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/link_budget.svg",
+    "source_sha256": "74e865686ca4e891ef1e61a838f37b35e6f5615fec503fd937cba40dcdeff812",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/mtp_stack.npz",
+    "source_sha256": "5f7af3897d564bd17168620e0ef60d38b04121a2bcef68258238024576dd97b8",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/mtp_stack.pdf",
+    "source_sha256": "abc0d5df54ebee7916fc72c4b8aff3c6ac9cad54b6ae31a3af905df72889212b",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/mtp_stack.svg",
+    "source_sha256": "2255e3e7d893bb0ffa9eff09614354ead961d9e66b03436d6ea95326fb22ee37",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/pcm_spectrograms.npz",
+    "source_sha256": "f9a43c722c8b911c47ce99aac5f42e462db27f5a4bea0b06dc9af4ffc2edaa01",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/pcm_spectrograms.pdf",
+    "source_sha256": "f1fbd9f198dab7347d0d5ecf0e0ca2c087d01e8d7d8c9ca1f25170737c47e499",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/pcm_spectrograms.svg",
+    "source_sha256": "d156d57f3d4e281e30eb5b0ecc2f0853452007b5975d1d1d396047a821795eaa",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/performance.npz",
+    "source_sha256": "807c98c0139763e3fe0552f3b4a93a06a43bc5ae1686c728477609b46b1168e1",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/performance.pdf",
+    "source_sha256": "e316a5dd42f1425912a44a19cb97c38d7199eb40f649969e50d9779e896481c1",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/performance.svg",
+    "source_sha256": "acbbefa84c4e8edcc172a2c226f014f7f5a1ed261081777ceb36daa07e425f28",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/raster_period.npz",
+    "source_sha256": "a123d655f625c6f4f5675b362a244e19c8434072fb8c67fc434c11fddee8ee34",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/raster_period.pdf",
+    "source_sha256": "07a8b60cd29c7fe09501a85bad4e17a9392306dbecb3d94fb0c7e27d463d2b44",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/raster_period.svg",
+    "source_sha256": "cb68940ac4af69a7b213fc2e792348e80e96b07e2daa2e6881ff2f1f3b869687",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/raster_stages.npz",
+    "source_sha256": "1a665a893a59cfaada62d35dd16a00c269696cfa3d7b365023a7313375cdbeed",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/raster_stages.pdf",
+    "source_sha256": "2db3dd4d1f6067a42f76174f93428bcae59c003619459827b0928aa1c07641f2",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/raster_stages.svg",
+    "source_sha256": "bc1cf73e3bf2c671433b79a3e41868b360b23f12832fcfb3ccf3afd78ef55764",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/reliability.npz",
+    "source_sha256": "724eaf9d3e41215ef1180fe081a6a553ce5b4966ba6842cc740d87dec17db2e8",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/reliability.pdf",
+    "source_sha256": "edde0c7608f6f21fa59afb2e369d6e3ae0eef0e1208a92beb781560868162a64",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/reliability.svg",
+    "source_sha256": "86d486af532967d7895106589ae95fed949beee139feb955009b9c92ccf6c603",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/rrc.npz",
+    "source_sha256": "f1204a12fc99387121cd949999ad0f319dae856f22642d91b654cbd31d151201",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/rrc.pdf",
+    "source_sha256": "ea8e2ac170bc880ab106d07d02c47256172469c6ab50e40e51f8972a39a6708b",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/rrc.svg",
+    "source_sha256": "b8641d3837a91a3c9b34eb88f18a4ede3baa26e81d3d0efac79c93e0915dd2df",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/rs_corrections.npz",
+    "source_sha256": "d2c29cfbea6bad9357d3b7668148e80bca99f270b26975e059cebaafe6c9a52e",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/rs_corrections.pdf",
+    "source_sha256": "3b5979937f4a9e4f48c4ba79817d131a94305337665dbf46b55e5c22dc3a6d98",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/rs_corrections.svg",
+    "source_sha256": "661c18182214fab73b3ded60428bc56a18b20181d4c3ff3fd0a5b1ede718f505",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/sms_flow.npz",
+    "source_sha256": "c8b12dc3ffb956bf0b7d934b570e68d3d5c588f47baf7e92dd366dca00adb187",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/sms_flow.pdf",
+    "source_sha256": "730603254b3f34463c579b7e24772740b15326a95cdcc40c62c904d513dea781",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/sms_flow.svg",
+    "source_sha256": "b301256cf0129b10432645af830c6956e1ec084964550cc6470cf5b8fef2f703",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/spectrum.npz",
+    "source_sha256": "cafa4b9bdf584b12edc8bdc895db6fa73901b2683b2d6366eafc0a88141b00e5",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/spectrum.pdf",
+    "source_sha256": "7682d4d685efc2e87345e2def336035dc6656652cf0eaf604efa4aff18f5232a",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/spectrum.svg",
+    "source_sha256": "ad0aa2e2396d5d16a2ede6ed20762f8a412d4761ec3f5e67cd924299819e8446",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/synchronization.npz",
+    "source_sha256": "4c3b5329354041611aa11d5b5dc521edf3cef2bc4851c754b339c31b9bcb1728",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/synchronization.pdf",
+    "source_sha256": "6f7953de5d009c41372bcdb3244919a504b0dea73eae743bbdda48503c44ecca",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/synchronization.svg",
+    "source_sha256": "8d2587df8321214b6aecfe27afe0fd8308a59824e44361d4791d8c36eb354d44",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/tcp_session.npz",
+    "source_sha256": "2ccb07ed6d92e047a03564041670f97729d7e092aa433e8f0b0c5bf562481ecc",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/tcp_session.pdf",
+    "source_sha256": "6436fbaae366fded8e94071eb453c59964a5f6b69d5df4a0d639c3c545c652b8",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/tcp_session.svg",
+    "source_sha256": "ed1c2b777461de75ecd241211b45f1743b51c208ca58143f9ed68a51988fa2be",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/timeslot_activity.npz",
+    "source_sha256": "5b00ab32a585f01ac0c1ed29f56060d7c37e393c0916e4f5046ed81176d2d0ac",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/timeslot_activity.pdf",
+    "source_sha256": "1fd784e2983cef5993dbf760e636e798fbc6a1ffafad54012239a10d4e1ab4db",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/timeslot_activity.svg",
+    "source_sha256": "0b4db3f05be77c65f096a47efc771a9e557a705e4ffe481c59e3dd31b4f4cabe",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/tls_records.npz",
+    "source_sha256": "b91e55555b2dfa6c01a7b20e7140e1292b880b1997d35613938ceef272d76fd3",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/tls_records.pdf",
+    "source_sha256": "831a87e600e8f075363f58727dfe39f4764b8045f1e379d482c37c182633be3a",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/tls_records.svg",
+    "source_sha256": "1afa21082ea355786ce0eb05412e1acdcadc9ae9ec3fe7469fe3d3c33c29ce9e",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/waterfall.npz",
+    "source_sha256": "b94991c3c0037219c65552c11062f59d804084c206a57827cf94d11bff99c8f3",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/waterfall.pdf",
+    "source_sha256": "65fb9ec96ef5f008ea26dd7208c9c12efeb910de267c76d44d55d5d857c09721",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "figures/r4/waterfall.svg",
+    "source_sha256": "a8d7b0f87a2afafcbef26a06e9d5e185b26a3484c2a69d4fdedf9a95923596aa",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/app.py",
+    "source_sha256": "54dc2c2e349a3481f51cad0505d983a08e0319ca041aa198ba53c0ca5d002ee8",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/catalog.json",
+    "source_sha256": "38690349907a0a1990be83165b77552f45c79f33ffaa9645eae62b69529e8c63",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/historical_1/ab.e1.gz",
+    "source_sha256": "790ca211efb6281747b677d7c5298e15a8c97129a49e227ce735d265cd64099f",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/historical_1/activity.npz",
+    "source_sha256": "33e0f6c0ff2b5c6172d51db5456e0dd10a0047bf9a73d1018d86391da56e1fbf",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/historical_1/ba.e1.gz",
+    "source_sha256": "ad78fa5c41c71ac6529368c304db2063ace9ac21fc9681edad92b4ef6e92f923",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/historical_1/capture_checks.json",
+    "source_sha256": "b7efb97e3c79b087f87a8909c3e6a122aa60bb659419bd3da5d0913593d58fab",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/historical_1/http_body.bin",
+    "source_sha256": "731025c1cf6fbd824c6ef1aaab6b6a6a8a0e14d3fa55d0f4b3c97f6a59fa1b55",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/historical_1/ip.pcapng",
+    "source_sha256": "c6d18e146ab00c984297db980d4f3fc7c294f4f1478f372799f354f85df60442",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/historical_1/ip_tshark.tsv",
+    "source_sha256": "40b87f3a1692dcf5d25738b79d0566adeb7877eb87cab4c5cb5990b272b40bcc",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/historical_1/ppp.pcapng",
+    "source_sha256": "f1df181a78dc973c0ac17715835c28c8d34f0b66873ecbfbaeb0ad994f00c2e9",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/historical_1/ppp_tshark.tsv",
+    "source_sha256": "40b87f3a1692dcf5d25738b79d0566adeb7877eb87cab4c5cb5990b272b40bcc",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/historical_1/services.json",
+    "source_sha256": "af08832c8c9e7e471a764850fa60b19c9f2d15de41a8ecd192d8ef954751385e",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/historical_1/ss7.pcapng",
+    "source_sha256": "3ebaa83ccb8d54a74466b3f8e698f48446820caeb7b6119e66176474e6ad57fa",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/historical_1/ss7_tshark.tsv",
+    "source_sha256": "30223d7da54c92b156c53b097f32366673c6bb444f6ce60245714c4725ae479d",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_10/activity.npz",
+    "source_sha256": "2bc9b57e78e9bc348f3983d864c169e5b33ad5d006a982f8539cd1d109e034ee",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_10/capture_checks.json",
+    "source_sha256": "b6dcebf40a211ab805dce36832da12926bb61bc9efc95eb81ae78385acca6775",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_10/http_body.bin",
+    "source_sha256": "731025c1cf6fbd824c6ef1aaab6b6a6a8a0e14d3fa55d0f4b3c97f6a59fa1b55",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_10/ip.pcapng",
+    "source_sha256": "3ce129e840040896bbb9650ecdcf46348814cfe67435cc48a381ffe9e5070082",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_10/ip_tshark.tsv",
+    "source_sha256": "d1bbddc437223d17a5bc8eb71084d0070875c02f98ad317c7c863547904e325e",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_10/ppp.pcapng",
+    "source_sha256": "e4d07e1cc707f48904c77dd34f06df67a7f47a5f74f64a409fee0ce53b234889",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_10/ppp_tshark.tsv",
+    "source_sha256": "d1bbddc437223d17a5bc8eb71084d0070875c02f98ad317c7c863547904e325e",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_10/services.json",
+    "source_sha256": "a159a7d0d64a4a680294b3dc45664656c4ecbc1f5eea1a2750ebedc0f3103a36",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_10/ss7.pcapng",
+    "source_sha256": "1edac6bcd33b199135c5f3e63971e2177e1b6f64333d8f4f8ca52e0440c44051",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_10/ss7_tshark.tsv",
+    "source_sha256": "35ad0a68e019e5395729cd57af145341a279dc76962a4c9fa48de30e497c2f10",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_300/activity.npz",
+    "source_sha256": "b207de440b6ba4a263eab55f3d8387ed43bb9da896324bf8aa43a33b04dd2bc5",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_300/capture_checks.json",
+    "source_sha256": "f8aa412cdd66b15408ded5232bc29bb40fc48e79d789b1306fd30f70e79cd6e3",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_300/http_body.bin",
+    "source_sha256": "731025c1cf6fbd824c6ef1aaab6b6a6a8a0e14d3fa55d0f4b3c97f6a59fa1b55",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_300/ip.pcapng",
+    "source_sha256": "f10ab80a6288acd20f5d801624fcff3ef24872ec7fdf5db051c8e6c366f9a476",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_300/ip_tshark.tsv",
+    "source_sha256": "b6a588a7e622eb67faa6581630c4971cf51d4dd6e2f4744b8ed73e176ef6e636",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_300/ppp.pcapng",
+    "source_sha256": "5d664a8ba1799ed6abd84cdf433083384b30bf774dda23901cce40df1cadd54f",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_300/ppp_tshark.tsv",
+    "source_sha256": "b6a588a7e622eb67faa6581630c4971cf51d4dd6e2f4744b8ed73e176ef6e636",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_300/services.json",
+    "source_sha256": "723a9574849e4a2383819441d178911e51309ea2fb98bf1c4f28c527970c3e45",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_300/ss7.pcapng",
+    "source_sha256": "47ba5de098fdaed102fd1b783877d6a3a9c5a7b4c6b5c0be2c7afbe9937b8d7f",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_300/ss7_tshark.tsv",
+    "source_sha256": "590c14f66fe72d426b35853235a4c175ad3565b8b93605961538b9aa19b1b275",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_60/activity.npz",
+    "source_sha256": "850c42ef1131aedc00e17d1dcd5c72f408330da40d28826871a357efe647d87e",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_60/capture_checks.json",
+    "source_sha256": "aacea00780b00e6c9720315ba1a6d6daefa609e9b20d1d58b9ea3ad261ae9716",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_60/http_body.bin",
+    "source_sha256": "731025c1cf6fbd824c6ef1aaab6b6a6a8a0e14d3fa55d0f4b3c97f6a59fa1b55",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_60/ip.pcapng",
+    "source_sha256": "e9ed5773a697a2d24a51a8eecec13a9d9a92ac5e2a9ff27ec14caab996893a4c",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_60/ip_tshark.tsv",
+    "source_sha256": "3ff6755162d4bd26af2ff3c37c2aa602d481e786debf90715b458ce2a458cdbe",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_60/ppp.pcapng",
+    "source_sha256": "b87da0904653cfb40dd63ca2d400e6971f64b3ba010ec9968be21cd7f7562088",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_60/ppp_tshark.tsv",
+    "source_sha256": "3ff6755162d4bd26af2ff3c37c2aa602d481e786debf90715b458ce2a458cdbe",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_60/services.json",
+    "source_sha256": "31629f11a70b2687ac7852468c8562648685c4500b4626529c2828d86ebf18ab",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_60/ss7.pcapng",
+    "source_sha256": "0ee6b902ec59f88ceafd1ff313cc5592309089c25d4925c4cba5cb6363f2a7f4",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/r3_60/ss7_tshark.tsv",
+    "source_sha256": "ea25af9b5ebdf33bb01f572ef0ab8c8254e5b4fce0ae6f324bf2c5444791dcbd",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/voice_38/ab.e1.gz",
+    "source_sha256": "d1ce88eb4201fb0e36ecd04c183351e7e9bc64bc88355516012e18c8c0d2eb16",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/voice_38/activity.npz",
+    "source_sha256": "f8aa189684fdd6e1666e854a08292e1ade58fcdeadc6ea4fd56544c58518d2aa",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/voice_38/ba.e1.gz",
+    "source_sha256": "59175207f708b3129fad266479fcae96a19fab085c31e115e4b0cff8753a80cf",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/voice_38/capture_checks.json",
+    "source_sha256": "9716704e2e72a9e7bde56590648062ea87a920a4f9bf4724ef6671bc35a2ad93",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/voice_38/ip.pcapng",
+    "source_sha256": "536fa0d803f1680d33d66d626a828ceed061401a739f0b900eefb0786a82c634",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/voice_38/ip_tshark.tsv",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/voice_38/ppp.pcapng",
+    "source_sha256": "6dc256491b4d180384216fe8e7254aa5530dd761b02e57fe241cf74171b5a010",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/voice_38/ppp_tshark.tsv",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/voice_38/services.json",
+    "source_sha256": "cb7ff6c31f4fdd2867368868b7ab42552fba54ed917e43cd1383eebd4ccb1c07",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/voice_38/ss7.pcapng",
+    "source_sha256": "c5ad7107e72a630271d0085242f72f5768bd8720e5653d9df2d7a55479eff402",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/data/voice_38/ss7_tshark.tsv",
+    "source_sha256": "214cb2f15fa54e74f6b0af18620b11d31f1bba68d970cd35546295331fd64f14",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/engine_version.json",
+    "source_sha256": "2e8117f10cafd717da7cdf4bdb52616a0e1db867223e674fecaee53240ccf1a1",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/requirements-hashed.lock",
+    "source_sha256": "7a45f9a1f8e98105ea9b8756eae46689dec0b812ea238afffba05fb446cd352b",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "gui/requirements.lock",
+    "source_sha256": "d2044db06e1ebb5a5fad038df3d27efdbd158c0a8c7f63b17c436c7cb67d3ce4",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "pyproject.toml",
+    "source_sha256": "3dbefc812caa9d77aeb92f9467f6a27024f587b5486e6f525a67c2dc784a14da",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "references.bib",
+    "source_sha256": "c632791db4f754a25c3d10f839c55040fd4dca30b99e99e7570e80fd1ffc7a54",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/integration_history.json",
+    "source_sha256": "87b7009dd05ecc9bcf4c4e3080346bf31a8276fec93e9e7369d1f9bbb66c9f9a",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/link_budget.json",
+    "source_sha256": "880ca3406a225afd92cece0afaccd46a2d23206a3b32ae7973afc7747e66e223",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/8psk_analysis.json",
+    "source_sha256": "6877650760f92de9b5a7cb867d05f92df0aaa3f03d72f76cb8d29ebd42c3a725",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/8psk_replay.csv",
+    "source_sha256": "fe70abe5462830de8c64528eb75c2615291b96efbbfcfa63e766c34c7146f762",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/8psk_sweep.csv",
+    "source_sha256": "b4e2d720f8a080ecf5f97697f69d9f881b9b4f3db981d207b79fcf2216b69397",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/ablation.csv",
+    "source_sha256": "3e5673cf05be3786927cf284444abd8b2b9b0ec1c312dc6cd4ebfeb48be7e670",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/ablation_ba.csv",
+    "source_sha256": "1c2753ed32a4e5d420779c59e7a63ac08022d387b95f26f75e4ba25fb9b9641d",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/ablation_ba_initial.csv",
+    "source_sha256": "1c2753ed32a4e5d420779c59e7a63ac08022d387b95f26f75e4ba25fb9b9641d",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/ablation_initial.csv",
+    "source_sha256": "ac05e92bc6cf1bcdb555b68cae41b1037a5e11b63585afb6b23314eb9f939d35",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/ablation_initial_negative.json",
+    "source_sha256": "9deacb0543a360bbd5392e4efe5fd1b0c6838be201f874d6ad75de1bb6c6ac92",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/ablation_metadata.json",
+    "source_sha256": "7cdc14ab9a8163308480b1b012bf08c868a83e604395fe5be9e7843d48d1b051",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/ablation_metadata_ba.json",
+    "source_sha256": "8981f3e371903a7e6d452acdcc1460a39bb5998e51e9c4ba7636ab8dea022b8d",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/ablation_pdus.json",
+    "source_sha256": "76f0e33bdf7debdcaa09753ad6bb5b1c01996ae93b3855e88b037e2406411d54",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/ablation_pdus_ba.json",
+    "source_sha256": "05dc3627bce2b0319c4d0f8bb3ef65738cfad88e0027db32963dbf7f54dff784",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/ablation_summary.json",
+    "source_sha256": "4cafd9b927539e31ce70e583dc2d72a21cb4101e110b1c2da82447dfc481b542",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/burst_ablation.csv",
+    "source_sha256": "9fef800f41d8399bf5a50fcb5689fbbb7dcf961199406cfe8f8e646af0de750a",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/burst_ablation_metadata.json",
+    "source_sha256": "6e65df19a5b95f0f6ace92753c3c4e11b71aa7ba63da2d3867ed9773121f0f82",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/cross_layer.json",
+    "source_sha256": "36c1ad86a9cafd6b1c19d571789408fd4e8e878b5f91b90cb7470c86c8037997",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/cross_layer_ablation.csv",
+    "source_sha256": "070deadfe2ad44a880616b27bc62c87c71847e1607e94e4cc8d7495df9b461ee",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/energy_audit.json",
+    "source_sha256": "c29a9dde325c8bd6cab1b4d37fba59244c3026d5f1e5430d002e49693953d210",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/flush_test_negative_cause.json",
+    "source_sha256": "2385061552007c844ca1be98cfe0c5fc251b782f789578f8ae119185e5c225b5",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/interoperability_baseline.json",
+    "source_sha256": "c2d27bb5298754b9081ddfc623737a236b13b78da156ac23458b1b564fd1054b",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/interoperability_fixed.json",
+    "source_sha256": "74e9c3394bc7d10e7189523d78f83909c3385323337a5a7f5c27aa37ec79cc67",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/long_bursts/10_ab.jsonl.gz",
+    "source_sha256": "1cc887bbb7ad34aa5fb61a2367fca42fcf12e451e91876539fdbdb40f887f010",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/long_bursts/10_ba.jsonl.gz",
+    "source_sha256": "0fa58a8ce9f963ab99da182a39c154276959f3702bc6c818dac1f269e54cc3b0",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/long_bursts/300_ab.jsonl.gz",
+    "source_sha256": "510fb5496e037d42e9111cf24b5065a17cfb53f9390c3bcece4a2ab58f065e27",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/long_bursts/300_ba.jsonl.gz",
+    "source_sha256": "dad890109e2bdb592595cec1d2fa72b1dfba2744cb21963fe6330a0b92677a59",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/long_bursts/60_ab.jsonl.gz",
+    "source_sha256": "e115a3c101e5fa1f1bc96f19f28c09695ecd1ba9c190600d29f0d436c3ff4d91",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/long_bursts/60_ba.jsonl.gz",
+    "source_sha256": "ce91102fb8c86ba7c6ca917f97e4dd8eebbe3934c26b90edaf7522c0ef836886",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/long_dependence.json",
+    "source_sha256": "71459094466d18bafa3f147914ab4cf158ced607b823897ea21f294c0ccf98aa",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/long_duration.json",
+    "source_sha256": "856914954553f5465d1274d14bede5c25bf3a2fedb84e29d4412412282b9f58e",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/long_duration_initial.json",
+    "source_sha256": "43292d74f7d956b8e997511e5bd6184d311a4657e9d192d90328a4f374b56252",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/long_duration_initial_negative.json",
+    "source_sha256": "f748c0d828cfbae9fe8f5feba175240b54836e8e0dd11cda8e36d11b08e65fa0",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/long_metrics.json",
+    "source_sha256": "01d59d4637530ecc0b8e52aed8b741efc9126160c85421d42d01284aafe90cdd",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/monte_carlo_replay.csv",
+    "source_sha256": "deed7c510ad12cb15663cdd961884ff07d5d17a8534f060adfa073a801e65b01",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/replay_sources/ablation_ab.e1.gz",
+    "source_sha256": "d04c9824458a5ab144275c657e75075bb65c61bc21796a27e67f887c907d6585",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/replay_sources/ablation_ba.e1.gz",
+    "source_sha256": "d080c3c7ca471414fd6ee97dbce414d3292a1f5a855623bad754412455f7c39a",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/replay_sources/ablation_file.json",
+    "source_sha256": "731025c1cf6fbd824c6ef1aaab6b6a6a8a0e14d3fa55d0f4b3c97f6a59fa1b55",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/replay_sources/file_10.json",
+    "source_sha256": "731025c1cf6fbd824c6ef1aaab6b6a6a8a0e14d3fa55d0f4b3c97f6a59fa1b55",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/replay_sources/file_300.json",
+    "source_sha256": "731025c1cf6fbd824c6ef1aaab6b6a6a8a0e14d3fa55d0f4b3c97f6a59fa1b55",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/replay_sources/file_60.json",
+    "source_sha256": "731025c1cf6fbd824c6ef1aaab6b6a6a8a0e14d3fa55d0f4b3c97f6a59fa1b55",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/replay_sources/long_10_ab_receiver.e1.gz",
+    "source_sha256": "1ca2a8ad4e1c61efc5041b52acf1abbe0c6b5008545197d6140002b21750a906",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/replay_sources/long_10_ab_transmitter.e1.gz",
+    "source_sha256": "1ca2a8ad4e1c61efc5041b52acf1abbe0c6b5008545197d6140002b21750a906",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/replay_sources/long_10_ba_receiver.e1.gz",
+    "source_sha256": "487fb6964daf68f90d8989503fc6bf4ae1681fb030e6864acb2cb1f8bcecaac7",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/replay_sources/long_10_ba_transmitter.e1.gz",
+    "source_sha256": "487fb6964daf68f90d8989503fc6bf4ae1681fb030e6864acb2cb1f8bcecaac7",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/replay_sources/long_300_ab_receiver.e1.gz",
+    "source_sha256": "ada1237ec96d8bc6feb8edf17a986696af8d52926dc69530db953f885b8339dd",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/replay_sources/long_300_ab_transmitter.e1.gz",
+    "source_sha256": "ada1237ec96d8bc6feb8edf17a986696af8d52926dc69530db953f885b8339dd",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/replay_sources/long_300_ba_receiver.e1.gz",
+    "source_sha256": "bd40085cd0e90f7e95a9fe2269b604946a27a3ca021edd3603b6faabcf39f9dd",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/replay_sources/long_300_ba_transmitter.e1.gz",
+    "source_sha256": "bd40085cd0e90f7e95a9fe2269b604946a27a3ca021edd3603b6faabcf39f9dd",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/replay_sources/long_60_ab_receiver.e1.gz",
+    "source_sha256": "9a6aef72ed78893bfe51cd8132f905f8bcef767fd5958633d396707e0aa022fd",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/replay_sources/long_60_ab_transmitter.e1.gz",
+    "source_sha256": "9a6aef72ed78893bfe51cd8132f905f8bcef767fd5958633d396707e0aa022fd",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/replay_sources/long_60_ba_receiver.e1.gz",
+    "source_sha256": "0ab3f0ef0f9b84283a90ee5f651fde31f7e7da1f767fe8bc0812b2df02c1aecc",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/replay_sources/long_60_ba_transmitter.e1.gz",
+    "source_sha256": "0ab3f0ef0f9b84283a90ee5f651fde31f7e7da1f767fe8bc0812b2df02c1aecc",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/replay_sources/network_10.json",
+    "source_sha256": "348d31403a95c8789b0ee36cdcf4764b00c1b4d9743f2f378afaaa19bd9c7fec",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/replay_sources/network_300.json",
+    "source_sha256": "e89ec32b176a05868b06ef732f5e5f2ff804851723c6ab2eaa23974240cb3a26",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/replay_sources/network_60.json",
+    "source_sha256": "9ad25da1237c67bc6ff03b83973f74aafaaf749856da29f04e3048bc4891024f",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/stage_matrix.csv",
+    "source_sha256": "c7969916f274b8e50351a364c45783da884eed683f58f884a5dc0abd681ffd8c",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/stage_matrix_final.csv",
+    "source_sha256": "5f0e8ebb9e848a5e75eaf45b7e4fd3e2a086efc0864215fa98a359fe3685d3f1",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3/statistics.json",
+    "source_sha256": "448df8e960b4aac7db5a47a8383b50c1452579582351a098b1b95cbc6250464d",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r3_voice_extension/qualification.json",
+    "source_sha256": "13df449a1cc98a2e9dfe8fc693b71bd93fc70423253048218cc04fdb1d3e8f84",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r4/diagnostic_arrays.npz",
+    "source_sha256": "50d9b78bdc8b3b19f0856ca30d5d5aa9afa377569a9f160a989f13b45d2c9c9a",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r5/voice_reexecution/historical_comparison.json",
+    "source_sha256": "a811acf2374a6c8115bdb6b41adf94d4f117de57fa6830da2d3249dff553ce26",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "results/r5/voice_reexecution/result.json",
+    "source_sha256": "08ad93e024287a0ba7c878dc2796e97cedaa4525c51bc84918516251ef1a242d",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/channel/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/channel/model.py",
+    "source_sha256": "f32cac771ab8018f7bfcf20d7f74c530d41fd368340db89ff2d9f19fd27fcec6",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/dvbs/__init__.py",
+    "source_sha256": "865d4ce44e4e88b3654658c838344ffcad4aa6285fe717da128f6cc45ea28a86",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/dvbs/profile.py",
+    "source_sha256": "5b5f918e920e5d63043ab76bcc7286c80f1edc28c2869b2233a34b6931467bd3",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/e1/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/e1/g704.py",
+    "source_sha256": "6a2c624292c369dc1d9109f32349b178104309b0e786df20687594f2bdca90b1",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/e1/mux.py",
+    "source_sha256": "218972b38e230a05461fd1c3ab4b0a7c5b7e38fcf405e9ae8c76697518a7e55e",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/evaluator/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/evaluator/compare.py",
+    "source_sha256": "7bbce1524661dc0c514204a236dca27bf94bfd9ca06995d647e99af04e9666ac",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/evaluator/erasure.py",
+    "source_sha256": "7d37457d722376b7ecca5ae41fb339db18674f2a108871d41c4b3231f0e024b0",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/evaluator/satellite.py",
+    "source_sha256": "2c4efeee62204465f90045177cb4337a1650e4dc3b7db14e11954bc2d8d32167",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/fec/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/fec/core.py",
+    "source_sha256": "f8448345fa158cc4f763845cf472bd0911462bedc0597688e5e820c770c8712b",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/framing/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/framing/burst.py",
+    "source_sha256": "d4e8ef644962ac83cc35f3523c460927422f8abd02e94f2d3a434f734f028802",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/modulation/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/modulation/qpsk.py",
+    "source_sha256": "7615460aa2173729fba011090c6aede1cb9be277681433a3e6160dcc128c160d",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/mpegts/__init__.py",
+    "source_sha256": "ffaf7d30c95435d22e4cc194243a4de6c7d0a3b2acbadb894adac09207283563",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/mpegts/core.py",
+    "source_sha256": "4b5e9a5c67dfe21ece30cbd21a45d8ca97fdd53e77ed82d4f0d85d088b172b88",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/protocols/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/protocols/ss7.py",
+    "source_sha256": "36813611fae2d4ea7270cdd209a434dd6bfa803191d3fbfa503b85807d86d3e5",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/protocols/validate.py",
+    "source_sha256": "c86bcf130a9ce271dcfadb7d6a06085597e5abe189408f8c82fb5947af8d7940",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/protocols/wire.py",
+    "source_sha256": "a8be7574cf5275d23b0eb5d47765529798bf459f403bc6e577dd05a82fff2f31",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/receiver/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/receiver/blind.py",
+    "source_sha256": "e5cd3a614b96f4d02e03b4b96dfd8ffb0637f6e3c2a88b542d345baf8fe9534e",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/receiver/dsp.py",
+    "source_sha256": "42999e836b576f08a3f38f3926005be8938022bd8dbad1b1ac8625ed78a8e2f5",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/receiver/publication_trace.py",
+    "source_sha256": "786b8e39c7faefdd1fc6ce76da9fef3bbdd53f7186ffd09db10ecf369612f190",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/receiver/reconstruct.py",
+    "source_sha256": "53df7403061e459f5d9c24213c9c34e3dba56e802902a9515fdece7f752c6de3",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/receiver/streaming_iq.py",
+    "source_sha256": "2352f763bb919f304478d1a0924fedc9d1d1573368bd8d95669f5b2e9a5fb6e8",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/sate1_gui/__init__.py",
+    "source_sha256": "b1e1de07f69d19fe5c78f73847b3ab4d2b9c88a7795040a354495b535bbd57b7",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/sate1_gui/app.py",
+    "source_sha256": "d19c38224e09defc4a49d13c1455dc266579ec92baad1166d63009d2c79f44e1",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/sate1_gui/cli.py",
+    "source_sha256": "b3bd1fffd500bb29bc61db366cc0b8d3d45d3c73e0669c59c458a4949769f6b3",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/sate1_gui/common.py",
+    "source_sha256": "45f566dc1a789e0f05f086f2d37499ed4651243395326d01f652319164877e87",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/sate1_gui/data.py",
+    "source_sha256": "2696752f122e43e71c07095503f5595786317067452623eeba773b490e79013e",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/sate1_gui/isolation.py",
+    "source_sha256": "44a3e250496b017b3ac5d2ed30656a71fe3565c648f2ce895ffd4fc478e47470",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/sate1_gui/jobs.py",
+    "source_sha256": "7dd6027cf5773bee43fa1699c52926b088af44843ccb66298cba6348fcccef87",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/sate1_gui/plots.py",
+    "source_sha256": "4f9f8ab71ac6ba267bd0bfe6ed4e1fab31f67f89f2b9630f7bf16d801f003485",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/sate1_gui/recover.py",
+    "source_sha256": "bf691e6c27c16da5695738d1f6d99bd3a2b7d81bd4832086b66ddc59a35ce1f9",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/sate1_gui/replay.py",
+    "source_sha256": "2099d50c2d67e4318efa6ff07d7f0e7f88be7aab626805a95517ab536a3005dd",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/sate1_gui/reports.py",
+    "source_sha256": "b0f677bfcee56e02dc06b3ff3bdcc75a5f3f211abdb3890e6822915ca88c0614",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/sate1_gui/worker.py",
+    "source_sha256": "51c3e87e73d37188ada0574a58702749026cdbc1b4f073d6e4b05466cc8f7bed",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/scenario/__init__.py",
+    "source_sha256": "298bfc811026775b0a59229b1976ede0871d1548948914374c8e8a17653d8fc2",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/scenario/streaming.py",
+    "source_sha256": "b86ca24b479766a9259e784f21af7b5479a56ac6015f57a0c4c6cd6225e7f83c",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/scenario/voice_extension.py",
+    "source_sha256": "d584293a3eda73f01a8c50cb3a31b606c5e991dcea2859a84be12b9cdc954c2c",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/services/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/services/conversation.py",
+    "source_sha256": "341930e8f7049e7e1c4b5bb32715848830eb676243ecfef9f60a99ca0a9715b0",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/services/network.py",
+    "source_sha256": "51fdc2724022fbc89ff066ad7469dc93b092933c070656a11b178f96614f6617",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/services/voice.py",
+    "source_sha256": "74bf996aca1e5d827931f8ecccdee9d463ac053c8e8414c74ab3241103ff6ea5",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/transmitter/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "src/transmitter/generate.py",
+    "source_sha256": "4328df972c719eec365f991f1b6e5b368caaac8b82a4993edaaafbc4eac1e0c9",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "tests/test_blind.py",
+    "source_sha256": "c7979d2ad006f01bc5aad664465f52426e37f03827f494245f6c9425bb056d6b",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "tests/test_core.py",
+    "source_sha256": "d67fa398e6576d5bba206def5dfd53710cf7528995472abd40cba58ab9e7cc53",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "tests/test_monte_carlo.py",
+    "source_sha256": "cbbfad7e44fdb8d10a8ed7392d8d42ac106f7e2433f90f36d1ce76bf1f714ead",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "tests/test_normative.py",
+    "source_sha256": "f7f5213091a3f0f4547fb6206b70a9067d961929368af3779c6118488f5d60a3",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "tests/test_protocol_state.py",
+    "source_sha256": "28edcbea41affd0994cb1ab5886d5f67218c1feea833c9f42b65641ae143d49f",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "tests/test_r3_dvbs.py",
+    "source_sha256": "723aa402daab1665a296847afaadd636789e10f038ebc1e45a86c2e19189caed",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "tests/test_r3_erasure.py",
+    "source_sha256": "55a19f71f904fdc0b3bc1631e915f4f04fe593318fbfd26701dc3d14749773d2",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "tests/test_r3_streaming.py",
+    "source_sha256": "ab59a74fb3637e7615dba0ecfcd760bc219c3b2709a8a59c2c102ad07ccb4ed5",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "tests/test_r3_voice_extension.py",
+    "source_sha256": "3ee91d8f142a1216184007ab2c53fd8ed18d629cde1146f69914de99db5eb886",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "tests/test_r4_views.py",
+    "source_sha256": "24c96a9e005139d5d96a3aadae60f8b7eb4c355469b7fa4a82a7e775dbeadc93",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "tests/test_streaming.py",
+    "source_sha256": "7dbdc0834bc823b439f1172c2fad3f6d00a6e9c33d16d4318f928c68cfa9ec48",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "tests/test_validation.py",
+    "source_sha256": "929943595ad4f7ac940f4c3bf63eac5b7e5e8ffdf5787bbdd7a9f19f55b71d7c",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "tests_gui/test_jobs.py",
+    "source_sha256": "169a2597eae3781b7da148e192e200e417da1b7d40411abf8a0d2b60513d211b",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "tests_gui/test_unit.py",
+    "source_sha256": "5e68ae4304a005988603b046268e55e00b5fb05558790f68f847f1077e9a01e6",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "tools/isolate.py",
+    "source_sha256": "ceaaf6026af2f5d7157ebc74ce8d93e11eb3e4b8f58bb34de42ed0e4bccefa34",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "tools/r2_monte_carlo.py",
+    "source_sha256": "a7ecdfad1b8815543edeeaac72391466e4a0b50706d46306484473bf442b4033",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "tools/r4/views.py",
+    "source_sha256": "8f699c3cd89c48bc94e3addddea919553294efe77ebbff415de8fc56c74296f3",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "tools/r5/browser_check.py",
+    "source_sha256": "371cd4c7bc767068111cc4b30d76ec3fe6892fbaf0faf140039128772c2ebb50",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "tools/r5/browser_classifier.py",
+    "source_sha256": "8cc823c98aa0bfa0fc04bf441a91ab54cd6a359cc7e63f34df0b56cb9293c378",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "tools/r5/browser_deep.py",
+    "source_sha256": "578c8a9f29e45f9c6d70ecbcb99d2f77ec428f6fdd78f9a2c50f1467bd8ebf84",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "tools/r5/browser_exports.py",
+    "source_sha256": "245f91243413231810b87b670dc6a21d906295de72d9fa18d76dec67df334abb",
+    "action": "copy_then_audit",
+    "role": "scientific_source_or_recorded_artifact"
+  },
+  {
+    "path": "configs/r3_voice_dialogues.json",
+    "source_sha256": "8f8404e41c069bdb0e33f0c843489b6cd4860dc2dc69edbaec25fdf811603cc5",
+    "action": "copy_then_audit",
+    "role": "synthetic_voice_evidence"
+  },
+  {
+    "path": "results/r3_voice_extension/integrity.csv",
+    "source_sha256": "42fe87a302aa1f0ae51894903886d6e0236b84fe9dba555a91a72e59ef9c96ba",
+    "action": "copy_then_audit",
+    "role": "synthetic_voice_evidence"
+  },
+  {
+    "path": "results/r3_voice_extension/voice_licenses.json",
+    "source_sha256": "dd8a2486f0401f01b30bcd7eb5e0194ae0673dbd5725202cdc02a63729872052",
+    "action": "copy_then_audit",
+    "role": "synthetic_voice_evidence"
+  },
+  {
+    "path": "results/r3_voice_extension/pipeline_ab.json",
+    "source_sha256": "7a3fff26d02bbee17fc13cfa41bb57d24eab386fc14d87d996d2d7604218f059",
+    "action": "copy_then_audit",
+    "role": "synthetic_voice_evidence"
+  },
+  {
+    "path": "results/r3_voice_extension/pipeline_ba.json",
+    "source_sha256": "9c2364b4a2ea263a32582536efe5cd7b10017f7be6beb6a464709ebd17295c81",
+    "action": "copy_then_audit",
+    "role": "synthetic_voice_evidence"
+  },
+  {
+    "path": "results/r3_voice_extension/audio_processing.json",
+    "source_sha256": "e8dc186ff0293b557bbb46d3d8587a0e23988c67670341ad257c009efc535786",
+    "action": "copy_then_audit",
+    "role": "synthetic_voice_evidence"
+  },
+  {
+    "path": "standards/TRACEABILITY.csv",
+    "source_sha256": "2e3ec278c5da9aa9ac065507d8cddf35958e5488f9e7060b4208a3b10f0b1a60",
+    "action": "exact_copy",
+    "role": "component_traceability_no_normative_text"
+  },
+  {
+    "path": "R3_NORMATIVE_TRACEABILITY.csv",
+    "source_sha256": "16b50fba42533f8b2f956888242d0a93b7dd7d155992138677debe5389d34f98",
+    "action": "exact_copy",
+    "role": "component_traceability_no_normative_text"
+  }
+]

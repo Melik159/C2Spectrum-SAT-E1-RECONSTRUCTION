@@ -1,0 +1,4 @@
+{
+  "reason": "Zeroing erased octets before HDLC parsing is not a proof that a recovered PDU contains no erased bit. Rerun on the same source with explicit mask check covering flags and full frame. Retain initial CSVs and source.",
+  "original_source_run": "[REDACTED_LOCATION]"
+}

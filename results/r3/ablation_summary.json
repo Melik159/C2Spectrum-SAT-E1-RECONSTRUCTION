@@ -1,0 +1,587 @@
+[
+  {
+    "architecture": "none",
+    "ebn0_useful_db": 0,
+    "direction_noise_realizations": 6,
+    "replicates_per_direction": 3,
+    "e1_exact_frames_fraction": 0.0,
+    "pcm_exact_octets_fraction": 0.5198515625,
+    "ss7_exact_fraction": 0.0,
+    "sms_exact_fraction": 0.0,
+    "ip_exact_fraction": 0.0,
+    "http_exact_fraction": 0.0,
+    "tls_exact_fraction": 0.0,
+    "accepted_bit_errors": 969081,
+    "accepted_bits": 12288000,
+    "erased_bits": 0,
+    "reference_bits": 12288000,
+    "http_files_exact_ba": 0,
+    "http_files_ba": 3,
+    "mean_rate": 0.9896091044037604,
+    "pre_fec_ber": 0.08139865075560779,
+    "per_direction_full_e1_success": {
+      "ab": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      },
+      "ba": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      }
+    }
+  },
+  {
+    "architecture": "none",
+    "ebn0_useful_db": 4,
+    "direction_noise_realizations": 6,
+    "replicates_per_direction": 3,
+    "e1_exact_frames_fraction": 0.04047916666666666,
+    "pcm_exact_octets_fraction": 0.9034947916666667,
+    "ss7_exact_fraction": 0.12903225806451613,
+    "sms_exact_fraction": 0.0,
+    "ip_exact_fraction": 0.0,
+    "http_exact_fraction": 0.0,
+    "tls_exact_fraction": 0.0,
+    "accepted_bit_errors": 157138,
+    "accepted_bits": 12288000,
+    "erased_bits": 0,
+    "reference_bits": 12288000,
+    "http_files_exact_ba": 0,
+    "http_files_ba": 3,
+    "mean_rate": 0.9896091044037604,
+    "pre_fec_ber": 0.015082357898317666,
+    "per_direction_full_e1_success": {
+      "ab": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      },
+      "ba": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      }
+    }
+  },
+  {
+    "architecture": "none",
+    "ebn0_useful_db": 8,
+    "direction_noise_realizations": 6,
+    "replicates_per_direction": 3,
+    "e1_exact_frames_fraction": 0.9517708333333333,
+    "pcm_exact_octets_fraction": 0.9977265625,
+    "ss7_exact_fraction": 0.956989247311828,
+    "sms_exact_fraction": 0.875,
+    "ip_exact_fraction": 0.8217054263565892,
+    "http_exact_fraction": 0.8787878787878788,
+    "tls_exact_fraction": 0.7777777777777778,
+    "accepted_bit_errors": 4169,
+    "accepted_bits": 12288000,
+    "erased_bits": 0,
+    "reference_bits": 12288000,
+    "http_files_exact_ba": 2,
+    "http_files_ba": 3,
+    "mean_rate": 0.9896091044037604,
+    "pre_fec_ber": 0.001617456807685964,
+    "per_direction_full_e1_success": {
+      "ab": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      },
+      "ba": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      }
+    }
+  },
+  {
+    "architecture": "conv",
+    "ebn0_useful_db": 0,
+    "direction_noise_realizations": 6,
+    "replicates_per_direction": 3,
+    "e1_exact_frames_fraction": 0.00014583333333333335,
+    "pcm_exact_octets_fraction": 0.30328125,
+    "ss7_exact_fraction": 0.0,
+    "sms_exact_fraction": 0.0,
+    "ip_exact_fraction": 0.0,
+    "http_exact_fraction": 0.0,
+    "tls_exact_fraction": 0.0,
+    "accepted_bit_errors": 4225224,
+    "accepted_bits": 12288000,
+    "erased_bits": 0,
+    "reference_bits": 12288000,
+    "http_files_exact_ba": 0,
+    "http_files_ba": 3,
+    "mean_rate": 0.7419601660135872,
+    "pre_fec_ber": 0.11303045804447125,
+    "per_direction_full_e1_success": {
+      "ab": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      },
+      "ba": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      }
+    }
+  },
+  {
+    "architecture": "conv",
+    "ebn0_useful_db": 4,
+    "direction_noise_realizations": 6,
+    "replicates_per_direction": 3,
+    "e1_exact_frames_fraction": 0.9586666666666667,
+    "pcm_exact_octets_fraction": 0.9950338541666667,
+    "ss7_exact_fraction": 0.8387096774193549,
+    "sms_exact_fraction": 0.625,
+    "ip_exact_fraction": 0.8372093023255814,
+    "http_exact_fraction": 0.9696969696969697,
+    "tls_exact_fraction": 0.7530864197530864,
+    "accepted_bit_errors": 26870,
+    "accepted_bits": 12288000,
+    "erased_bits": 0,
+    "reference_bits": 12288000,
+    "http_files_exact_ba": 3,
+    "http_files_ba": 3,
+    "mean_rate": 0.7419601660135872,
+    "pre_fec_ber": 0.028921955065037447,
+    "per_direction_full_e1_success": {
+      "ab": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      },
+      "ba": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      }
+    }
+  },
+  {
+    "architecture": "conv",
+    "ebn0_useful_db": 8,
+    "direction_noise_realizations": 6,
+    "replicates_per_direction": 3,
+    "e1_exact_frames_fraction": 0.99875,
+    "pcm_exact_octets_fraction": 0.9988776041666667,
+    "ss7_exact_fraction": 1.0,
+    "sms_exact_fraction": 1.0,
+    "ip_exact_fraction": 1.0,
+    "http_exact_fraction": 1.0,
+    "tls_exact_fraction": 1.0,
+    "accepted_bit_errors": 7060,
+    "accepted_bits": 12288000,
+    "erased_bits": 0,
+    "reference_bits": 12288000,
+    "http_files_exact_ba": 3,
+    "http_files_ba": 3,
+    "mean_rate": 0.7419601660135872,
+    "pre_fec_ber": 0.002876122118141699,
+    "per_direction_full_e1_success": {
+      "ab": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      },
+      "ba": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      }
+    }
+  },
+  {
+    "architecture": "rs",
+    "ebn0_useful_db": 0,
+    "direction_noise_realizations": 6,
+    "replicates_per_direction": 3,
+    "e1_exact_frames_fraction": 0.0,
+    "pcm_exact_octets_fraction": 0.0,
+    "ss7_exact_fraction": 0.0,
+    "sms_exact_fraction": 0.0,
+    "ip_exact_fraction": 0.0,
+    "http_exact_fraction": 0.0,
+    "tls_exact_fraction": 0.0,
+    "accepted_bit_errors": 0,
+    "accepted_bits": 0,
+    "erased_bits": 12288000,
+    "reference_bits": 12288000,
+    "http_files_exact_ba": 0,
+    "http_files_ba": 3,
+    "mean_rate": 0.9119927040583676,
+    "pre_fec_ber": 0.09004102185932512,
+    "per_direction_full_e1_success": {
+      "ab": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      },
+      "ba": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      }
+    }
+  },
+  {
+    "architecture": "rs",
+    "ebn0_useful_db": 4,
+    "direction_noise_realizations": 6,
+    "replicates_per_direction": 3,
+    "e1_exact_frames_fraction": 0.00020833333333333335,
+    "pcm_exact_octets_fraction": 0.00024739583333333335,
+    "ss7_exact_fraction": 0.0,
+    "sms_exact_fraction": 0.0,
+    "ip_exact_fraction": 0.0,
+    "http_exact_fraction": 0.0,
+    "tls_exact_fraction": 0.0,
+    "accepted_bit_errors": 0,
+    "accepted_bits": 3008,
+    "erased_bits": 12284992,
+    "reference_bits": 12288000,
+    "http_files_exact_ba": 0,
+    "http_files_ba": 3,
+    "mean_rate": 0.9119927040583676,
+    "pre_fec_ber": 0.018357860949612403,
+    "per_direction_full_e1_success": {
+      "ab": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      },
+      "ba": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      }
+    }
+  },
+  {
+    "architecture": "rs",
+    "ebn0_useful_db": 8,
+    "direction_noise_realizations": 6,
+    "replicates_per_direction": 3,
+    "e1_exact_frames_fraction": 0.99875,
+    "pcm_exact_octets_fraction": 0.99875,
+    "ss7_exact_fraction": 1.0,
+    "sms_exact_fraction": 1.0,
+    "ip_exact_fraction": 1.0,
+    "http_exact_fraction": 1.0,
+    "tls_exact_fraction": 1.0,
+    "accepted_bit_errors": 0,
+    "accepted_bits": 12272640,
+    "erased_bits": 15360,
+    "reference_bits": 12288000,
+    "http_files_exact_ba": 3,
+    "http_files_ba": 3,
+    "mean_rate": 0.9119927040583676,
+    "pre_fec_ber": 0.0018874419317145466,
+    "per_direction_full_e1_success": {
+      "ab": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      },
+      "ba": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      }
+    }
+  },
+  {
+    "architecture": "concat",
+    "ebn0_useful_db": 0,
+    "direction_noise_realizations": 6,
+    "replicates_per_direction": 3,
+    "e1_exact_frames_fraction": 0.0,
+    "pcm_exact_octets_fraction": 0.0,
+    "ss7_exact_fraction": 0.0,
+    "sms_exact_fraction": 0.0,
+    "ip_exact_fraction": 0.0,
+    "http_exact_fraction": 0.0,
+    "tls_exact_fraction": 0.0,
+    "accepted_bit_errors": 0,
+    "accepted_bits": 0,
+    "erased_bits": 12288000,
+    "reference_bits": 12288000,
+    "http_files_exact_ba": 0,
+    "http_files_ba": 3,
+    "mean_rate": 0.6838373962891136,
+    "pre_fec_ber": 0.12252281461417502,
+    "per_direction_full_e1_success": {
+      "ab": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      },
+      "ba": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      }
+    }
+  },
+  {
+    "architecture": "concat",
+    "ebn0_useful_db": 4,
+    "direction_noise_realizations": 6,
+    "replicates_per_direction": 3,
+    "e1_exact_frames_fraction": 0.9641458333333334,
+    "pcm_exact_octets_fraction": 0.9686041666666667,
+    "ss7_exact_fraction": 0.8709677419354839,
+    "sms_exact_fraction": 0.6666666666666666,
+    "ip_exact_fraction": 0.8837209302325582,
+    "http_exact_fraction": 0.9090909090909091,
+    "tls_exact_fraction": 0.8765432098765432,
+    "accepted_bit_errors": 0,
+    "accepted_bits": 11902656,
+    "erased_bits": 385344,
+    "reference_bits": 12288000,
+    "http_files_exact_ba": 3,
+    "http_files_ba": 3,
+    "mean_rate": 0.6838373962891136,
+    "pre_fec_ber": 0.03400204483408929,
+    "per_direction_full_e1_success": {
+      "ab": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      },
+      "ba": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      }
+    }
+  },
+  {
+    "architecture": "concat",
+    "ebn0_useful_db": 8,
+    "direction_noise_realizations": 6,
+    "replicates_per_direction": 3,
+    "e1_exact_frames_fraction": 0.99875,
+    "pcm_exact_octets_fraction": 0.99875,
+    "ss7_exact_fraction": 1.0,
+    "sms_exact_fraction": 1.0,
+    "ip_exact_fraction": 1.0,
+    "http_exact_fraction": 1.0,
+    "tls_exact_fraction": 1.0,
+    "accepted_bit_errors": 0,
+    "accepted_bits": 12272640,
+    "erased_bits": 15360,
+    "reference_bits": 12288000,
+    "http_files_exact_ba": 3,
+    "http_files_ba": 3,
+    "mean_rate": 0.6838373962891136,
+    "pre_fec_ber": 0.0034950390624304364,
+    "per_direction_full_e1_success": {
+      "ab": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      },
+      "ba": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      }
+    }
+  },
+  {
+    "architecture": "concat_interleave",
+    "ebn0_useful_db": 0,
+    "direction_noise_realizations": 6,
+    "replicates_per_direction": 3,
+    "e1_exact_frames_fraction": 0.0,
+    "pcm_exact_octets_fraction": 0.0,
+    "ss7_exact_fraction": 0.0,
+    "sms_exact_fraction": 0.0,
+    "ip_exact_fraction": 0.0,
+    "http_exact_fraction": 0.0,
+    "tls_exact_fraction": 0.0,
+    "accepted_bit_errors": 0,
+    "accepted_bits": 0,
+    "erased_bits": 12288000,
+    "reference_bits": 12288000,
+    "http_files_exact_ba": 0,
+    "http_files_ba": 3,
+    "mean_rate": 0.40527490620102263,
+    "pre_fec_ber": 0.1850345776539438,
+    "per_direction_full_e1_success": {
+      "ab": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      },
+      "ba": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      }
+    }
+  },
+  {
+    "architecture": "concat_interleave",
+    "ebn0_useful_db": 4,
+    "direction_noise_realizations": 6,
+    "replicates_per_direction": 3,
+    "e1_exact_frames_fraction": 0.0,
+    "pcm_exact_octets_fraction": 0.0,
+    "ss7_exact_fraction": 0.0,
+    "sms_exact_fraction": 0.0,
+    "ip_exact_fraction": 0.0,
+    "http_exact_fraction": 0.0,
+    "tls_exact_fraction": 0.0,
+    "accepted_bit_errors": 0,
+    "accepted_bits": 0,
+    "erased_bits": 12288000,
+    "reference_bits": 12288000,
+    "http_files_exact_ba": 0,
+    "http_files_ba": 3,
+    "mean_rate": 0.40527490620102263,
+    "pre_fec_ber": 0.07857702597875472,
+    "per_direction_full_e1_success": {
+      "ab": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      },
+      "ba": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      }
+    }
+  },
+  {
+    "architecture": "concat_interleave",
+    "ebn0_useful_db": 8,
+    "direction_noise_realizations": 6,
+    "replicates_per_direction": 3,
+    "e1_exact_frames_fraction": 0.99875,
+    "pcm_exact_octets_fraction": 0.99875,
+    "ss7_exact_fraction": 1.0,
+    "sms_exact_fraction": 1.0,
+    "ip_exact_fraction": 1.0,
+    "http_exact_fraction": 1.0,
+    "tls_exact_fraction": 1.0,
+    "accepted_bit_errors": 0,
+    "accepted_bits": 12272640,
+    "erased_bits": 15360,
+    "reference_bits": 12288000,
+    "http_files_exact_ba": 3,
+    "http_files_ba": 3,
+    "mean_rate": 0.40527490620102263,
+    "pre_fec_ber": 0.014050816354531112,
+    "per_direction_full_e1_success": {
+      "ab": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      },
+      "ba": {
+        "success": 0,
+        "n": 3,
+        "cp95": [
+          0,
+          0.7075982261787133
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "verdict": "PASS",
+  "occupied_port_rejected": true,
+  "start_health": true,
+  "idempotent_start": true,
+  "owned_stop": true,
+  "immediate_restart": true,
+  "force_kill_used": false,
+  "port": 8502
+}

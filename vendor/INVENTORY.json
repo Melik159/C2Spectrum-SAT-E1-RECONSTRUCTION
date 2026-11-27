@@ -1,0 +1,453 @@
+[
+  {
+    "path": "vendor/espeak-ng-1.52.0-source.tar.gz",
+    "sha256": "bb4338102ff3b49a81423da8a1a158b420124b055b60fa76cfb4b18677130a23",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/chromium-1255.tar.gz",
+    "sha256": "632cc29847da9d5f2e6a309cce98aae61002a0ce8cce56444ff04bd9bee3f01a",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/ESPEAK_COPYING",
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/altair-6.3.0-py3-none-any.whl",
+    "sha256": "7defb6ca730676dfc99a299768e2769f51585fcb3dc960ea71aacc368929d65e",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/anyio-4.16.0-py3-none-any.whl",
+    "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/asttokens-3.0.2-py3-none-any.whl",
+    "sha256": "9da13157f5b28becde0bd374fc677dcd3c290614264eff096f167c469cd9f933",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/attrs-26.1.0-py3-none-any.whl",
+    "sha256": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/audioop_lts-0.2.2-cp313-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+    "sha256": "51c916108c56aa6e426ce611946f901badac950ee2ddaf302b7ed35d9958970d",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/certifi-2026.11.20-py3-none-any.whl",
+    "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/cffi-2.1.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sha256": "b0431303acaea1089ad4b3e9ce4e6518193def1118d4073ca848635ee4ea2e96",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/charset_normalizer-3.5.3-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+    "sha256": "ee9de080e8d6221bbe4ba2667367b1cee0f47a53f60ffc5e431b698cd2f2b214",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/click-8.5.1-py3-none-any.whl",
+    "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/comm-0.2.3-py3-none-any.whl",
+    "sha256": "c615d91d75f7f04f095b30d1c1711babd43bdc6419c1be9886a85f2f4e489417",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/contourpy-1.4.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "e439ab450c93455feb0218532ded3e946ec7a9b5f459069f122cfa44b89229f6",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/cryptography-50.0.2-cp311-abi3-manylinux_2_34_x86_64.whl",
+    "sha256": "9dab55f57c74c3cad24c323bacbbd04be4705ba6eb0d92e920b1fc4837ed5079",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/cycler-0.12.1-py3-none-any.whl",
+    "sha256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/debugpy-1.8.22-cp314-cp314-manylinux_2_34_x86_64.whl",
+    "sha256": "0c1104233340196e5cbf5514e7dfdbb98968e730cfd7fdd6f3d72a082be838a9",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/executing-2.3.0-py3-none-any.whl",
+    "sha256": "736e859c9f8701f11fcf516856f26f562e04776387824b43a35a1dfe21c84122",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/fastjsonschema-2.22.3-py3-none-any.whl",
+    "sha256": "f670b443830b75aca3f00b75949efa20f4b2a80302ec7a21505c28dd54cffd43",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/fonttools-4.69.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sha256": "b8049f31d648732458a4b1c7b2e68b5ce90c7f033961990bf3dbfecfe688343c",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/greenlet-3.5.6-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "9a09d59bef1db94f384b5bcc2d523694d338f3df6b757aeeaf7baca5d0c0be88",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/h11-0.16.0-py3-none-any.whl",
+    "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/hypothesis-6.170.17-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sha256": "38122420168c2f47a42ee848b73f684bc03f6d7c5e0ffcb10eb2a153af55be96",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/idna-3.20-py3-none-any.whl",
+    "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/iniconfig-2.3.1-py3-none-any.whl",
+    "sha256": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/ipykernel-7.4.0-py3-none-any.whl",
+    "sha256": "a6757f790ddc5a6006b813d82da1a9dbb65b3a00f2b6607df776418c6566ec1c",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/ipython-9.19.1-py3-none-any.whl",
+    "sha256": "06158707d8bb83f0bb0f03cc358de185dcf2fe99187bbce03e9971c22616a7c5",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/ipython_pygments_lexers-1.1.1-py3-none-any.whl",
+    "sha256": "a9462224a505ade19a605f71f8fa63c2048833ce50abc86768a0d81d876dc81c",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/itsdangerous-2.2.0-py3-none-any.whl",
+    "sha256": "c6242fc49e35958c8b15141343aa660db5fc54d4f13a1db01a3f5891b98700ef",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/jedi-0.20.1-py2.py3-none-any.whl",
+    "sha256": "0fb16d86c4a4c73c37ba518c77419975e30fcc620658a8d14fbb5720cdd34142",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/jinja2-3.1.6-py3-none-any.whl",
+    "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/jsonschema-4.26.0-py3-none-any.whl",
+    "sha256": "d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/jsonschema_specifications-2025.9.1-py3-none-any.whl",
+    "sha256": "98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/jupyter_client-8.10.0-py3-none-any.whl",
+    "sha256": "5f73f24f22fa25192cfff6b23c051932a2473a797b05734aff495b392103e14e",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/jupyter_core-5.9.1-py3-none-any.whl",
+    "sha256": "ebf87fdc6073d142e114c72c9e29a9d7ca03fad818c5d300ce2adc1fb0743407",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/kiwisolver-1.5.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sha256": "18a0cfb124546a4c2e6087c5f3029c7f44b37c85b142e0ced71f73a7599ac208",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/llvmlite-0.50.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "33ddf12b1e12d7e551e1c1e6ca8087d0aacc931f480019eb33ef2ab77681da4d",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/markupsafe-3.0.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "a8e9f292fcda89b324f2f5c91d13f1424a153e40fc2756f38ee23b15835ff300",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/matplotlib-3.11.2-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "8c8255de28f986d935a64c9ca71c0ec2d2f41d355691f5ea684725dc91413f71",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/matplotlib_inline-0.2.2-py3-none-any.whl",
+    "sha256": "3c821cf1c209f59fb2d2d64abbf5b23b67bcb2210d663f9918dd851c6da1fcf6",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/narwhals-2.29.0-py3-none-any.whl",
+    "sha256": "1c69b3dc30240f6e848c5a673cafc86affa44184ecce721e25b7194663ad10dc",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/nbclient-0.11.0-py3-none-any.whl",
+    "sha256": "ef7fa0d59d6e1d41103933d8a445a18d5de860ca6b613b87b8574accdb3c2895",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/nbformat-5.11.1-py3-none-any.whl",
+    "sha256": "cc6698fa75f4fab8755ead786317815f13a6fee3b53311c0abb1a8b51d52f7ec",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/nest_asyncio2-1.7.4-py3-none-any.whl",
+    "sha256": "86e77b52c3d1496b294af3c944b44213b9b82a12a5ee590c0acc4ca4692ef6c7",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/numba-0.68.1-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "b4d210701b32d1d4ffe26d5fc4e96c6b47e2c5d6c4c1a0f76dc48c156ef295ea",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "c48960d420e90cf305cb1fde0d4e6082cc90512cda87a9acf0b6e04e91cf4abe",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/packaging-26.4-py3-none-any.whl",
+    "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/pandas-3.1.1-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "326459d8a9be11b5f48c7fc1d63e38ba7cfeaebe5d41bd19e4c5f4f11dc9ac91",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/parso-0.8.7-py2.py3-none-any.whl",
+    "sha256": "a8926eb2a1b915486941fdbd31e86a4baf88fe8c210f25f2f35ecec5b574ca1c",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/pexpect-4.9.0-py2.py3-none-any.whl",
+    "sha256": "7236d1e080e4936be2dc3e326cec0af72acf9212a7e1d060210e70a47e253523",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/pillow-13.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/platformdirs-4.14.8-py3-none-any.whl",
+    "sha256": "1e34af590de4d978631b751eb2202f2fee4497537a17c1720b12fcf57b331392",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/playwright-1.65.2-py3-none-manylinux1_x86_64.whl",
+    "sha256": "58932d35f56767ab7ebcdd3d4a733bfb3e62a1a5bc43c08e28b9fa9b3e61cf33",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/plotly-7.2.0-py3-none-any.whl",
+    "sha256": "51ed86a5e71b0abfe4df9679a1da0564f9e7e93d5dc7cb35d433256b2cfce854",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/pluggy-1.7.0-py3-none-any.whl",
+    "sha256": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/prompt_toolkit-3.0.53-py3-none-any.whl",
+    "sha256": "01c0891d7f9237d5e339f7d3e42cdae80b7534abb1c7c0e3352efba6231492f2",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl",
+    "sha256": "89f23aa53c24553a2416fd4fd1ec06f74fa42b14b546d8883128813f775bbfd2",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "076a2d2f923fd4821644f5ba89f059523da90dc9014e85f8e45a5774ca5bc6f9",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/ptyprocess-0.7.0-py2.py3-none-any.whl",
+    "sha256": "4b41f3967fce3af57cc7e94b888626c18bf37a083e3651ca8feeb66d492fef35",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/pure_eval-0.2.4-py3-none-any.whl",
+    "sha256": "96cae060a313cfaad51bb761278bfb0e62dc0248d9315a81173752dc546cd37a",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/pyarrow-26.0.1-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "sha256": "7ae48ab53610b85e004b03bccff593fbdf22186d0ab48ed42c90797915dac814",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/pycparser-3.12-py3-none-any.whl",
+    "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/pydeck-0.9.3-py2.py3-none-any.whl",
+    "sha256": "d8a47c11c81fb12d51b1feb42427ff4f0e13cb599e48931021b2cba98b6849a6",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/pygments-2.21.0-py3-none-any.whl",
+    "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/pyparsing-3.3.3-py3-none-any.whl",
+    "sha256": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/pytest-9.2.0-py3-none-any.whl",
+    "sha256": "07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/python_dateutil-4.0.0-py3-none-any.whl",
+    "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/python_multipart-0.0.34-py3-none-any.whl",
+    "sha256": "ebacd224bd686eee2f9aa1066a657affe07435a185834e05e5235e2e59173e91",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/pyzmq-27.3.0-cp312-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "858fe25231e0fd8612da142efde019faa5ef63fa150a821a27870e791b38c798",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/reedsolo-1.7.0-py3-none-any.whl",
+    "sha256": "2b6a3e402a1ee3e1eea3f932f81e6c0b7bbc615588074dca1dbbcdeb055002bd",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/referencing-0.37.0-py3-none-any.whl",
+    "sha256": "381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/requests-2.34.2-py3-none-any.whl",
+    "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/rpds_py-2026.9.1-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "sha256": "eac2f5dbafd585dfe31f86a23ebf0d3ba480a9d49ebc87947267b5608d4ea0cd",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/scapy-2.8.0-py3-none-any.whl",
+    "sha256": "abf855145ee829a42b2eb28983cd6a0a52b12a31d3f861cb7be36791195ed9aa",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/scipy-1.18.1-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "ac0333bdf38309aa3dcbe7e3fa7ea29e7a2c37c6ea306a757b700ded8e4596ad",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/sortedcontainers-2.4.0-py2.py3-none-any.whl",
+    "sha256": "a163dcaede0f1c021485e957a39245190e74249897e2ae4b2aa38595db237ee0",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/stack_data-0.6.3-py3-none-any.whl",
+    "sha256": "d5558e0c25a4cb0853cddad3d77da9891a08cb85dd9f9f91b9f8cd66e511e695",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/starlette-1.10.0-py3-none-any.whl",
+    "sha256": "478c0ab3b4ced6e82719849c118fa406f0278a3499c1a898cd15cd31bdc38ce4",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/streamlit-1.67.0-py3-none-any.whl",
+    "sha256": "f29da87c443bfbdfc52738616e3d65745d438e718da8faf69e2be0da1e52ce64",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/tornado-6.6.1-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+    "sha256": "1b6ff57cc69b339f8feb9e7b567b0e0eacb16bfaf234159496623ef7a67ba640",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/traitlets-5.16.1-py3-none-any.whl",
+    "sha256": "f775618166caa0396c8e337099240f2bd3e5e917d203b2e6fbe21a58d3cb1f6b",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/typing_extensions-4.16.0-py3-none-any.whl",
+    "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/tzdata-2026.6-py2.py3-none-any.whl",
+    "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/urllib3-2.8.0-py3-none-any.whl",
+    "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/uv-0.13.10-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "sha256": "7cc9c41b43d583e34c781fd3446405b06e9c5fa2db468ce2a534d353db6429e5",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/uvicorn-0.54.0-py3-none-any.whl",
+    "sha256": "505bdb0f318731d45f1f712071fc781a8981f6847a31c902c9f5e652d4f67faf",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/watchdog-7.1.1-py3-none-manylinux_2_17_x86_64.whl",
+    "sha256": "32b4c6b7fa0700782756b9faf868071c2a95249bbce48df5c3e0840b98fe8af5",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/wcwidth-0.9.5-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sha256": "61ffb194ccf2224ff552b46912aa44f1bc841f8ef751b193335b317a286b7c03",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/wheels/websockets-17.4-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+    "sha256": "ef03fb4b3685df0ed9dc6a074a090f030345cad2c23c61818da3e08e693a9caa",
+    "source_class": "upstream distribution, unchanged"
+  },
+  {
+    "path": "vendor/python-3.14.4.tar.gz",
+    "sha256": "fe9a9c32d13870af632cbac3dfc7528ae53597e94472aa4c7d6a42e8166136cd",
+    "source_class": "Unmodified upstream CPython standalone distribution",
+    "source_url": "https://releases.astral.sh/github/python-build-standalone/releases/download/20260414/cpython-3.14.4%2B20260414-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
+  }
+]

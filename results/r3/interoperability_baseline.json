@@ -1,0 +1,225 @@
+{
+  "cases": [
+    {
+      "case": 0,
+      "rs_exact": true,
+      "conv_exact": true
+    },
+    {
+      "case": 1,
+      "rs_exact": true,
+      "conv_exact": true
+    },
+    {
+      "case": 2,
+      "rs_exact": true,
+      "conv_exact": true
+    },
+    {
+      "case": 3,
+      "rs_exact": true,
+      "conv_exact": true
+    },
+    {
+      "case": 4,
+      "rs_exact": true,
+      "conv_exact": true
+    },
+    {
+      "case": 5,
+      "rs_exact": true,
+      "conv_exact": true
+    },
+    {
+      "case": 6,
+      "rs_exact": true,
+      "conv_exact": true
+    },
+    {
+      "case": 7,
+      "rs_exact": true,
+      "conv_exact": true
+    },
+    {
+      "case": 8,
+      "rs_exact": true,
+      "conv_exact": true
+    },
+    {
+      "case": 9,
+      "rs_exact": true,
+      "conv_exact": true
+    },
+    {
+      "case": 10,
+      "rs_exact": true,
+      "conv_exact": true
+    },
+    {
+      "case": 11,
+      "rs_exact": true,
+      "conv_exact": true
+    },
+    {
+      "case": 12,
+      "rs_exact": true,
+      "conv_exact": true
+    },
+    {
+      "case": 13,
+      "rs_exact": true,
+      "conv_exact": true
+    },
+    {
+      "case": 14,
+      "rs_exact": true,
+      "conv_exact": true
+    },
+    {
+      "case": 15,
+      "rs_exact": true,
+      "conv_exact": true
+    },
+    {
+      "case": 16,
+      "rs_exact": true,
+      "conv_exact": true
+    },
+    {
+      "case": 17,
+      "rs_exact": true,
+      "conv_exact": true
+    },
+    {
+      "case": 18,
+      "rs_exact": true,
+      "conv_exact": true
+    },
+    {
+      "case": 19,
+      "rs_exact": true,
+      "conv_exact": true
+    }
+  ],
+  "rs_matches": 20,
+  "conv_matches": 20,
+  "reference_provenance": "R3 separately implemented polynomial-division RS and shift-list convolutional algorithms; independent algorithm, same project authorship, not third-party interoperability",
+  "r2_dvbs_grouping_negative_controls": [
+    {
+      "rate": "1/2",
+      "punctured_group_invariant": true,
+      "samples_group_invariant": false,
+      "error": null
+    },
+    {
+      "rate": "2/3",
+      "punctured_group_invariant": true,
+      "samples_group_invariant": false,
+      "error": null
+    },
+    {
+      "rate": "3/4",
+      "punctured_group_invariant": true,
+      "samples_group_invariant": false,
+      "error": null
+    },
+    {
+      "rate": "5/6",
+      "error": "punctured group does not form complete QPSK symbols"
+    },
+    {
+      "rate": "7/8",
+      "error": "punctured group does not form complete QPSK symbols"
+    }
+  ],
+  "ffprobe": {
+    "returncode": 0,
+    "stderr": "[mpegts @ 0x587403f04fc0] PES packet size mismatch\n[mpegts @ 0x587403f04fc0] Packet corrupt (stream = 0, dts = NOPTS).\n[mpegts @ 0x587403f04fc0] start time for stream 0 is not set in estimate_timings_from_pts\n[mpegts @ 0x587403f04fc0] PES packet size mismatch\n[mpegts @ 0x587403f04fc0] Packet corrupt (stream = 0, dts = NOPTS).\nUnsupported codec with id 98314 for input stream 0\n",
+    "programs": [
+      {
+        "program_id": 1,
+        "program_num": 1,
+        "nb_streams": 1,
+        "pmt_pid": 256,
+        "pcr_pid": 257,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "bin_data",
+            "codec_long_name": "binary data",
+            "codec_type": "data",
+            "codec_tag_string": "[6][0][0][0]",
+            "codec_tag": "0x0006",
+            "ts_id": "1",
+            "ts_packetsize": "188",
+            "id": "0x101",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/90000",
+            "disposition": {
+              "default": 0,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            }
+          }
+        ]
+      }
+    ],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "bin_data",
+        "codec_long_name": "binary data",
+        "codec_type": "data",
+        "codec_tag_string": "[6][0][0][0]",
+        "codec_tag": "0x0006",
+        "ts_id": "1",
+        "ts_packetsize": "188",
+        "id": "0x101",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/90000",
+        "disposition": {
+          "default": 0,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        }
+      }
+    ]
+  },
+  "local_external_dvbs_decoder": "NOT_AVAILABLE (no libfec/GNU Radio found)",
+  "rf_if_hardware": "NOT_RUN; no hardware activity",
+  "software_interop": "FFmpeg MPEG-TS parser only; no full independent DVB-S decoder"
+}

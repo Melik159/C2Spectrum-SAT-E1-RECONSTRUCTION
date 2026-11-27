@@ -1,0 +1,21 @@
+experiment,services,E1_CRC4,encapsulation,scrambling,RS,interleaving,convolutional,IQ_RRC,channel,carrier_timing,FEC_decode,E1_recovery,service_decode,qualification_boundary
+R1 integration 1s,1,0,1,1,1,1,1,1,1,1,1,1,1,R1 E1 lacks CRC4; MC service metric = four byte slices; LOT4 length only; no LOT6 end-to-end IQ
+R2 temporal 1/10/60/300s,1,1,0,0,0,0,0,0,0,0,0,1,1,R1 E1 lacks CRC4; MC service metric = four byte slices; LOT4 length only; no LOT6 end-to-end IQ
+R2 MC 576,0,1,0,0,1,0,1,0,1,0,1,1,0,R1 E1 lacks CRC4; MC service metric = four byte slices; LOT4 length only; no LOT6 end-to-end IQ; only first 32/47 frame-sized blocks have normalized G704 TS0/CRC4
+R2 LOT2,0,0,0,0,0,0,0,0,1,0,0,0,0,R1 E1 lacks CRC4; MC service metric = four byte slices; LOT4 length only; no LOT6 end-to-end IQ
+R2 LOT3,0,0,0,0,0,0,0,0,1,0,0,0,0,R1 E1 lacks CRC4; MC service metric = four byte slices; LOT4 length only; no LOT6 end-to-end IQ
+R2 LOT4,0,0,0,0,0,0,0,0,0,0,0,0,0,R1 E1 lacks CRC4; MC service metric = four byte slices; LOT4 length only; no LOT6 end-to-end IQ
+R2 LOT5,1,0,0,0,0,0,0,0,0,0,0,0,1,R1 E1 lacks CRC4; MC service metric = four byte slices; LOT4 length only; no LOT6 end-to-end IQ
+R2 LOT6,0,0,1,0,0,0,0,0,0,0,0,0,0,R1 E1 lacks CRC4; MC service metric = four byte slices; LOT4 length only; no LOT6 end-to-end IQ
+R2 DVB-S component vectors,0,0,1,1,1,1,1,1,0,0,0,0,0,R1 E1 lacks CRC4; MC service metric = four byte slices; LOT4 length only; no LOT6 end-to-end IQ
+R3 IQ 10s ab,1,1,1,1,1,1,1,1,1,1,1,1,1,Profile B known burst boundaries and finite timing window; isolated receiver; full nominal chain
+R3 IQ 10s ba,1,1,1,1,1,1,1,1,1,1,1,1,1,Profile B known burst boundaries and finite timing window; isolated receiver; full nominal chain
+R3 IQ 60s ab,1,1,1,1,1,1,1,1,1,1,1,1,1,Profile B known burst boundaries and finite timing window; isolated receiver; full nominal chain
+R3 IQ 60s ba,1,1,1,1,1,1,1,1,1,1,1,1,1,Profile B known burst boundaries and finite timing window; isolated receiver; full nominal chain
+R3 IQ 300s ab,1,1,1,1,1,1,1,1,1,1,1,1,1,Profile B known burst boundaries and finite timing window; isolated receiver; full nominal chain
+R3 IQ 300s ba,1,1,1,1,1,1,1,1,1,1,1,1,1,Profile B known burst boundaries and finite timing window; isolated receiver; full nominal chain
+R3 ablation none,1,1,0,1,0,0,0,0,1,0,0,1,1,Symbol AWGN; known carrier/timing; actual finite-block rate; accepted-PDU metrics
+R3 ablation conv,1,1,0,1,0,0,1,0,1,0,1,1,1,Symbol AWGN; known carrier/timing; actual finite-block rate; accepted-PDU metrics
+R3 ablation rs,1,1,0,1,1,0,0,0,1,0,1,1,1,Symbol AWGN; known carrier/timing; actual finite-block rate; accepted-PDU metrics
+R3 ablation concat,1,1,0,1,1,0,1,0,1,0,1,1,1,Symbol AWGN; known carrier/timing; actual finite-block rate; accepted-PDU metrics
+R3 ablation concat_interleave,1,1,0,1,1,1,1,0,1,0,1,1,1,Symbol AWGN; known carrier/timing; actual finite-block rate; accepted-PDU metrics

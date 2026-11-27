@@ -1,0 +1,5 @@
+{
+  "status": "INVALID_FOR_BIDIRECTIONAL_TLS",
+  "cause": "Initial workers generated different TLS sessions by direction. Per-direction bit checks remain valid. Stopped and restarted with one shared bidirectional source. Raw burst records retained.",
+  "partial_location": "experiments/R3-57287b91-38b3-4871-bdcc-47b043f08b49"
+}

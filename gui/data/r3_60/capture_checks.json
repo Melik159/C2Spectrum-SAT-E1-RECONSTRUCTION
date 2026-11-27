@@ -1,0 +1,65 @@
+{
+  "ss7": {
+    "returncode": 0,
+    "sha256": "0ee6b902ec59f88ceafd1ff313cc5592309089c25d4925c4cba5cb6363f2a7f4",
+    "packets": 216,
+    "stderr": "",
+    "command": [
+      "tshark",
+      "-r",
+      "-",
+      "-T",
+      "fields",
+      "-e",
+      "frame.number",
+      "-e",
+      "frame.time_relative",
+      "-e",
+      "_ws.col.Protocol",
+      "-e",
+      "_ws.col.Info"
+    ]
+  },
+  "ip": {
+    "returncode": 0,
+    "sha256": "e9ed5773a697a2d24a51a8eecec13a9d9a92ac5e2a9ff27ec14caab996893a4c",
+    "packets": 187,
+    "stderr": "",
+    "command": [
+      "tshark",
+      "-r",
+      "-",
+      "-T",
+      "fields",
+      "-e",
+      "frame.number",
+      "-e",
+      "frame.time_relative",
+      "-e",
+      "_ws.col.Protocol",
+      "-e",
+      "_ws.col.Info"
+    ]
+  },
+  "ppp": {
+    "returncode": 0,
+    "sha256": "b87da0904653cfb40dd63ca2d400e6971f64b3ba010ec9968be21cd7f7562088",
+    "packets": 187,
+    "stderr": "",
+    "command": [
+      "tshark",
+      "-r",
+      "-",
+      "-T",
+      "fields",
+      "-e",
+      "frame.number",
+      "-e",
+      "frame.time_relative",
+      "-e",
+      "_ws.col.Protocol",
+      "-e",
+      "_ws.col.Info"
+    ]
+  }
+}

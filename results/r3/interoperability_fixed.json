@@ -1,0 +1,71 @@
+{
+  "group_continuity": [
+    {
+      "rate": "1/2",
+      "coded_bits_identical": true,
+      "samples_max_absolute_error": 0.0,
+      "samples_tolerance": 1e-07,
+      "pass": true,
+      "pending_bit_equal": true
+    },
+    {
+      "rate": "2/3",
+      "coded_bits_identical": true,
+      "samples_max_absolute_error": 0.0,
+      "samples_tolerance": 1e-07,
+      "pass": true,
+      "pending_bit_equal": true
+    },
+    {
+      "rate": "3/4",
+      "coded_bits_identical": true,
+      "samples_max_absolute_error": 0.0,
+      "samples_tolerance": 1e-07,
+      "pass": true,
+      "pending_bit_equal": true
+    },
+    {
+      "rate": "5/6",
+      "coded_bits_identical": true,
+      "samples_max_absolute_error": 0.0,
+      "samples_tolerance": 1e-07,
+      "pass": true,
+      "pending_bit_equal": true
+    },
+    {
+      "rate": "7/8",
+      "coded_bits_identical": true,
+      "samples_max_absolute_error": 0.0,
+      "samples_tolerance": 1e-07,
+      "pass": true,
+      "pending_bit_equal": true
+    }
+  ],
+  "ffmpeg": {
+    "returncode": 0,
+    "payload_bytes": 130000,
+    "recovered_bytes": 130000,
+    "exact": true,
+    "stderr": ""
+  },
+  "sources": [
+    {
+      "name": "en_300421v010102p.pdf",
+      "sha256": "ffb4467c8f730f957fd41223b212824fde7f645d1d7dae287849060442286c41",
+      "review": "local normative PDF; no external query; no full redistribution"
+    },
+    {
+      "name": "T-REC-G.704-199810-I-PDF-E.pdf",
+      "sha256": "23e92e5313ba68ae6ea9aa91d446a297b850ded1781421e01b71a2aacb314e29",
+      "review": "local normative PDF; no external query; no full redistribution"
+    },
+    {
+      "name": "T-REC-G.706-199104-I-PDF-E.pdf",
+      "sha256": "a749b0a665f5b98baa72d97566623dd49f7813aafc94e32ca4a1d17bcef02071",
+      "review": "local normative PDF; no external query; no full redistribution"
+    }
+  ],
+  "external_fec_software": "NOT_AVAILABLE",
+  "hardware": "NOT_VERIFIABLE",
+  "scope": "local algorithm comparisons, exact coded-bit grouping, float IQ tolerance, FFmpeg private-data PES recovery only"
+}

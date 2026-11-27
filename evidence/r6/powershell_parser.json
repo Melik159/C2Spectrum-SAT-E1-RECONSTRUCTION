@@ -1,0 +1,6 @@
+{
+  "scope": "PowerShell parser on Linux; Windows WSL2 NOT_TESTED",
+  "powershell": "7.4.22",
+  "parse_errors": [],
+  "tokens": 516
+}

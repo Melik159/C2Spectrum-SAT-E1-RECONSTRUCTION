@@ -1,0 +1,290 @@
+[
+  {
+    "record": "A001",
+    "source_sha256": "d22522026dc5dd38cd9e9a30bb03782f5d953747827ca20215fb3352ce3d74da",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A002",
+    "source_sha256": "44c2f5559525a9cfd429505265effcd2754c97bc566996e7ca9d335f8ef3543b",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A003",
+    "source_sha256": "8451cd9a91c5515bb314947caa105c00c0a234d85d4a4b826da506f6c01aa5e1",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A004",
+    "source_sha256": "f4d4b3406fef7d31847ed51ac17e5e39f8a3100061c72f48615f12c5a715f4a2",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A005",
+    "source_sha256": "87d4c94f8650e0b768064e0c6c5dcbab604d850f87575c543374852bc92f7a3d",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A006",
+    "source_sha256": "58f62784c6d09a732ef78c476c556ed67874b0b60645d76edd5f4910570730a3",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A007",
+    "source_sha256": "dc48bc734876af16e226400658e84d724f22a53d19675f781a8e292dc3bd1f84",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A008",
+    "source_sha256": "00260b2beb79349a203086285e25da4fb1da55819be515e1a56b6af6ee2545ab",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A009",
+    "source_sha256": "dcd05009acd7f502c7233e18363cccfa23507a18295432514e93f267113d13a1",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A010",
+    "source_sha256": "577af92a20fb4424e1e58dd5648d9d8473d6769e8c396b5e45f339e2cccd4ee6",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A011",
+    "source_sha256": "19a5d9da4476a89a8348b95b34c2d1ec8712f44dcac77b8bd0336161375da2a2",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A012",
+    "source_sha256": "3d6e211d6f43e60d2b68d7e0dd334653486fadbe6fccaa39ff9157a3be54c1f3",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A013",
+    "source_sha256": "78d7f63a46ca22c9871ece97d37eb226ffcae56ab1c3462ac8bfd6dc13e04b18",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A014",
+    "source_sha256": "ddaf9dc7733bedaa4c89587cbcfb058232ed2251a5cb1fabafeaf2a096d2b4be",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A015",
+    "source_sha256": "cb060ca23df36a1a63236f88b046b3512dbbf431bb9ad5f627ebb25488bde983",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A016",
+    "source_sha256": "c1accf85b297ceb5a0c7ecb8a876abb1f569b6b0b788531ece6ff7ab26c04a57",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A017",
+    "source_sha256": "3e65eb84a98b6078bdddbf07741a0b663c56602da7ad455db4fd21eb4dfcb301",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A018",
+    "source_sha256": "5497ec8db5ea6aeeec85c384372b4e91e0d5d909b296c48ccb0897fc6b27650a",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A019",
+    "source_sha256": "c962eddfab5b8afad074e812887cf5586551b33f167599a8e54b195f09d9ac1b",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A020",
+    "source_sha256": "920f14e2c8518a0a9caad16682219874fbf9fd6ddbb0f43ef2b8763aae88ec40",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A021",
+    "source_sha256": "f98db61fb851fb043d6c971fabe091545f1e937bca274a657f363e58cabdafe3",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A022",
+    "source_sha256": "83d754c4d529b5c0cd63ea3d25465093a313aa7e5247b65abf4cae9369192ef4",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A023",
+    "source_sha256": "0e8a984f219a1d478d306330cf2b4ce47cb029b432aa4536256ffb4107d662cf",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A024",
+    "source_sha256": "199f497f90437a0a36bed77a738eb673ecea3cb64c4a5b49567bb6395c8c15a5",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A025",
+    "source_sha256": "6ac33b3fe98cdbc79e2d53040b7ddc8b643cca5a6837fe8d3b3e1b634b0a67d8",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A026",
+    "source_sha256": "9693cc1c5d07c60925344137260b45d2080d54617c65a65246a32bb23b30979d",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A027",
+    "source_sha256": "645a212f9c00a1493864932d0c3abbe748a48b699db0bba1df0048a27ba5710d",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A028",
+    "source_sha256": "874fd28df4746a2f373cc94205c221f786f2cdac56b163e5fcbbfdf8398ab43b",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A029",
+    "source_sha256": "b7ab0e92251856eafbaa9879b1a6695c04cd88282f8c0f2e58be694033cf1d9c",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A030",
+    "source_sha256": "4fe15fafa922e7338d94cc54a946c36af57084e9983b8b8e1ecfbba65e3de58d",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A031",
+    "source_sha256": "8815ae770b3d12531eb0b4c63ca5175511ab2f052155b5268bf18c2de2eae9a0",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A032",
+    "source_sha256": "27f7c807c01147b742e27b28f6138ee32b2ef244b8cccc6d24694a275a37e884",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A033",
+    "source_sha256": "76c203e12cef4d924543f944a42a8c351bd6a140b9c0f74b74914112b87c7195",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A034",
+    "source_sha256": "a43edab32653307abdb8a54b352ed7ac3e9b9a5d2613bff394253125e718afd5",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A035",
+    "source_sha256": "ab283be91efd9a2236d5701f87678e74b7b1f142d62b7be0e85ef6112e4b767f",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A036",
+    "source_sha256": "0f5ad0aa03e295512cd78380106620d3c85a5220e8581b7d34e0645bd467c394",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A037",
+    "source_sha256": "571f3d32f11f949a0941e81f885d693e18d54fcaaa90e0875cc7d10a05b14848",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A038",
+    "source_sha256": "b656e2b4c6ddb17347fa5b3b9f7cbde8ef3a57677677ab6a7299aa51628b376f",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A039",
+    "source_sha256": "de66c634fc8fc1c66b2c6e208735899144119449abb2d5fd1dc17f846e69c5f9",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A040",
+    "source_sha256": "9dfdade2999bcf8f6be276720c382ee180315b741b447b70624ad754aae8a6d4",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A041",
+    "source_sha256": "ccd8e09efa0cde4a17a1d6f107e8b16678329835c0d3676e43678ba40319f2b2",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A042",
+    "source_sha256": "a9d719351816a15b1c76adaf0b194cf389bb71c89f6ceab3bc57692bbdbbb2b2",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A043",
+    "source_sha256": "3879ae0dd2db88b53df6871da09ef07e526a7db8c74b0d1e9ce119b02c69a10b",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A044",
+    "source_sha256": "4136bcc3a6837f37a0c259121f1b5e8c520b0a17221c43f477e30cd61ad3de19",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A045",
+    "source_sha256": "1eb8c455b34b778cad33dd469df65c0183305f6ff4e56808445a3c8f3e05f902",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A046",
+    "source_sha256": "72898e7f187815e587e5fa4e0947347a72ebe7814f77dc10432f33392a6ae9c2",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A047",
+    "source_sha256": "f78787ce2918143ee9ef3c006a39a1c6a1c9ba59b9a0d33721fcb41c86a624d9",
+    "disposition": "excluded",
+    "candidate_path": null
+  },
+  {
+    "record": "A048",
+    "source_sha256": "dcdcb4f7f40da8b0d227ab02d42ac5a0c6137f129c65189589e6abe114c4c4bc",
+    "disposition": "excluded",
+    "candidate_path": null
+  }
+]

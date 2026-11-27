@@ -1,0 +1,449 @@
+[
+  {
+    "uuid": "9a40dc6e-442e-4b26-9379-73b192e9cbda",
+    "config": {
+      "profile": "STANDARD",
+      "seconds": 1.0,
+      "seed": 20261127,
+      "channel": "CHANNEL_06_COMBINED",
+      "git": "5a67745bd71ccd04387ae97268f82cfd9fc8f55f",
+      "created_utc": "2026-11-27T07:33:41.808617+00:00",
+      "uuid": "9a40dc6e-442e-4b26-9379-73b192e9cbda"
+    },
+    "result": {
+      "directions": {
+        "ab": {
+          "exact": true,
+          "reference_bits": 2048000,
+          "recovered_bits": 2048000,
+          "bit_errors_on_overlap": 0,
+          "ber_on_overlap": 0.0,
+          "zero_error_upper95_iid": 1.4627588293958382e-06
+        },
+        "ba": {
+          "exact": true,
+          "reference_bits": 2048000,
+          "recovered_bits": 2048000,
+          "bit_errors_on_overlap": 0,
+          "ber_on_overlap": 0.0,
+          "zero_error_upper95_iid": 1.4627588293958382e-06
+        }
+      },
+      "captures": {
+        "ss7": {
+          "exact_payloads": true,
+          "reference_count": 25,
+          "reconstructed_count": 25,
+          "tshark_returncode": 0,
+          "malformed": 0,
+          "protocols": [
+            "mtp2\t",
+            "mtp2:mtp3:isup\t",
+            "mtp2:mtp3:sccp:tcap:gsm_map\t",
+            "mtp2:mtp3:sccp:tcap:gsm_map:gsm_sms\t"
+          ]
+        },
+        "isup": {
+          "exact_payloads": true,
+          "reference_count": 17,
+          "reconstructed_count": 17,
+          "tshark_returncode": 0,
+          "malformed": 0,
+          "protocols": [
+            "mtp2:mtp3:isup\t"
+          ]
+        },
+        "map_sms": {
+          "exact_payloads": true,
+          "reference_count": 8,
+          "reconstructed_count": 8,
+          "tshark_returncode": 0,
+          "malformed": 0,
+          "protocols": [
+            "mtp2:mtp3:sccp:tcap:gsm_map\t",
+            "mtp2:mtp3:sccp:tcap:gsm_map:gsm_sms\t"
+          ]
+        },
+        "ip_clear": {
+          "exact_payloads": true,
+          "reference_count": 16,
+          "reconstructed_count": 16,
+          "tshark_returncode": 0,
+          "malformed": 0,
+          "protocols": [
+            "raw:ip:icmp:data\t",
+            "raw:ip:tcp\t",
+            "raw:ip:tcp\tConnection establish acknowledge (SYN+ACK): server port 80",
+            "raw:ip:tcp\tConnection establish request (SYN): server port 80",
+            "raw:ip:tcp\tConnection finish (FIN),This frame initiates the connection closing",
+            "raw:ip:tcp\tConnection finish (FIN),This frame undergoes the connection closing",
+            "raw:ip:tcp:http\t",
+            "raw:ip:tcp:http:json\t",
+            "raw:ip:udp:dns\t",
+            "raw:ipv6:udp:llc:data\t"
+          ]
+        },
+        "ip_tls": {
+          "exact_payloads": true,
+          "reference_count": 27,
+          "reconstructed_count": 27,
+          "tshark_returncode": 0,
+          "malformed": 0,
+          "protocols": [
+            "raw:ip:tcp\t",
+            "raw:ip:tcp\tConnection establish acknowledge (SYN+ACK): server port 443",
+            "raw:ip:tcp\tConnection establish request (SYN): server port 443",
+            "raw:ip:tcp\tConnection finish (FIN),This frame initiates the connection closing",
+            "raw:ip:tcp\tConnection finish (FIN),This frame undergoes the connection closing",
+            "raw:ip:tcp:tls\t",
+            "raw:ip:tcp:tls\tThis legacy_version field MUST be ignored. The supported_versions extension is present and MUST be used instead.",
+            "raw:ip:tcp:tls:tls\tThis legacy_version field MUST be ignored. The supported_versions extension is present and MUST be used instead."
+          ]
+        },
+        "ppp": {
+          "exact_payloads": true,
+          "reference_count": 43,
+          "reconstructed_count": 43,
+          "tshark_returncode": 0,
+          "malformed": 0,
+          "protocols": [
+            "ppp:ip:icmp:data\t",
+            "ppp:ip:tcp\t",
+            "ppp:ip:tcp\tConnection establish acknowledge (SYN+ACK): server port 443",
+            "ppp:ip:tcp\tConnection establish acknowledge (SYN+ACK): server port 80",
+            "ppp:ip:tcp\tConnection establish request (SYN): server port 443",
+            "ppp:ip:tcp\tConnection establish request (SYN): server port 80",
+            "ppp:ip:tcp\tConnection finish (FIN),This frame initiates the connection closing",
+            "ppp:ip:tcp\tConnection finish (FIN),This frame undergoes the connection closing",
+            "ppp:ip:tcp:http\t",
+            "ppp:ip:tcp:http:json\t",
+            "ppp:ip:tcp:tls\t",
+            "ppp:ip:tcp:tls\tThis legacy_version field MUST be ignored. The supported_versions extension is present and MUST be used instead.",
+            "ppp:ip:tcp:tls:tls\tThis legacy_version field MUST be ignored. The supported_versions extension is present and MUST be used instead.",
+            "ppp:ip:udp:dns\t",
+            "ppp:ipv6:udp:llc:data\t"
+          ]
+        }
+      },
+      "voice": {
+        "ab_1": true,
+        "ab_2": true,
+        "ab_3": true,
+        "ab_4": true,
+        "ab_5": true,
+        "ab_6": true,
+        "ab_7": true,
+        "ab_8": true,
+        "ba_1": true,
+        "ba_2": true,
+        "ba_3": true,
+        "ba_4": true,
+        "ba_5": true,
+        "ba_6": true,
+        "ba_7": true,
+        "ba_8": true
+      },
+      "global_verdict": "PARTIAL",
+      "recovered_sms_segments": 4,
+      "recovered_isup_messages": 17,
+      "file_exact": true,
+      "transport_pass": true
+    }
+  },
+  {
+    "uuid": "85e2cab1-2fef-4f07-adf3-77531984582d",
+    "config": {
+      "profile": "STANDARD",
+      "seconds": 1.0,
+      "seed": 20261127,
+      "channel": "CHANNEL_00_CLEAN",
+      "git": "94001cf303e1cadcc9465ef08a7032f2ea225910",
+      "created_utc": "2026-11-27T07:28:55.036612+00:00",
+      "uuid": "85e2cab1-2fef-4f07-adf3-77531984582d"
+    },
+    "result": {
+      "directions": {
+        "ab": {
+          "exact": true,
+          "reference_bits": 2048000,
+          "recovered_bits": 2048000,
+          "bit_errors_on_overlap": 0,
+          "ber_on_overlap": 0.0,
+          "zero_error_upper95_iid": 1.4627588293958382e-06
+        },
+        "ba": {
+          "exact": true,
+          "reference_bits": 2048000,
+          "recovered_bits": 2048000,
+          "bit_errors_on_overlap": 0,
+          "ber_on_overlap": 0.0,
+          "zero_error_upper95_iid": 1.4627588293958382e-06
+        }
+      },
+      "captures": {
+        "ss7": {
+          "exact_payloads": true,
+          "reference_count": 21,
+          "reconstructed_count": 21,
+          "tshark_returncode": 0,
+          "malformed": 0,
+          "protocols": [
+            "mtp2\t",
+            "mtp2:mtp3:isup\t",
+            "mtp2:mtp3:sccp:tcap:gsm_map:gsm_sms\t"
+          ]
+        },
+        "isup": {
+          "exact_payloads": true,
+          "reference_count": 17,
+          "reconstructed_count": 17,
+          "tshark_returncode": 0,
+          "malformed": 0,
+          "protocols": [
+            "mtp2:mtp3:isup\t"
+          ]
+        },
+        "map_sms": {
+          "exact_payloads": true,
+          "reference_count": 4,
+          "reconstructed_count": 4,
+          "tshark_returncode": 0,
+          "malformed": 0,
+          "protocols": [
+            "mtp2:mtp3:sccp:tcap:gsm_map:gsm_sms\t"
+          ]
+        },
+        "ip_clear": {
+          "exact_payloads": true,
+          "reference_count": 16,
+          "reconstructed_count": 16,
+          "tshark_returncode": 0,
+          "malformed": 0,
+          "protocols": [
+            "raw:ip:icmp:data\t",
+            "raw:ip:tcp\t",
+            "raw:ip:tcp\tConnection establish acknowledge (SYN+ACK): server port 80",
+            "raw:ip:tcp\tConnection establish request (SYN): server port 80",
+            "raw:ip:tcp\tConnection finish (FIN),This frame initiates the connection closing",
+            "raw:ip:tcp\tConnection finish (FIN),This frame undergoes the connection closing",
+            "raw:ip:tcp:http\t",
+            "raw:ip:tcp:http:json\t",
+            "raw:ip:udp:dns\t",
+            "raw:ipv6:udp:llc:data\t"
+          ]
+        },
+        "ip_tls": {
+          "exact_payloads": true,
+          "reference_count": 27,
+          "reconstructed_count": 27,
+          "tshark_returncode": 0,
+          "malformed": 0,
+          "protocols": [
+            "raw:ip:tcp\t",
+            "raw:ip:tcp\tConnection establish acknowledge (SYN+ACK): server port 443",
+            "raw:ip:tcp\tConnection establish request (SYN): server port 443",
+            "raw:ip:tcp\tConnection finish (FIN),This frame initiates the connection closing",
+            "raw:ip:tcp\tConnection finish (FIN),This frame undergoes the connection closing",
+            "raw:ip:tcp:tls\t",
+            "raw:ip:tcp:tls\tThis legacy_version field MUST be ignored. The supported_versions extension is present and MUST be used instead.",
+            "raw:ip:tcp:tls:tls\tThis legacy_version field MUST be ignored. The supported_versions extension is present and MUST be used instead."
+          ]
+        },
+        "ppp": {
+          "exact_payloads": true,
+          "reference_count": 43,
+          "reconstructed_count": 43,
+          "tshark_returncode": 0,
+          "malformed": 0,
+          "protocols": [
+            "ppp:ip:icmp:data\t",
+            "ppp:ip:tcp\t",
+            "ppp:ip:tcp\tConnection establish acknowledge (SYN+ACK): server port 443",
+            "ppp:ip:tcp\tConnection establish acknowledge (SYN+ACK): server port 80",
+            "ppp:ip:tcp\tConnection establish request (SYN): server port 443",
+            "ppp:ip:tcp\tConnection establish request (SYN): server port 80",
+            "ppp:ip:tcp\tConnection finish (FIN),This frame initiates the connection closing",
+            "ppp:ip:tcp\tConnection finish (FIN),This frame undergoes the connection closing",
+            "ppp:ip:tcp:http\t",
+            "ppp:ip:tcp:http:json\t",
+            "ppp:ip:tcp:tls\t",
+            "ppp:ip:tcp:tls\tThis legacy_version field MUST be ignored. The supported_versions extension is present and MUST be used instead.",
+            "ppp:ip:tcp:tls:tls\tThis legacy_version field MUST be ignored. The supported_versions extension is present and MUST be used instead.",
+            "ppp:ip:udp:dns\t",
+            "ppp:ipv6:udp:llc:data\t"
+          ]
+        }
+      },
+      "voice": {
+        "ab_1": true,
+        "ab_2": true,
+        "ab_3": true,
+        "ab_4": true,
+        "ab_5": true,
+        "ab_6": true,
+        "ab_7": true,
+        "ab_8": true,
+        "ba_1": true,
+        "ba_2": true,
+        "ba_3": true,
+        "ba_4": true,
+        "ba_5": true,
+        "ba_6": true,
+        "ba_7": true,
+        "ba_8": true
+      },
+      "global_verdict": "PARTIAL",
+      "recovered_sms_segments": 4,
+      "recovered_isup_messages": 17,
+      "file_exact": false,
+      "transport_pass": true
+    }
+  },
+  {
+    "uuid": "c75d99fc-d6ca-4337-becf-6a51ccce1c9c",
+    "config": {
+      "profile": "SMOKE",
+      "seconds": 0.25,
+      "seed": 20261127,
+      "channel": "CHANNEL_00_CLEAN",
+      "git": "HEAD",
+      "created_utc": "2026-11-27T07:25:02.691276+00:00",
+      "uuid": "c75d99fc-d6ca-4337-becf-6a51ccce1c9c"
+    },
+    "result": {
+      "directions": {
+        "ab": {
+          "exact": true,
+          "reference_bits": 512000,
+          "recovered_bits": 512000,
+          "bit_errors_on_overlap": 0,
+          "ber_on_overlap": 0.0,
+          "zero_error_upper95_iid": 5.851022479519408e-06
+        },
+        "ba": {
+          "exact": true,
+          "reference_bits": 512000,
+          "recovered_bits": 512000,
+          "bit_errors_on_overlap": 0,
+          "ber_on_overlap": 0.0,
+          "zero_error_upper95_iid": 5.851022479519408e-06
+        }
+      },
+      "captures": {
+        "ss7": {
+          "exact_payloads": true,
+          "reference_count": 21,
+          "reconstructed_count": 21,
+          "tshark_returncode": 0,
+          "malformed": 4,
+          "protocols": [
+            "mtp2\t",
+            "mtp2:mtp3:isup\t",
+            "mtp2:mtp3:isup\tMalformed Packet (Exception occurred)",
+            "mtp2:mtp3:sccp:tcap\t"
+          ]
+        },
+        "isup": {
+          "exact_payloads": true,
+          "reference_count": 17,
+          "reconstructed_count": 17,
+          "tshark_returncode": 0,
+          "malformed": 4,
+          "protocols": [
+            "mtp2:mtp3:isup\t",
+            "mtp2:mtp3:isup\tMalformed Packet (Exception occurred)"
+          ]
+        },
+        "map_sms": {
+          "exact_payloads": true,
+          "reference_count": 4,
+          "reconstructed_count": 4,
+          "tshark_returncode": 0,
+          "malformed": 0,
+          "protocols": [
+            "mtp2:mtp3:sccp:tcap\t"
+          ]
+        },
+        "ip_clear": {
+          "exact_payloads": true,
+          "reference_count": 16,
+          "reconstructed_count": 16,
+          "tshark_returncode": 0,
+          "malformed": 0,
+          "protocols": [
+            "raw:ip:icmp:data\t",
+            "raw:ip:tcp\t",
+            "raw:ip:tcp\tConnection establish acknowledge (SYN+ACK): server port 80,A new tcp session is started with the same ports as an earlier session in this trace",
+            "raw:ip:tcp\tConnection establish request (SYN): server port 80",
+            "raw:ip:tcp\tConnection finish (FIN),This frame initiates the connection closing",
+            "raw:ip:tcp:http\t",
+            "raw:ip:tcp:http:json\t",
+            "raw:ip:udp:dns\t",
+            "raw:ipv6:udp:llc:data\t"
+          ]
+        },
+        "ip_tls": {
+          "exact_payloads": true,
+          "reference_count": 27,
+          "reconstructed_count": 27,
+          "tshark_returncode": 0,
+          "malformed": 0,
+          "protocols": [
+            "raw:ip:tcp\t",
+            "raw:ip:tcp\tConnection establish acknowledge (SYN+ACK): server port 443,A new tcp session is started with the same ports as an earlier session in this trace",
+            "raw:ip:tcp\tConnection establish request (SYN): server port 443",
+            "raw:ip:tcp\tConnection finish (FIN),This frame initiates the connection closing",
+            "raw:ip:tcp:tls\t",
+            "raw:ip:tcp:tls\tThis legacy_version field MUST be ignored. The supported_versions extension is present and MUST be used instead.",
+            "raw:ip:tcp:tls:tls\tThis legacy_version field MUST be ignored. The supported_versions extension is present and MUST be used instead."
+          ]
+        },
+        "ppp": {
+          "exact_payloads": true,
+          "reference_count": 43,
+          "reconstructed_count": 43,
+          "tshark_returncode": 0,
+          "malformed": 0,
+          "protocols": [
+            "ppp:ip:icmp:data\t",
+            "ppp:ip:tcp\t",
+            "ppp:ip:tcp\tConnection establish acknowledge (SYN+ACK): server port 443,A new tcp session is started with the same ports as an earlier session in this trace",
+            "ppp:ip:tcp\tConnection establish acknowledge (SYN+ACK): server port 80,A new tcp session is started with the same ports as an earlier session in this trace",
+            "ppp:ip:tcp\tConnection establish request (SYN): server port 443",
+            "ppp:ip:tcp\tConnection establish request (SYN): server port 80",
+            "ppp:ip:tcp\tConnection finish (FIN),This frame initiates the connection closing",
+            "ppp:ip:tcp:http\t",
+            "ppp:ip:tcp:http:json\t",
+            "ppp:ip:tcp:tls\t",
+            "ppp:ip:tcp:tls\tThis legacy_version field MUST be ignored. The supported_versions extension is present and MUST be used instead.",
+            "ppp:ip:tcp:tls:tls\tThis legacy_version field MUST be ignored. The supported_versions extension is present and MUST be used instead.",
+            "ppp:ip:udp:dns\t",
+            "ppp:ipv6:udp:llc:data\t"
+          ]
+        }
+      },
+      "voice": {
+        "ab_1": true,
+        "ab_2": true,
+        "ab_3": true,
+        "ab_4": true,
+        "ab_5": true,
+        "ab_6": true,
+        "ab_7": true,
+        "ab_8": true,
+        "ba_1": true,
+        "ba_2": true,
+        "ba_3": true,
+        "ba_4": true,
+        "ba_5": true,
+        "ba_6": true,
+        "ba_7": true,
+        "ba_8": true
+      },
+      "global_verdict": "PARTIAL",
+      "recovered_sms_segments": 4,
+      "recovered_isup_messages": 17,
+      "transport_pass": true
+    }
+  }
+]

@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "sat-e1-reconstruction"
+version = "0.1.0"
+description = "Synthetic E1 satellite laboratory; experimental transport, no RF acquisition"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy", "matplotlib", "reedsolo", "scapy", "numba", "audioop-lts; python_version >= '3.13'", "cryptography"]
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

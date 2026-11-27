@@ -1,0 +1,124 @@
+{
+  "engine": "eSpeak NG formant speech synthesizer (Piper-equivalent local TTS for this extension)",
+  "engine_version": "eSpeak NG text-to-speech: 1.52.0  Data at: /usr/lib/x86_64-linux-gnu/espeak-ng-data",
+  "packages": [
+    "espeak-ng\t1.52.0+dfsg-5build1",
+    "espeak-ng-data\t1.52.0+dfsg-5build1",
+    "libespeak-ng1\t1.52.0+dfsg-5build1"
+  ],
+  "used_voice_specs": [
+    "de+f5",
+    "de+m5",
+    "en-gb+f3",
+    "en-gb+m3",
+    "es+f4",
+    "es+m4",
+    "fr-fr+f2",
+    "fr-fr+m2",
+    "it+f1",
+    "it+m1",
+    "nl+f3",
+    "nl+m7",
+    "pl+f4",
+    "pl+m4",
+    "pt+f2",
+    "pt+m6"
+  ],
+  "learned_model_weights": false,
+  "voice_cloning": false,
+  "cloud_service": false,
+  "license": "GPL-3.0-or-later for the engine and packaged language/voice data, with separately noted upstream exceptions in the Debian copyright file",
+  "license_evidence": {
+    "local_debian_copyright": "/usr/share/doc/espeak-ng-data/copyright",
+    "local_debian_copyright_sha256": "bf721eede49d50f84bd2c50f96888629ced572b66ad4087c7a224c4a5e1193bb",
+    "official_upstream": "https://github.com/espeak-ng/espeak-ng",
+    "upstream_statement": "eSpeak NG Text-to-Speech is released under GPL version 3 or later",
+    "distribution_note": "Private laboratory output only; any external redistribution requires owner and license review"
+  },
+  "engine_executable": {
+    "path": "/usr/bin/espeak-ng",
+    "sha256": "cabf197cbeed22550b237f38f64f1891e34705f1ed0e33ea5ac451865a27eee6"
+  },
+  "voice_data_files": [
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/espeak-ng-data/lang/roa/fr",
+      "sha256": "95f44834b48c075dad13eace54d2c98ff79b81aa0074dd67eebaf66c2909eef8"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/espeak-ng-data/lang/gmw/en",
+      "sha256": "4605d5330801de3641c6e366d15f129ea1f5ffbce8722642aba01ace07ab9c83"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/espeak-ng-data/lang/roa/es",
+      "sha256": "966aa015ea5646d79f0ca4807cf5da7339aabd3782b55cfa5eb0d8c3fc8fc588"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/espeak-ng-data/lang/gmw/de",
+      "sha256": "f3cca92f94b70f8c25a29ee0a4c9ce4c7f1022241532e0647fa2b7f698bf104e"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/espeak-ng-data/lang/roa/it",
+      "sha256": "0d9069eb9a96db1c55c131b2bb7d1f5255c68fbddc2199ffd3295b52519a3256"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/espeak-ng-data/lang/roa/pt",
+      "sha256": "a44060072f790e41912c57b7d52f7b6438c4383e0dabdb052f6fdb7aacc23493"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/espeak-ng-data/lang/gmw/nl",
+      "sha256": "56ae04fae28ae9371ed6db28193189e4ee962ba8236f0bcdeef6a06ea4dee374"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/espeak-ng-data/lang/zlw/pl",
+      "sha256": "83c586a2b724b24b9f98d21ade5022112c465ac446ca09930286980ceae1c781"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/espeak-ng-data/voices/!v/f1",
+      "sha256": "7cdef453c6b0391d50a02b8f35392e6f41249cea65df1021affd68a64917b85f"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/espeak-ng-data/voices/!v/f2",
+      "sha256": "62b17f6c8f94add0310db032f5e463c13510c5ff83ef1f21e8894ccbf00b00e3"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/espeak-ng-data/voices/!v/f3",
+      "sha256": "d0342ee8ceebe3047831774634d234e90281ec73ce2aed8dd0bdd915ccf500fc"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/espeak-ng-data/voices/!v/f4",
+      "sha256": "ff9e2907a818920e3b976232c90eabaf270fff0de0b8a479af9a3633e9b7921f"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/espeak-ng-data/voices/!v/f5",
+      "sha256": "6c76406d94540d59dee16de11520c37124a1f6dfc236981e483877075f0271b3"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/espeak-ng-data/voices/!v/m1",
+      "sha256": "7f2de023bdfe18651d2d0453d2e7ff5e8ade9f094912a79247336ddc90fd7783"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/espeak-ng-data/voices/!v/m2",
+      "sha256": "6eb925eb6691621a6de66c87596c6ed879c80a04215a9a8437dffc28fcfa14dd"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/espeak-ng-data/voices/!v/m3",
+      "sha256": "7a4ac872387439814ddd65f5e1ff73017122975911df6b5dc62c5709e6fdb611"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/espeak-ng-data/voices/!v/m4",
+      "sha256": "6bef82cea3538da1246b7a2c203206e90155cbb4af86faa8ef03366c3119ceee"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/espeak-ng-data/voices/!v/m5",
+      "sha256": "08590ef7ce37630a6875d9cbe200dc473a9054b4184287808a4fd1c8e27dd02a"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/espeak-ng-data/voices/!v/m6",
+      "sha256": "fc0e01af458a96d43f55878010d3abcbbda85e846922b25361a78d27c3a9ca00"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/espeak-ng-data/voices/!v/m7",
+      "sha256": "bdfc54a3558ca98f9ca082479c5211034a824d8721db91804f9d77867db6fab3"
+    }
+  ]
+}

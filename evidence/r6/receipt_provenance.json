@@ -1,0 +1,37 @@
+[
+  {
+    "artifact": "evidence/r6/doctor.json",
+    "source_sha256": "b5342484b3a4be2f242b48c11e37f9225e9a34010ce1402c121f742ffc5c55e4",
+    "transformation": "Personal location and host metadata redacted; results preserved"
+  },
+  {
+    "artifact": "evidence/r6/tests_final.log",
+    "source_sha256": "fa85197db2f2d28feb6d636352e2a18cf28f660939e8d145a659c5eb9cc2031b",
+    "transformation": "Personal location and host metadata redacted; results preserved"
+  },
+  {
+    "artifact": "evidence/r6/test-results.xml",
+    "source_sha256": "a2f31212334eaa1a604527cf1e1ede2df7f440952240629b145a0360ebd5c7c1",
+    "transformation": "Personal location and host metadata redacted; results preserved"
+  },
+  {
+    "artifact": "evidence/r6/system_python_before.txt",
+    "source_sha256": "f6b75e07f1488db28a89724a522725e3e01af3dc78f6fd365f17eb4059e41056",
+    "transformation": "Personal location and host metadata redacted; results preserved"
+  },
+  {
+    "artifact": "evidence/r6/system_python_after.txt",
+    "source_sha256": "f6b75e07f1488db28a89724a522725e3e01af3dc78f6fd365f17eb4059e41056",
+    "transformation": "Personal location and host metadata redacted; results preserved"
+  },
+  {
+    "artifact": "evidence/r6/tests_release.xml",
+    "source_sha256": "fd39420efed56464629cab464b1cee3cbd57143ce459015d6e859c096cfbd632",
+    "transformation": "Host metadata removed; 111 final non-regression results preserved"
+  },
+  {
+    "artifact": "evidence/r6/tests_release_integrity.xml",
+    "source_sha256": "246a18d8b6bccffc66815d24ec0a5753be9dae67a92a1c97515df18205a94b1a",
+    "transformation": "Host metadata removed; all 115 final results preserved"
+  }
+]

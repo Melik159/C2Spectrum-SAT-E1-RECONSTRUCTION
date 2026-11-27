@@ -1,0 +1,117 @@
+{
+  "extension_id": "R3-VOICE-EXTENSION-01",
+  "scope": "Eight entirely fictional bidirectional laboratory conversations; no real identity, recording, communication or voice clone.",
+  "sample_rate_hz": 8000,
+  "telephone_band_hz": [300, 3400],
+  "conversations": [
+    {
+      "id": "conversation_01",
+      "cic": 1,
+      "language": "fr-FR",
+      "speaker_a": {"voice": "fr-fr+f2", "rate": 154, "pitch": 62},
+      "speaker_b": {"voice": "fr-fr+m2", "rate": 148, "pitch": 38},
+      "turns": [
+        {"speaker": "a", "text": "Bonjour. Le laboratoire confirme que la ligne synthétique est ouverte.", "silence_after_seconds": 0.42},
+        {"speaker": "b", "text": "Reçu. Je vérifie la voie numéro un et le niveau audio.", "silence_after_seconds": 0.65},
+        {"speaker": "a", "text": "Le message de contrôle est clair. Nous pouvons terminer cet essai fictif.", "silence_after_seconds": 0.35},
+        {"speaker": "b", "text": "Confirmation reçue. Je libère le circuit après cette réponse.", "silence_after_seconds": 0.55}
+      ]
+    },
+    {
+      "id": "conversation_02",
+      "cic": 2,
+      "language": "en-GB",
+      "speaker_a": {"voice": "en-gb+f3", "rate": 166, "pitch": 66},
+      "speaker_b": {"voice": "en-gb+m3", "rate": 142, "pitch": 34},
+      "turns": [
+        {"speaker": "a", "text": "Good morning. This is a fictional channel integrity conversation.", "silence_after_seconds": 0.30},
+        {"speaker": "b", "text": "Good morning. I can hear the synthetic announcement without interruption.", "silence_after_seconds": 0.80},
+        {"speaker": "a", "text": "Please confirm the second circuit and the quiet interval that follows.", "silence_after_seconds": 1.10},
+        {"speaker": "b", "text": "Circuit two is confirmed. The long pause was observed correctly.", "silence_after_seconds": 0.25},
+        {"speaker": "a", "text": "Thank you. The laboratory exchange is now complete.", "silence_after_seconds": 0.45}
+      ]
+    },
+    {
+      "id": "conversation_03",
+      "cic": 3,
+      "language": "es-ES",
+      "speaker_a": {"voice": "es+f4", "rate": 158, "pitch": 69},
+      "speaker_b": {"voice": "es+m4", "rate": 151, "pitch": 36},
+      "turns": [
+        {"speaker": "a", "text": "Hola. Esta conversación es completamente artificial y local.", "silence_after_seconds": 0.55},
+        {"speaker": "b", "text": "Entendido. La tercera vía está activa para la prueba.", "silence_after_seconds": 0.40},
+        {"speaker": "a", "text": "Escucho la respuesta y registro un breve silencio.", "silence_after_seconds": 0.95},
+        {"speaker": "b", "text": "La señal continúa estable. Podemos cerrar la llamada sintética.", "silence_after_seconds": 0.50}
+      ]
+    },
+    {
+      "id": "conversation_04",
+      "cic": 4,
+      "language": "de-DE",
+      "speaker_a": {"voice": "de+f5", "rate": 146, "pitch": 64},
+      "speaker_b": {"voice": "de+m5", "rate": 139, "pitch": 32},
+      "turns": [
+        {"speaker": "a", "text": "Guten Tag. Der vierte synthetische Sprachkanal ist jetzt verbunden.", "silence_after_seconds": 0.45},
+        {"speaker": "b", "text": "Bestätigt. Ich höre die künstliche Stimme und keine echte Person.", "silence_after_seconds": 0.70},
+        {"speaker": "a", "text": "Bitte prüfen Sie die Pause und danach den letzten kurzen Satz.", "silence_after_seconds": 1.25},
+        {"speaker": "b", "text": "Die Pause ist korrekt. Der Test kann beendet werden.", "silence_after_seconds": 0.30}
+      ]
+    },
+    {
+      "id": "conversation_05",
+      "cic": 5,
+      "language": "it-IT",
+      "speaker_a": {"voice": "it+f1", "rate": 172, "pitch": 58},
+      "speaker_b": {"voice": "it+m1", "rate": 160, "pitch": 41},
+      "turns": [
+        {"speaker": "a", "text": "Buongiorno. Iniziamo una breve conversazione di laboratorio.", "silence_after_seconds": 0.25},
+        {"speaker": "b", "text": "Ricevuto. Il quinto circuito trasporta soltanto dati sintetici.", "silence_after_seconds": 0.35},
+        {"speaker": "a", "text": "La risposta è chiara e il controllo è concluso.", "silence_after_seconds": 0.40},
+        {"speaker": "b", "text": "Confermo la chiusura della chiamata immaginaria.", "silence_after_seconds": 0.20}
+      ]
+    },
+    {
+      "id": "conversation_06",
+      "cic": 6,
+      "language": "pt-PT",
+      "speaker_a": {"voice": "pt+f2", "rate": 150, "pitch": 67},
+      "speaker_b": {"voice": "pt+m6", "rate": 145, "pitch": 35},
+      "turns": [
+        {"speaker": "a", "text": "Bom dia. Esta chamada foi criada apenas para o laboratório local.", "silence_after_seconds": 0.60},
+        {"speaker": "b", "text": "Compreendido. A sexta via está sincronizada com a sinalização.", "silence_after_seconds": 0.85},
+        {"speaker": "a", "text": "Vou aguardar um momento antes de enviar a confirmação final.", "silence_after_seconds": 1.30},
+        {"speaker": "b", "text": "O silêncio foi recebido. Continuo a ouvir a voz artificial.", "silence_after_seconds": 0.45},
+        {"speaker": "a", "text": "Perfeito. Podemos libertar o circuito de teste.", "silence_after_seconds": 0.50}
+      ]
+    },
+    {
+      "id": "conversation_07",
+      "cic": 7,
+      "language": "nl-NL",
+      "speaker_a": {"voice": "nl+f3", "rate": 163, "pitch": 61},
+      "speaker_b": {"voice": "nl+m7", "rate": 147, "pitch": 37},
+      "turns": [
+        {"speaker": "a", "text": "Goedendag. Dit is een verzonnen gesprek voor kanaal zeven.", "silence_after_seconds": 0.50},
+        {"speaker": "b", "text": "Begrepen. Ik controleer de timing van de kunstmatige woorden.", "silence_after_seconds": 0.75},
+        {"speaker": "a", "text": "Na deze zin volgt een langere stille periode voor de meting.", "silence_after_seconds": 1.55},
+        {"speaker": "b", "text": "De stilte is voorbij en de verbinding blijft stabiel.", "silence_after_seconds": 0.40},
+        {"speaker": "a", "text": "Dan sluiten we de proef af zonder echte communicatie.", "silence_after_seconds": 0.35}
+      ]
+    },
+    {
+      "id": "conversation_08",
+      "cic": 8,
+      "language": "pl-PL",
+      "speaker_a": {"voice": "pl+f4", "rate": 144, "pitch": 65},
+      "speaker_b": {"voice": "pl+m4", "rate": 138, "pitch": 33},
+      "turns": [
+        {"speaker": "a", "text": "Dzień dobry. Ósmy kanał przenosi wyłącznie sztuczną rozmowę testową.", "silence_after_seconds": 0.65},
+        {"speaker": "b", "text": "Potwierdzam. Głos został wygenerowany lokalnie bez nagrania człowieka.", "silence_after_seconds": 0.55},
+        {"speaker": "a", "text": "Sprawdzam dłuższą wypowiedź, przerwę oraz zgodność czasu z sygnalizacją.", "silence_after_seconds": 1.20},
+        {"speaker": "b", "text": "Wynik słyszalny jest poprawny. Czekam na ostatnie zdanie.", "silence_after_seconds": 0.90},
+        {"speaker": "a", "text": "Ostatnie zdanie jest krótkie i całkowicie fikcyjne.", "silence_after_seconds": 0.30},
+        {"speaker": "b", "text": "Kończę połączenie laboratoryjne i zwalniam obwód.", "silence_after_seconds": 0.45}
+      ]
+    }
+  ]
+}

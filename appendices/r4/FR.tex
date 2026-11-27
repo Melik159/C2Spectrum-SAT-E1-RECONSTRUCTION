@@ -1,0 +1,90 @@
+\section{Domaines expérimentaux et qualification conservée}
+\label{app:domains}
+Le jeu scientifique figé correspond au checkpoint \texttt{c0ac4b0}. Ses résultats sont conservés octet par octet ; le travail éditorial ajoute des vues et leur documentation. La qualification technique reste \textbf{PARTIAL}. Le manuscrit est préparé pour une revue scientifique privée, sans acceptation par une revue, publication externe ni certification matérielle.
+
+\begin{table}[h]\centering\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{31mm}XXX@{}}\toprule
+Expérience & Étages traversés & Informations connues & Limite d'interprétation\\\midrule
+Chaîne 10/60/300 s, AB/BA & Services, E1, tous les codes B, IQ RRC, canal, récepteur et services & Profil, pilote, intervalles radio, allocation publics ; offsets estimés & Une condition de perturbation, charge répétée ; sans généralisation aveugle ni matérielle\\
+576 essais Monte-Carlo & RS, convolution, QPSK poinçonnée au rythme symbole, AWGN, décodage & Porteuse et rythme parfaits & Sans acquisition IQ, entrelaceur ni métrique applicative protocolaire\\
+90 essais d'ablation & E1 d'une seconde, codes sélectionnés, AWGN au rythme symbole, vraies PDUs & Porteuse, rythme et tramage connus & Énergie utile par bloc, surcharge finale ; trois graines par sens\\
+384 observations de rafales & RS et entrelaceur optionnel, erreurs XOR d'octets & Alignement des mots et branches & Erreurs après démodulation ; sans canal analogique ni charge applicative\\
+40 cas de modulation & Catalogue fini BPSK/QPSK/8PSK/rejet & Catalogue et bornes expérimentales & Sept échecs 8PSK conservés ; candidat post hoc sans nouvelle validation\\\bottomrule
+\end{tabularx}
+\caption{Les expériences se comparent dans leur domaine de traversée effectif. Elles ne peuvent pas être regroupées comme des essais indépendants d'un récepteur complet unique.}
+\end{table}
+
+La matrice normative initiale comporte 14 exigences de composants, dont neuf verdicts PASS historiques et cinq PARTIAL. Ce ne sont pas 14 normes intégralement appliquées. Vecteurs binaires choisis, algorithmes alternatifs, interopérabilité logicielle et conformité matérielle RF/IF sont des catégories distinctes. Les lectures locales de texte intégral couvrent certaines clauses G.704/G.706 et EN 300 421 ; le texte ISO/IEC 13818-1 complet était indisponible. La révision éditoriale n'ajoute aucune conformité d'équipement.
+
+\section{Historique des révisions et preuves négatives}
+\label{app:history}
+L'intégration initiale a établi un trajet synthétique court de bout en bout. La qualification suivante a ajouté CRC-4, tests de services et d'états, Monte-Carlo au rythme symbole et expériences d'hypothèses finies. Les anciens essais temporels longs de services évitaient IQ et FEC ; ils ne sont pas requalifiés rétrospectivement comme essais complets d'onde. Les 56 tests du checkpoint R2 ont réussi leur rejeu. La consolidation a ensuite produit les six flux complets et une régression de 69 tests en R3.
+
+Plusieurs corrections modifient l'interprétation. L'ancienne affirmation de confiance inférieure à 1\% à 6 dB a été retirée : des trames et octets corrélés ne remplacent pas des essais indépendants. Le compteur d'échecs RS mélange exceptions et mots erronés acceptés ; les données historiques ne les séparent pas. Quinze des 47 blocs de taille trame de chaque charge Monte-Carlo ont un TS0 non normalisé. L'ancien indicateur à quatre segments ne constitue pas une transaction protocolaire reconstruite.
+
+Le premier lanceur long créait des sessions TLS différentes dans les deux sens. L'exactitude par sens ne validait pas une session TLS bidirectionnelle. Ses sorties ont été conservées et l'essai complet régénéré avec une session partagée par durée. L'expérience faisant autorité est désignée dans \SourcePath{results/r3/long_duration.json}. La plage de graines de BA à 10 secondes recouvre les 214 premières rafales de AB à 60 secondes ; ces réalisations ne sont pas indépendantes.
+
+La comparaison indépendante a révélé deux défauts d'implémentation. Les frontières de groupes réinitialisaient le filtre d'impulsions et le poinçonnage DVB-S ; certains rendements laissaient un bit QPSK impair non traité. Les états ont été conservés et les cinq essais de regroupement passent dans la tolérance flottante déclarée. Par ailleurs, FFprobe a révélé du remplissage après la charge PES annoncée ; son déplacement dans le champ d'adaptation a permis l'extraction exacte par FFmpeg. Les échecs initiaux et ajustements des tests flottants restent archivés. Ces réparations ne transforment pas le profil B complet en DVB-S.
+
+La première politique d'acceptation de l'ablation pouvait compter une zone effacée remplacée par des zéros comme une séquence originale correcte. La politique corrigée rejette toute unité HDLC touchant un effacement, drapeaux compris. Tous les résultats initiaux et corrigés sont conservés. Les très longues rafales d'octets peuvent rendre l'entrelacement défavorable ; le petit bloc final peut être perdu même au plus fort niveau d'énergie utile testé. Ce sont des résultats conservés, sans exclusion opportuniste.
+
+Les appellations LOT des expériences finies ne signifient pas l'achèvement du programme général. Le test de modulation travaille sur des constellations au rythme symbole ; celui de cadence utilise des impulsions rectangulaires à début connu ; l'étiquette FEC est reconnue par la longueur ; la classification de services voit des voies déjà extraites ; le challenge de transport voit un transport déjà décodé. Aucun n'apporte un challenge IQ indépendant inconnu avec découverte générale des codes. Les sept échecs 8PSK figés et le seuil post hoc non déployé restent visibles dans la discussion principale.
+
+\section{Reproductibilité et provenance des figures}
+\label{app:repro}
+L’archive scientifique privée conserve rapports originaux, reçus de tests et historique complet. La candidate R6 est un export distinct établi par liste explicite : modules scientifiques, données numériques compactes, phonie synthétique et PCAPNG reconstruits. Les dérivés dont les métadonnées sont anonymisées sont identifiés ; textes normatifs protégés et modèles documentaires internes sont exclus. Aucune preuve privée originale n’est écrasée.
+
+Les longs flux IQ ont été traités par blocs et empreintés. Les E1 reconstruits compressés permettent un rejeu exact ; une génération TLS nouvelle change son aléa cryptographique. Les tableaux R4 conservés fournissent les figures RF et les rasters sans relancer R3. Les spectrogrammes vocaux proviennent du corpus de conversations qualifié séparément. Chaque figure garde le domaine expérimental annoncé ; elle n’est pas une identification indépendante de protocole.
+
+Consulter \SourcePath{INSTALL_LINUX.md}, \SourcePath{INSTALL_WINDOWS.md} et la matrice R6. L’application démarre avec \SourcePath{./start_gui.sh} ; un nouveau calcul du modem nécessite une commande explicite. Le scénario vocal segmenté utilise \SourcePath{./start_gui.sh voice}. Tests et vérification d’intégrité sont distincts. Un adaptateur portable d’isolation remplace le chemin d’environnement historique, sans modifier les sources des 76 tests historiques.
+
+La compilation des articles utilise XeLaTeX, BibTeX et les ressources de composition référencées. Le propriétaire autorise les logos officiels et le style inchangés sous droits réservés ; les modèles et guides privés sont exclus. Inter se replie vers Noto Sans ; IBM Plex Mono vers DejaVu Sans Mono. Aucun paquet autonome de police de marque n’est distribué. PDF actualisés et sources modifiables sont examinés séparément de la qualification scientifique.
+
+\section{Audit bibliographique et documentaire}
+Le PDF méthodologique a été obtenu directement depuis le chemin local fourni. Son titre et ses métadonnées identifient la version 1.0 du 15 août 2026 ; la section 19 et les pages des figures 12--18 ont été lues et inspectées visuellement. Aucune image ni mesure de ces exemples n'est reprise. Aucun auteur n'étant fourni pour ce référentiel, la bibliographie n'en invente pas. Auteurs et affiliations du présent manuscrit restent également à renseigner.
+
+Les notices G.704, G.706, G.711, ETSI et RFC ont été vérifiées auprès des sources primaires accessibles. La bibliographie méthodologique indique mars 1991 pour G.706 ; le catalogue officiel et le PDF conservé indiquent avril 1991, retenu ici. L'accès direct à Eutelsat a retourné HTTP 403 ; la page opérateur et la brochure indexées ont corroboré les informations orbitales et de couverture conservées. La page éditeur de Welch exigeait JavaScript ; sa notice est issue de la bibliographie fournie, avec titre complet corroboré par une copie accessible de l'article original. Les références d'ouvrages sont des notices héritées, sans nouvelle lecture intégrale des livres. Les limites d'édition SS7/MAP/SMS restent explicites dans le catalogue du projet.
+
+L'extension documentaire C2Spectrum v1.1 fournit couleurs, logo et style A4 originaux. Sa version privée résolue et le SHA-256 de la directive figurent dans \SourcePath{evidence/r6/document_traceability.json}. Le texte utilise Inter ; DejaVu Sans Mono est le repli monospace documenté. Les éditions bureautiques modifiables sont dérivées du TeX et leur pagination ne doit pas être supposée identique. Auteurs, choix de revue et autorisation humaine restent nécessaires avant toute soumission externe.
+
+\section{Glossaire des acronymes}
+\small
+\begin{longtable}{@{}p{24mm}p{133mm}@{}}\toprule
+Acronyme & Sens dans cet article\\\midrule\endhead
+ACM / ANM & Address Complete Message / Answer Message, messages ISUP de retour.\\
+AIS / RAI & Alarm Indication Signal / Remote Alarm Indication ; procédures complètes d'équipement non qualifiées ici.\\
+AWGN & Bruit blanc gaussien additif.\\
+BER / SER & Taux d'erreur binaire / symbole, avec dénominateurs précisés.\\
+CCS / CAS & Signalisation par canal commun / associée aux voies.\\
+CIC & Code d'identification de circuit, associé à un intervalle PCM par convention du laboratoire.\\
+CRC / FCS & Contrôle de redondance cyclique / séquence de contrôle de trame.\\
+DC & Composante continue du modèle complexe en bande de base.\\
+DVB-S & Digital Video Broadcasting, système satellitaire de première génération.\\
+E1 & Multiplex numérique primaire tramé à \qty{2.048}{\mega\bit\per\second}.\\
+EIRP & Puissance isotrope rayonnée équivalente.\\
+EVM & Amplitude du vecteur d'erreur.\\
+FAS / NFAS & Signal d'alignement de trame / trame sans FAS.\\
+FEC & Correction d'erreurs directe.\\
+GEO & Orbite terrestre géostationnaire du modèle géométrique.\\
+HDLC / PPP & High-level data link control / Point-to-Point Protocol.\\
+HTTP / IP & Hypertext Transfer Protocol / Internet Protocol.\\
+IAM / REL / RLC & Messages Initial Address / Release / Release Complete.\\
+IQ & Échantillons complexes en phase et en quadrature.\\
+ISUP & Sous-système utilisateur RNIS du système SS7.\\
+LLR & Rapport logarithmique de vraisemblance, distinct d'une métrique souple non étalonnée.\\
+MAP / TCAP & Mobile Application Part / Transaction Capabilities Application Part.\\
+MTP2 / MTP3 & Niveaux 2 et 3 du Message Transfer Part.\\
+PAT / PMT / PID & Program Association Table / Program Map Table / identifiant de paquet.\\
+PCAPNG & Format de fichier de capture de paquets de nouvelle génération.\\
+PCM & Modulation par impulsions codées, ici A-law à \qty{8}{\kilo\hertz}.\\
+PDU / PES & Unité de données protocolaire / flux élémentaire mis en paquets.\\
+PSD / DSP & Densité spectrale de puissance.\\
+QPSK / 8PSK & Modulation par déplacement de phase à quatre / huit états.\\
+RRC / RS / RSS & Racine de cosinus surélevé / Reed--Solomon / mémoire résidente.\\
+SCCP / SS7 & Signalling Connection Control Part / système de signalisation no 7.\\
+SMS / TCP / TLS & Short Message Service / Transmission Control Protocol / Transport Layer Security.\\
+TPDU / TS & Unité de transfert SMS / intervalle E1, ou transport MPEG lorsque précisé.\\
+UCS-2 / UDP & Codage de caractères sur deux octets / User Datagram Protocol.\\\bottomrule
+\end{longtable}
+
+\section{Distribution R6} Les sources publiques candidates proviennent d’une liste explicite ; les métadonnées anonymisées sont identifiées comme dérivées. Les preuves scientifiques privées restent intactes. Les ressources de marque autorisées sont répertoriées séparément ; les droits restant à finaliser empêchent encore une publication externe.

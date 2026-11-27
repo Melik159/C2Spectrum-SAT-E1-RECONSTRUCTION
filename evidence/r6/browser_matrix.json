@@ -1,0 +1,331 @@
+{
+  "verdict": "PASS",
+  "checks": [
+    {
+      "language": "FR",
+      "theme": "dark",
+      "section": 1,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "dark",
+      "section": 2,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "dark",
+      "section": 3,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "dark",
+      "section": 4,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "dark",
+      "section": 5,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "dark",
+      "section": 6,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "dark",
+      "section": 7,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": 0,
+      "audio": {
+        "time": 0.144834,
+        "paused": false,
+        "error": null
+      }
+    },
+    {
+      "language": "FR",
+      "theme": "dark",
+      "section": 8,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "dark",
+      "section": 9,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "dark",
+      "section": 10,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "dark",
+      "section": 11,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "dark",
+      "section": 12,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "section": 1,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "section": 2,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "section": 3,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "section": 4,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "section": 5,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "section": 6,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "section": 7,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": 1,
+      "audio": {
+        "time": 0.118565,
+        "paused": false,
+        "error": null
+      }
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "section": 8,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "section": 9,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "section": 10,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "section": 11,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "section": 12,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "section": 1,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "section": 2,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "section": 3,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "section": 4,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "section": 5,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "section": 6,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "section": 7,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": 0,
+      "audio": {
+        "time": 0.067957,
+        "paused": false,
+        "error": null
+      }
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "section": 8,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "section": 9,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "section": 10,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "section": 11,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "section": 12,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "section": 1,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "section": 2,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "section": 3,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "section": 4,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "section": 5,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "section": 6,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "section": 7,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": 1,
+      "audio": {
+        "time": 0.186136,
+        "paused": false,
+        "error": null
+      }
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "section": 8,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "section": 9,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "section": 10,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "section": 11,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "section": 12,
+      "exceptions": []
+    }
+  ],
+  "page_errors": [],
+  "external_requests": []
+}

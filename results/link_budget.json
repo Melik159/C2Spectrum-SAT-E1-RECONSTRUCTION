@@ -1,0 +1,21 @@
+{
+  "site_lat_deg": 48.8566,
+  "site_lon_deg": 2.3522,
+  "sat_lon_deg": 10.0,
+  "slant_range_km": 38311.24527464359,
+  "azimuth_deg": 169.88994511827485,
+  "elevation_deg": 33.44860296056907,
+  "frequency_ghz_ASSUMPTION": 12.0,
+  "eirp_dbw_ASSUMPTION": 48.0,
+  "temperature_k_ASSUMPTION": 150.0,
+  "loss_db_ASSUMPTION": 2.0,
+  "antenna_gain_dbi": 41.702966803657674,
+  "gt_db_k": 19.94205421310086,
+  "fspl_db": 205.69793351458654,
+  "cn0_db_hz": 88.84412069851433,
+  "cn_2p7mhz_db": 24.530483056924467,
+  "esn0_2msym_db": 25.83382074187452,
+  "ebn0_e1_db": 25.7308211754764,
+  "margin_against_8db_esn0_ASSUMPTION": 17.83382074187452,
+  "one_way_ground_sat_ground_ms": 255.58511731901933
+}

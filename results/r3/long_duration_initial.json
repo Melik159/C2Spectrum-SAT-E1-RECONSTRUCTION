@@ -1,0 +1,141 @@
+{
+  "config": {
+    "uuid": "R3-57287b91-38b3-4871-bdcc-47b043f08b49",
+    "git": "cdadac0f25b6258be5d9c70d28d6042da4968e4f",
+    "durations": [
+      10,
+      60,
+      300
+    ],
+    "directions": [
+      "ab",
+      "ba"
+    ],
+    "profile": "B",
+    "sample_rate": 8000000,
+    "burst_samples": 375000,
+    "seed_formula": "370000+duration*10000+direction_offset(0/500000)+sequence",
+    "state": "carrier, byte ingress, sequence, CRC4 and HDLC; intentional protocol burst resets",
+    "retention": "E1 and first/failed IQ bursts; hash of full IQ stream; no full IQ disk accumulation"
+  },
+  "runs": [
+    {
+      "duration_seconds": 10,
+      "direction": "ab",
+      "bursts": 214,
+      "reference_bits": 20480000,
+      "bit_errors_on_received": 0,
+      "erased_bits": 0,
+      "pcm_octet_errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_sha256": "9da07b6dd99d79d2f324c9cd065111b0fbd98f3fe9a2682d4f5167da52651661",
+      "iq_sha256": "e042d30c43c69c0e31b17693f356c311ae7bce0f0744b1558b9fb13b59c00d8b",
+      "iq_bytes_processed": 642000000,
+      "cpu_tx_evaluator_seconds": 37.595402622,
+      "wall_seconds": 80.44085045903921,
+      "maxrss_tx_evaluator_kib": 268944,
+      "receiver": {
+        "incomplete_samples_bytes": 0,
+        "crc_checks": 9999,
+        "crc_errors": 0,
+        "fas_errors": 0,
+        "frames": 80000,
+        "invalid_hdlc": 0,
+        "cpu_seconds": 41.614627593,
+        "wall_seconds": 78.73160700593144,
+        "maxrss_kib": 291492,
+        "iq_sha256": "e042d30c43c69c0e31b17693f356c311ae7bce0f0744b1558b9fb13b59c00d8b",
+        "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+      },
+      "services": {
+        "ss7": {
+          "reference": 16,
+          "recovered_matching": 16,
+          "extra": 0
+        },
+        "ppp": {
+          "reference": 35,
+          "recovered_matching": 35,
+          "extra": 0
+        }
+      },
+      "complete_chain": true,
+      "profile": "B",
+      "channel": {
+        "esn0_db": 12,
+        "cfo_hz": 5000,
+        "delay_samples": 3.25,
+        "iq_gain": 0.02,
+        "dc": 0.002
+      },
+      "verdict": "PASS"
+    },
+    {
+      "duration_seconds": 10,
+      "direction": "ba",
+      "bursts": 214,
+      "reference_bits": 20480000,
+      "bit_errors_on_received": 0,
+      "erased_bits": 0,
+      "pcm_octet_errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_sha256": "15f23e10b131349a9137619473a54ca1065260a7406ec29f17e3d35e5a539c55",
+      "iq_sha256": "8964b566e9d97ac0e62eabf02078e51ee6bce9c8914b3f0ae41ba506a8a7df27",
+      "iq_bytes_processed": 642000000,
+      "cpu_tx_evaluator_seconds": 38.538833115,
+      "wall_seconds": 81.85243275947869,
+      "maxrss_tx_evaluator_kib": 268944,
+      "receiver": {
+        "incomplete_samples_bytes": 0,
+        "crc_checks": 9999,
+        "crc_errors": 0,
+        "fas_errors": 0,
+        "frames": 80000,
+        "invalid_hdlc": 0,
+        "cpu_seconds": 42.136769632,
+        "wall_seconds": 80.17276626545936,
+        "maxrss_kib": 291292,
+        "iq_sha256": "8964b566e9d97ac0e62eabf02078e51ee6bce9c8914b3f0ae41ba506a8a7df27",
+        "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+      },
+      "services": {
+        "ss7": {
+          "reference": 20,
+          "recovered_matching": 20,
+          "extra": 0
+        },
+        "ppp": {
+          "reference": 32,
+          "recovered_matching": 32,
+          "extra": 0
+        }
+      },
+      "complete_chain": true,
+      "profile": "B",
+      "channel": {
+        "esn0_db": 12,
+        "cfo_hz": 5000,
+        "delay_samples": 3.25,
+        "iq_gain": 0.02,
+        "dc": 0.002
+      },
+      "verdict": "PASS"
+    }
+  ]
+}

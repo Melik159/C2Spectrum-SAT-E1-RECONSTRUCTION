@@ -1,0 +1,3 @@
+{
+  "cause": "Test incorrectly assumed rate 5/6 had a pending odd bit after eight TS packets. The odd remainder occurs after the second group (16 packets); fixture corrected. Encoder unchanged. Initial failed test log and XML retained."
+}

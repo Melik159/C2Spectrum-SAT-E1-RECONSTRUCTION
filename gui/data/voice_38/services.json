@@ -1,0 +1,1052 @@
+{
+  "ss7": [
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 0,
+        "fib": 1,
+        "li": 20
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 1
+      },
+      "isup": {
+        "cic": 1,
+        "timeslot": 1,
+        "type": 1,
+        "message": "IAM"
+      },
+      "time": 0.400125,
+      "direction": "ab",
+      "frame": 1,
+      "bytes": 23
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 0,
+        "fib": 1,
+        "li": 11
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 1
+      },
+      "isup": {
+        "cic": 1,
+        "timeslot": 1,
+        "type": 6,
+        "message": "ACM"
+      },
+      "time": 0.480125,
+      "direction": "ba",
+      "frame": 2,
+      "bytes": 14
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 1,
+        "fib": 1,
+        "li": 20
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 2
+      },
+      "isup": {
+        "cic": 2,
+        "timeslot": 2,
+        "type": 1,
+        "message": "IAM"
+      },
+      "time": 0.510125,
+      "direction": "ab",
+      "frame": 3,
+      "bytes": 23
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 1,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 1
+      },
+      "isup": {
+        "cic": 1,
+        "timeslot": 1,
+        "type": 9,
+        "message": "ANM"
+      },
+      "time": 0.560125,
+      "direction": "ba",
+      "frame": 4,
+      "bytes": 12
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 2,
+        "fib": 1,
+        "li": 11
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 2
+      },
+      "isup": {
+        "cic": 2,
+        "timeslot": 2,
+        "type": 6,
+        "message": "ACM"
+      },
+      "time": 0.590125,
+      "direction": "ba",
+      "frame": 5,
+      "bytes": 14
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 2,
+        "fib": 1,
+        "li": 20
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 3
+      },
+      "isup": {
+        "cic": 3,
+        "timeslot": 3,
+        "type": 1,
+        "message": "IAM"
+      },
+      "time": 0.620125,
+      "direction": "ab",
+      "frame": 6,
+      "bytes": 23
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 3,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 2
+      },
+      "isup": {
+        "cic": 2,
+        "timeslot": 2,
+        "type": 9,
+        "message": "ANM"
+      },
+      "time": 0.670125,
+      "direction": "ba",
+      "frame": 7,
+      "bytes": 12
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 4,
+        "fib": 1,
+        "li": 11
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 3
+      },
+      "isup": {
+        "cic": 3,
+        "timeslot": 3,
+        "type": 6,
+        "message": "ACM"
+      },
+      "time": 0.700125,
+      "direction": "ba",
+      "frame": 8,
+      "bytes": 14
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 3,
+        "fib": 1,
+        "li": 20
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 4
+      },
+      "isup": {
+        "cic": 4,
+        "timeslot": 4,
+        "type": 1,
+        "message": "IAM"
+      },
+      "time": 0.730125,
+      "direction": "ab",
+      "frame": 9,
+      "bytes": 23
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 5,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 3
+      },
+      "isup": {
+        "cic": 3,
+        "timeslot": 3,
+        "type": 9,
+        "message": "ANM"
+      },
+      "time": 0.780125,
+      "direction": "ba",
+      "frame": 10,
+      "bytes": 12
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 6,
+        "fib": 1,
+        "li": 11
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 4
+      },
+      "isup": {
+        "cic": 4,
+        "timeslot": 4,
+        "type": 6,
+        "message": "ACM"
+      },
+      "time": 0.810125,
+      "direction": "ba",
+      "frame": 11,
+      "bytes": 14
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 4,
+        "fib": 1,
+        "li": 20
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 5
+      },
+      "isup": {
+        "cic": 5,
+        "timeslot": 5,
+        "type": 1,
+        "message": "IAM"
+      },
+      "time": 0.840125,
+      "direction": "ab",
+      "frame": 12,
+      "bytes": 23
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 7,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 4
+      },
+      "isup": {
+        "cic": 4,
+        "timeslot": 4,
+        "type": 9,
+        "message": "ANM"
+      },
+      "time": 0.890125,
+      "direction": "ba",
+      "frame": 13,
+      "bytes": 12
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 8,
+        "fib": 1,
+        "li": 11
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 5
+      },
+      "isup": {
+        "cic": 5,
+        "timeslot": 5,
+        "type": 6,
+        "message": "ACM"
+      },
+      "time": 0.920125,
+      "direction": "ba",
+      "frame": 14,
+      "bytes": 14
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 5,
+        "fib": 1,
+        "li": 20
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 6
+      },
+      "isup": {
+        "cic": 6,
+        "timeslot": 6,
+        "type": 1,
+        "message": "IAM"
+      },
+      "time": 0.950125,
+      "direction": "ab",
+      "frame": 15,
+      "bytes": 23
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 9,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 5
+      },
+      "isup": {
+        "cic": 5,
+        "timeslot": 5,
+        "type": 9,
+        "message": "ANM"
+      },
+      "time": 1.000125,
+      "direction": "ba",
+      "frame": 16,
+      "bytes": 12
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 10,
+        "fib": 1,
+        "li": 11
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 6
+      },
+      "isup": {
+        "cic": 6,
+        "timeslot": 6,
+        "type": 6,
+        "message": "ACM"
+      },
+      "time": 1.030125,
+      "direction": "ba",
+      "frame": 17,
+      "bytes": 14
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 6,
+        "fib": 1,
+        "li": 20
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 7
+      },
+      "isup": {
+        "cic": 7,
+        "timeslot": 7,
+        "type": 1,
+        "message": "IAM"
+      },
+      "time": 1.060125,
+      "direction": "ab",
+      "frame": 18,
+      "bytes": 23
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 11,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 6
+      },
+      "isup": {
+        "cic": 6,
+        "timeslot": 6,
+        "type": 9,
+        "message": "ANM"
+      },
+      "time": 1.110125,
+      "direction": "ba",
+      "frame": 19,
+      "bytes": 12
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 12,
+        "fib": 1,
+        "li": 11
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 7
+      },
+      "isup": {
+        "cic": 7,
+        "timeslot": 7,
+        "type": 6,
+        "message": "ACM"
+      },
+      "time": 1.140125,
+      "direction": "ba",
+      "frame": 20,
+      "bytes": 14
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 7,
+        "fib": 1,
+        "li": 20
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 8
+      },
+      "isup": {
+        "cic": 8,
+        "timeslot": 8,
+        "type": 1,
+        "message": "IAM"
+      },
+      "time": 1.170125,
+      "direction": "ab",
+      "frame": 21,
+      "bytes": 23
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 13,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 7
+      },
+      "isup": {
+        "cic": 7,
+        "timeslot": 7,
+        "type": 9,
+        "message": "ANM"
+      },
+      "time": 1.220125,
+      "direction": "ba",
+      "frame": 22,
+      "bytes": 12
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 14,
+        "fib": 1,
+        "li": 11
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 8
+      },
+      "isup": {
+        "cic": 8,
+        "timeslot": 8,
+        "type": 6,
+        "message": "ACM"
+      },
+      "time": 1.250125,
+      "direction": "ba",
+      "frame": 23,
+      "bytes": 14
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 15,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 8
+      },
+      "isup": {
+        "cic": 8,
+        "timeslot": 8,
+        "type": 9,
+        "message": "ANM"
+      },
+      "time": 1.330125,
+      "direction": "ba",
+      "frame": 24,
+      "bytes": 12
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 8,
+        "fib": 1,
+        "li": 13
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 5
+      },
+      "isup": {
+        "cic": 5,
+        "timeslot": 5,
+        "type": 12,
+        "message": "REL"
+      },
+      "time": 16.291875,
+      "direction": "ab",
+      "frame": 25,
+      "bytes": 16
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 16,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 5
+      },
+      "isup": {
+        "cic": 5,
+        "timeslot": 5,
+        "type": 16,
+        "message": "RLC"
+      },
+      "time": 16.371875,
+      "direction": "ba",
+      "frame": 26,
+      "bytes": 12
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 9,
+        "fib": 1,
+        "li": 13
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 1
+      },
+      "isup": {
+        "cic": 1,
+        "timeslot": 1,
+        "type": 12,
+        "message": "REL"
+      },
+      "time": 18.358125,
+      "direction": "ab",
+      "frame": 27,
+      "bytes": 16
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 17,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 1
+      },
+      "isup": {
+        "cic": 1,
+        "timeslot": 1,
+        "type": 16,
+        "message": "RLC"
+      },
+      "time": 18.438125,
+      "direction": "ba",
+      "frame": 28,
+      "bytes": 12
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 10,
+        "fib": 1,
+        "li": 13
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 3
+      },
+      "isup": {
+        "cic": 3,
+        "timeslot": 3,
+        "type": 12,
+        "message": "REL"
+      },
+      "time": 19.438125,
+      "direction": "ab",
+      "frame": 29,
+      "bytes": 16
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 18,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 3
+      },
+      "isup": {
+        "cic": 3,
+        "timeslot": 3,
+        "type": 16,
+        "message": "RLC"
+      },
+      "time": 19.518125,
+      "direction": "ba",
+      "frame": 30,
+      "bytes": 12
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 11,
+        "fib": 1,
+        "li": 13
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 4
+      },
+      "isup": {
+        "cic": 4,
+        "timeslot": 4,
+        "type": 12,
+        "message": "REL"
+      },
+      "time": 20.979625,
+      "direction": "ab",
+      "frame": 31,
+      "bytes": 16
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 19,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 4
+      },
+      "isup": {
+        "cic": 4,
+        "timeslot": 4,
+        "type": 16,
+        "message": "RLC"
+      },
+      "time": 21.059625,
+      "direction": "ba",
+      "frame": 32,
+      "bytes": 12
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 12,
+        "fib": 1,
+        "li": 13
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 7
+      },
+      "isup": {
+        "cic": 7,
+        "timeslot": 7,
+        "type": 12,
+        "message": "REL"
+      },
+      "time": 23.352375,
+      "direction": "ab",
+      "frame": 33,
+      "bytes": 16
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 20,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 7
+      },
+      "isup": {
+        "cic": 7,
+        "timeslot": 7,
+        "type": 16,
+        "message": "RLC"
+      },
+      "time": 23.432375,
+      "direction": "ba",
+      "frame": 34,
+      "bytes": 12
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 13,
+        "fib": 1,
+        "li": 13
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 2
+      },
+      "isup": {
+        "cic": 2,
+        "timeslot": 2,
+        "type": 12,
+        "message": "REL"
+      },
+      "time": 24.174625,
+      "direction": "ab",
+      "frame": 35,
+      "bytes": 16
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 21,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 2
+      },
+      "isup": {
+        "cic": 2,
+        "timeslot": 2,
+        "type": 16,
+        "message": "RLC"
+      },
+      "time": 24.254625,
+      "direction": "ba",
+      "frame": 36,
+      "bytes": 12
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 14,
+        "fib": 1,
+        "li": 13
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 6
+      },
+      "isup": {
+        "cic": 6,
+        "timeslot": 6,
+        "type": 12,
+        "message": "REL"
+      },
+      "time": 27.778875,
+      "direction": "ab",
+      "frame": 37,
+      "bytes": 16
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 22,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 6
+      },
+      "isup": {
+        "cic": 6,
+        "timeslot": 6,
+        "type": 16,
+        "message": "RLC"
+      },
+      "time": 27.858875,
+      "direction": "ba",
+      "frame": 38,
+      "bytes": 12
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 15,
+        "fib": 1,
+        "li": 13
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 2,
+        "opc": 1,
+        "sls": 8
+      },
+      "isup": {
+        "cic": 8,
+        "timeslot": 8,
+        "type": 12,
+        "message": "REL"
+      },
+      "time": 37.167375,
+      "direction": "ab",
+      "frame": 39,
+      "bytes": 16
+    },
+    {
+      "mtp2": {
+        "bsn": 127,
+        "bib": 1,
+        "fsn": 23,
+        "fib": 1,
+        "li": 9
+      },
+      "mtp3": {
+        "ni": 2,
+        "si": 5,
+        "dpc": 1,
+        "opc": 2,
+        "sls": 8
+      },
+      "isup": {
+        "cic": 8,
+        "timeslot": 8,
+        "type": 16,
+        "message": "RLC"
+      },
+      "time": 37.247375,
+      "direction": "ba",
+      "frame": 40,
+      "bytes": 12
+    }
+  ],
+  "ip": [],
+  "messages": [],
+  "http": null,
+  "source_hashes": {
+    "gui/data/voice_38/ab.e1.gz": "d1ce88eb4201fb0e36ecd04c183351e7e9bc64bc88355516012e18c8c0d2eb16",
+    "gui/data/voice_38/ba.e1.gz": "59175207f708b3129fad266479fcae96a19fab085c31e115e4b0cff8753a80cf"
+  },
+  "receiver_only": true
+}

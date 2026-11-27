@@ -1,0 +1,54 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{c2s-document}[2026/10/14 Official C2Spectrum documentation brand]
+\RequirePackage[a4paper,top=29mm,bottom=23mm,left=20mm,right=20mm,headheight=17pt]{geometry}
+\RequirePackage{fontspec}
+\RequirePackage{xcolor}
+\RequirePackage{tikz}
+\RequirePackage{fancyhdr}
+\RequirePackage{titlesec}
+\RequirePackage{tabularx}
+\RequirePackage{booktabs}
+\RequirePackage{lastpage}
+\RequirePackage{hyperref}
+\RequirePackage{enumitem}
+\RequirePackage{tcolorbox}
+\RequirePackage{graphicx}
+\definecolor{cgraphite}{HTML}{080C0D}
+\definecolor{canthracite}{HTML}{1E2124}
+\definecolor{ctechnical}{HTML}{3A3F44}
+\definecolor{coffwhite}{HTML}{E8E8E5}
+\definecolor{csignal}{HTML}{D01F26}
+\definecolor{cmuted}{HTML}{858B8F}
+\IfFontExistsTF{Inter}{\setmainfont{Inter}\setsansfont{Inter}}{\setmainfont{Noto Sans}\setsansfont{Noto Sans}}
+\IfFontExistsTF{IBM Plex Mono}{\setmonofont{IBM Plex Mono}}{\setmonofont{DejaVu Sans Mono}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlist[itemize]{leftmargin=5mm,topsep=3pt,itemsep=2pt}
+\hypersetup{colorlinks=true,linkcolor=cgraphite,urlcolor=csignal}
+\titleformat{\section}{\Large\bfseries\color{cgraphite}}{}{0pt}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{cgraphite}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{8pt}{9pt}
+\titlespacing*{\subsection}{0pt}{10pt}{3pt}
+\newcommand{\cstwokicker}[1]{{\footnotesize\bfseries\color{csignal}#1}\par\vspace{2mm}}
+\newcommand{\cstwodocid}{C2S / BRAND / v1.1}
+\newcommand{\cstwodoctype}{DOCUMENTATION STANDARD}
+\newcommand{\cstwobrandwave}{\begin{tikzpicture}[baseline=-.25ex,scale=.5]\foreach \x/\h in {0/.23,.2/.43,.4/.70,.6/1.0,.8/.66,1/.42,1.2/.27}{\draw[white,line width=1.3pt] (\x,-\h/2)--(\x,\h/2);}\draw[csignal,line width=2pt] (.61,-.72)--(.61,.72);\end{tikzpicture}}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyhead[C]{%
+\colorbox{cgraphite}{\parbox[c][11mm][c]{\dimexpr\textwidth-2\fboxsep\relax}{\color{white}\includegraphics[width=37mm]{c2-logo-white.pdf}\hfill{\scriptsize\cstwodoctype}}}%
+\par\vspace{-2.3mm}{\color{csignal}\rule{\linewidth}{0.8pt}}}
+\fancyfoot[L]{{\scriptsize\color{cmuted}\cstwodocid\enspace /\enspace 14.10.2026}}
+\fancyfoot[R]{{\scriptsize\bfseries\thepage/\pageref{LastPage}}}
+\newtcolorbox{c2note}{colback=coffwhite!44,colframe=coffwhite!44,boxrule=0pt,sharp corners,borderline west={1.4mm}{0mm}{csignal},left=3mm,right=3mm,top=2.5mm,bottom=2.5mm}
+\newcommand{\cstwocover}[4]{%
+\begingroup\pagecolor{cgraphite}\color{white}\thispagestyle{empty}
+\vspace*{14mm}
+{\includegraphics[width=83mm]{c2-logo-white.pdf}\par}
+\vspace{4mm}{\color{csignal}\rule{28mm}{1.4pt}}\par
+\vspace{24mm}{\fontsize{29}{36}\selectfont\bfseries #1\par}
+\vspace{13mm}{\large\color{coffwhite}#2\par}
+\vfill
+{\normalsize\bfseries\color{white}Observer. Reconstruire. Comprendre.\par}\vspace{6mm}
+{\small\color{coffwhite}#3\par}\vspace{9mm}
+{\scriptsize\color{cmuted}#4\par}\vspace*{8mm}
+\clearpage\endgroup\nopagecolor}
+\newcommand{\cstworow}[2]{\textbf{#1} & #2\\\addlinespace[3pt]}

@@ -1,0 +1,141 @@
+{
+  "direction": "ba",
+  "duration_seconds": 38,
+  "bursts": 811,
+  "chunks": 6,
+  "chunk_bursts": [
+    160,
+    160,
+    160,
+    160,
+    160,
+    11
+  ],
+  "reference_bits": 77824000,
+  "bit_errors_on_received": 0,
+  "erased_bits": 0,
+  "reference_e1_sha256": "b14644f8a482d0b41895985500f94fac7499e4a46c7e09c80e229711df1651e7",
+  "reconstructed_e1_sha256": "b14644f8a482d0b41895985500f94fac7499e4a46c7e09c80e229711df1651e7",
+  "e1_exact": true,
+  "iq_chunk_sha256": [
+    "f41f0baa7e771dbab88534b964b399cac497ef6fed9be9e94e40b1d47a1200f2",
+    "7f0b8c7df5bc053d27b07dfa639833b0444cf5ce6ae2d08414403e8f99deafea",
+    "53f5c2142fe3a1053851efde327c15d8929358902255efc3782627afef85dad2",
+    "3d36ecc3671191a3aa679ee8aad812d2ade490bcdacc4860b007c53c19601f6e",
+    "0c47e95b49ae0bcbef966610139f88abad287ddbc9a705808d8e1cea1a4d7521",
+    "56fd18a09c3bcacf667cb575b156a7d499464d8365199d5d703bb7eb6280889d"
+  ],
+  "iq_chunk_manifest_sha256": "a5b82dc702cb5aafc02c5ed293f48e139527321ab03e08454111f51ee1611efb",
+  "iq_bytes_processed": 2433000000,
+  "wall_seconds_sum": 331.3716839775443,
+  "cpu_tx_evaluator_seconds": 271.81878906,
+  "maxrss_tx_evaluator_kib": 432664,
+  "receiver": {
+    "crc_checks": 37999,
+    "crc_errors": 0,
+    "fas_errors": 0,
+    "frames": 304000,
+    "chunk_process_receipts": [
+      {
+        "incomplete_samples_bytes": 0,
+        "crc_checks": 7499,
+        "crc_errors": 0,
+        "fas_errors": 0,
+        "frames": 60000,
+        "invalid_hdlc": 0,
+        "cpu_seconds": 31.945292321000004,
+        "wall_seconds": 62.450256353244185,
+        "maxrss_kib": 291144,
+        "iq_sha256": "f41f0baa7e771dbab88534b964b399cac497ef6fed9be9e94e40b1d47a1200f2",
+        "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+      },
+      {
+        "incomplete_samples_bytes": 0,
+        "crc_checks": 7499,
+        "crc_errors": 0,
+        "fas_errors": 0,
+        "frames": 60000,
+        "invalid_hdlc": 0,
+        "cpu_seconds": 32.362442545,
+        "wall_seconds": 63.68117102980614,
+        "maxrss_kib": 291388,
+        "iq_sha256": "7f0b8c7df5bc053d27b07dfa639833b0444cf5ce6ae2d08414403e8f99deafea",
+        "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+      },
+      {
+        "incomplete_samples_bytes": 0,
+        "crc_checks": 7499,
+        "crc_errors": 0,
+        "fas_errors": 0,
+        "frames": 60000,
+        "invalid_hdlc": 0,
+        "cpu_seconds": 32.092810168999996,
+        "wall_seconds": 61.909986772574484,
+        "maxrss_kib": 291304,
+        "iq_sha256": "53f5c2142fe3a1053851efde327c15d8929358902255efc3782627afef85dad2",
+        "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+      },
+      {
+        "incomplete_samples_bytes": 0,
+        "crc_checks": 7499,
+        "crc_errors": 0,
+        "fas_errors": 0,
+        "frames": 60000,
+        "invalid_hdlc": 0,
+        "cpu_seconds": 33.087102873,
+        "wall_seconds": 63.92942875158042,
+        "maxrss_kib": 290600,
+        "iq_sha256": "3d36ecc3671191a3aa679ee8aad812d2ade490bcdacc4860b007c53c19601f6e",
+        "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+      },
+      {
+        "incomplete_samples_bytes": 0,
+        "crc_checks": 7499,
+        "crc_errors": 0,
+        "fas_errors": 0,
+        "frames": 60000,
+        "invalid_hdlc": 0,
+        "cpu_seconds": 32.792304787000006,
+        "wall_seconds": 63.62388552259654,
+        "maxrss_kib": 289760,
+        "iq_sha256": "0c47e95b49ae0bcbef966610139f88abad287ddbc9a705808d8e1cea1a4d7521",
+        "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+      },
+      {
+        "incomplete_samples_bytes": 0,
+        "crc_checks": 499,
+        "crc_errors": 0,
+        "fas_errors": 0,
+        "frames": 4000,
+        "invalid_hdlc": 0,
+        "cpu_seconds": 3.7806275830000002,
+        "wall_seconds": 5.786220943555236,
+        "maxrss_kib": 291132,
+        "iq_sha256": "56fd18a09c3bcacf667cb575b156a7d499464d8365199d5d703bb7eb6280889d",
+        "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+      }
+    ]
+  },
+  "channel": {
+    "esn0_db": 12,
+    "cfo_hz": 5000,
+    "delay_samples": 3.25,
+    "iq_gain": 0.02,
+    "dc": 0.002
+  },
+  "complete_chain": [
+    "E1 CRC-4",
+    "profile-B header/CRC32",
+    "scrambler",
+    "RS(204,188)",
+    "I=12/M=17 interleaver",
+    "K=7 rate-3/4 convolutional code",
+    "QPSK/RRC",
+    "complex IQ channel",
+    "matched filter/carrier/timing",
+    "Viterbi/deinterleaver/RS/descrambler",
+    "reconstructed E1"
+  ],
+  "execution_note": "receiver acquisition state restarts at each bounded-time chunk; channel seed and phase follow the global burst index",
+  "verdict": "PASS"
+}

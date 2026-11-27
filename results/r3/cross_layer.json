@@ -1,0 +1,263 @@
+[
+  {
+    "seconds": 10,
+    "ss7_units": 36,
+    "protocol_verdict": "PASS",
+    "protocol_errors": [],
+    "call_attempts": 6,
+    "sms_transactions": 4,
+    "sms_complete": 4,
+    "concat_complete": 1,
+    "pcm_occupancy": "PASS",
+    "pcm_sha256": {
+      "ab": [
+        "e02b96729acf55a38e20d1d56be50b36bdbe774b85b77cada248406c79378a6c",
+        "0f9bfc206ebc4ecdc072e751a705a565692a1048eb0f4e7d6cf9a14686d1873d",
+        "1d9e632d8c2fb4ca81167479ed53c881452ce0fd20be4eebaf9235c3c439b6c7",
+        "1d9e632d8c2fb4ca81167479ed53c881452ce0fd20be4eebaf9235c3c439b6c7",
+        "1d9e632d8c2fb4ca81167479ed53c881452ce0fd20be4eebaf9235c3c439b6c7",
+        "1d9e632d8c2fb4ca81167479ed53c881452ce0fd20be4eebaf9235c3c439b6c7",
+        "1d9e632d8c2fb4ca81167479ed53c881452ce0fd20be4eebaf9235c3c439b6c7",
+        "1d9e632d8c2fb4ca81167479ed53c881452ce0fd20be4eebaf9235c3c439b6c7"
+      ],
+      "ba": [
+        "e02b96729acf55a38e20d1d56be50b36bdbe774b85b77cada248406c79378a6c",
+        "0f9bfc206ebc4ecdc072e751a705a565692a1048eb0f4e7d6cf9a14686d1873d",
+        "1d9e632d8c2fb4ca81167479ed53c881452ce0fd20be4eebaf9235c3c439b6c7",
+        "1d9e632d8c2fb4ca81167479ed53c881452ce0fd20be4eebaf9235c3c439b6c7",
+        "1d9e632d8c2fb4ca81167479ed53c881452ce0fd20be4eebaf9235c3c439b6c7",
+        "1d9e632d8c2fb4ca81167479ed53c881452ce0fd20be4eebaf9235c3c439b6c7",
+        "1d9e632d8c2fb4ca81167479ed53c881452ce0fd20be4eebaf9235c3c439b6c7",
+        "1d9e632d8c2fb4ca81167479ed53c881452ce0fd20be4eebaf9235c3c439b6c7"
+      ]
+    },
+    "ip_packets": 67,
+    "invalid_hdlc": 0,
+    "http_file_exact": true,
+    "http_recovered_sha256": "731025c1cf6fbd824c6ef1aaab6b6a6a8a0e14d3fa55d0f4b3c97f6a59fa1b55",
+    "tls_reference_pdus": 27,
+    "tls_exact_pdus": 27,
+    "tls_decryption": false,
+    "tshark": {
+      "ss7": {
+        "returncode": 0,
+        "frames": 36,
+        "stderr": ""
+      },
+      "isup": {
+        "returncode": 0,
+        "frames": 28,
+        "stderr": ""
+      },
+      "map": {
+        "returncode": 0,
+        "frames": 8,
+        "stderr": ""
+      },
+      "ip": {
+        "returncode": 0,
+        "frames": 67,
+        "stderr": ""
+      },
+      "tls": {
+        "returncode": 0,
+        "frames": 10,
+        "stderr": ""
+      },
+      "client_hello": {
+        "returncode": 0,
+        "frames": 1,
+        "stderr": ""
+      },
+      "server_hello": {
+        "returncode": 0,
+        "frames": 1,
+        "stderr": ""
+      },
+      "malformed_ip": {
+        "returncode": 0,
+        "frames": 0,
+        "stderr": ""
+      },
+      "bad_checksums": {
+        "returncode": 0,
+        "frames": 0,
+        "stderr": ""
+      }
+    }
+  },
+  {
+    "seconds": 60,
+    "ss7_units": 216,
+    "protocol_verdict": "PASS",
+    "protocol_errors": [],
+    "call_attempts": 36,
+    "sms_transactions": 24,
+    "sms_complete": 24,
+    "concat_complete": 6,
+    "pcm_occupancy": "PASS",
+    "pcm_sha256": {
+      "ab": [
+        "0ffd57781756f2f63ec7c3a5fd9b39b22e8060239f1a6e376c45dd1368628191",
+        "46a5f64b3db5b7e206372b7bcca4b57084cbc483898368fcee6e7a3d3acef0e6",
+        "3989efa26537553c258598676b873baba2e67ea463f0a1e22e366593aa44eb71",
+        "3989efa26537553c258598676b873baba2e67ea463f0a1e22e366593aa44eb71",
+        "3989efa26537553c258598676b873baba2e67ea463f0a1e22e366593aa44eb71",
+        "3989efa26537553c258598676b873baba2e67ea463f0a1e22e366593aa44eb71",
+        "3989efa26537553c258598676b873baba2e67ea463f0a1e22e366593aa44eb71",
+        "3989efa26537553c258598676b873baba2e67ea463f0a1e22e366593aa44eb71"
+      ],
+      "ba": [
+        "0ffd57781756f2f63ec7c3a5fd9b39b22e8060239f1a6e376c45dd1368628191",
+        "46a5f64b3db5b7e206372b7bcca4b57084cbc483898368fcee6e7a3d3acef0e6",
+        "3989efa26537553c258598676b873baba2e67ea463f0a1e22e366593aa44eb71",
+        "3989efa26537553c258598676b873baba2e67ea463f0a1e22e366593aa44eb71",
+        "3989efa26537553c258598676b873baba2e67ea463f0a1e22e366593aa44eb71",
+        "3989efa26537553c258598676b873baba2e67ea463f0a1e22e366593aa44eb71",
+        "3989efa26537553c258598676b873baba2e67ea463f0a1e22e366593aa44eb71",
+        "3989efa26537553c258598676b873baba2e67ea463f0a1e22e366593aa44eb71"
+      ]
+    },
+    "ip_packets": 187,
+    "invalid_hdlc": 0,
+    "http_file_exact": true,
+    "http_recovered_sha256": "731025c1cf6fbd824c6ef1aaab6b6a6a8a0e14d3fa55d0f4b3c97f6a59fa1b55",
+    "tls_reference_pdus": 27,
+    "tls_exact_pdus": 27,
+    "tls_decryption": false,
+    "tshark": {
+      "ss7": {
+        "returncode": 0,
+        "frames": 216,
+        "stderr": ""
+      },
+      "isup": {
+        "returncode": 0,
+        "frames": 168,
+        "stderr": ""
+      },
+      "map": {
+        "returncode": 0,
+        "frames": 48,
+        "stderr": ""
+      },
+      "ip": {
+        "returncode": 0,
+        "frames": 187,
+        "stderr": ""
+      },
+      "tls": {
+        "returncode": 0,
+        "frames": 10,
+        "stderr": ""
+      },
+      "client_hello": {
+        "returncode": 0,
+        "frames": 1,
+        "stderr": ""
+      },
+      "server_hello": {
+        "returncode": 0,
+        "frames": 1,
+        "stderr": ""
+      },
+      "malformed_ip": {
+        "returncode": 0,
+        "frames": 0,
+        "stderr": ""
+      },
+      "bad_checksums": {
+        "returncode": 0,
+        "frames": 0,
+        "stderr": ""
+      }
+    }
+  },
+  {
+    "seconds": 300,
+    "ss7_units": 1080,
+    "protocol_verdict": "PASS",
+    "protocol_errors": [],
+    "call_attempts": 180,
+    "sms_transactions": 120,
+    "sms_complete": 120,
+    "concat_complete": 30,
+    "pcm_occupancy": "PASS",
+    "pcm_sha256": {
+      "ab": [
+        "3b2b16660b31d45a51516c31cba73f9ad9931e38a54061af3505c6040563d80c",
+        "099f74e495282c443cab810c3dcfd3dde3bf402c74424934f2516c701a2eb7ed",
+        "e04e81e9516ad0947dff5e89c136d35cfbcb05462dbe450962f2261f6693dee8",
+        "e04e81e9516ad0947dff5e89c136d35cfbcb05462dbe450962f2261f6693dee8",
+        "e04e81e9516ad0947dff5e89c136d35cfbcb05462dbe450962f2261f6693dee8",
+        "e04e81e9516ad0947dff5e89c136d35cfbcb05462dbe450962f2261f6693dee8",
+        "e04e81e9516ad0947dff5e89c136d35cfbcb05462dbe450962f2261f6693dee8",
+        "e04e81e9516ad0947dff5e89c136d35cfbcb05462dbe450962f2261f6693dee8"
+      ],
+      "ba": [
+        "3b2b16660b31d45a51516c31cba73f9ad9931e38a54061af3505c6040563d80c",
+        "099f74e495282c443cab810c3dcfd3dde3bf402c74424934f2516c701a2eb7ed",
+        "e04e81e9516ad0947dff5e89c136d35cfbcb05462dbe450962f2261f6693dee8",
+        "e04e81e9516ad0947dff5e89c136d35cfbcb05462dbe450962f2261f6693dee8",
+        "e04e81e9516ad0947dff5e89c136d35cfbcb05462dbe450962f2261f6693dee8",
+        "e04e81e9516ad0947dff5e89c136d35cfbcb05462dbe450962f2261f6693dee8",
+        "e04e81e9516ad0947dff5e89c136d35cfbcb05462dbe450962f2261f6693dee8",
+        "e04e81e9516ad0947dff5e89c136d35cfbcb05462dbe450962f2261f6693dee8"
+      ]
+    },
+    "ip_packets": 763,
+    "invalid_hdlc": 0,
+    "http_file_exact": true,
+    "http_recovered_sha256": "731025c1cf6fbd824c6ef1aaab6b6a6a8a0e14d3fa55d0f4b3c97f6a59fa1b55",
+    "tls_reference_pdus": 27,
+    "tls_exact_pdus": 27,
+    "tls_decryption": false,
+    "tshark": {
+      "ss7": {
+        "returncode": 0,
+        "frames": 1080,
+        "stderr": ""
+      },
+      "isup": {
+        "returncode": 0,
+        "frames": 840,
+        "stderr": ""
+      },
+      "map": {
+        "returncode": 0,
+        "frames": 240,
+        "stderr": ""
+      },
+      "ip": {
+        "returncode": 0,
+        "frames": 763,
+        "stderr": ""
+      },
+      "tls": {
+        "returncode": 0,
+        "frames": 10,
+        "stderr": ""
+      },
+      "client_hello": {
+        "returncode": 0,
+        "frames": 1,
+        "stderr": ""
+      },
+      "server_hello": {
+        "returncode": 0,
+        "frames": 1,
+        "stderr": ""
+      },
+      "malformed_ip": {
+        "returncode": 0,
+        "frames": 0,
+        "stderr": ""
+      },
+      "bad_checksums": {
+        "returncode": 0,
+        "frames": 0,
+        "stderr": ""
+      }
+    }
+  }
+]

@@ -1,0 +1,2268 @@
+{
+  "extension_id": "R3-VOICE-EXTENSION-01",
+  "execution": {
+    "method": "bounded-time deterministic IQ/FEC chunks followed by ordered binary concatenation",
+    "chunk_bursts": 160,
+    "total_bursts": {
+      "ab": 811,
+      "ba": 811
+    },
+    "total_chunks": 6,
+    "duration_seconds": 38,
+    "channel_seed_and_phase_use_global_burst_index": true,
+    "receiver_process_restarts_at_chunk_boundaries": true,
+    "full_e1_stream_validated_after_concatenation": true
+  },
+  "baseline": {
+    "checkpoint": "c0ac4b00c4a78fa8a414c627f3e3885cce622890",
+    "expected_r3_checkpoint": "c0ac4b0",
+    "manifest_sha256": "a391057e4ff21342ec8a328930deeeb038aa400004d37207492c11a63702f390",
+    "r3_final_report_sha256": "22b2d3808c7323e2eaa030899ae3c98784fa0969f12ffc94346643e6023b658e",
+    "r3_final_junit_sha256": "f98db61fb851fb043d6c971fabe091545f1e937bca274a657f363e58cabdafe3",
+    "tracked_modifications_before_extension": []
+  },
+  "delivery_integration": {
+    "checkpoint": "c1b64b3cd1529eabb21563093acd7455d8fe5895",
+    "expected_r4_checkpoint": "c1b64b3",
+    "campaign_execution_checkpoint": "c0ac4b00c4a78fa8a414c627f3e3885cce622890",
+    "pipeline_relevant_changes_since_campaign_checkpoint": [],
+    "r4_manifest_sha256": "691b9367697e1ab47856a9277a2fb2972e31fd5ec41802ba1d74fae26989dc55",
+    "r4_article_fr_pdf_sha256": "0d722b988ffafa23074c3cbde9d791dc5426376552905b97dbf7893fab7512b3",
+    "r4_article_en_pdf_sha256": "c03ea7d151bb6fbf44d40cacab3483175b9914549c3935dd3f4089980ab7f177",
+    "r4_final_verification_sha256": "de3531937a6c4cbc45312a66aa70696baa6ca93cbe11e2143e6a8125742856e9",
+    "tracked_modifications_at_integration": [],
+    "verdict": "PASS"
+  },
+  "engine": {
+    "name": "eSpeak NG",
+    "cloud": false,
+    "voice_clone": false,
+    "learned_model": false
+  },
+  "conversation_count": 8,
+  "directional_voice_files": 16,
+  "languages": [
+    "de-DE",
+    "en-GB",
+    "es-ES",
+    "fr-FR",
+    "it-IT",
+    "nl-NL",
+    "pl-PL",
+    "pt-PT"
+  ],
+  "distinct_voice_specs": [
+    "de+f5",
+    "de+m5",
+    "en-gb+f3",
+    "en-gb+m3",
+    "es+f4",
+    "es+m4",
+    "fr-fr+f2",
+    "fr-fr+m2",
+    "it+f1",
+    "it+m1",
+    "nl+f3",
+    "nl+m7",
+    "pl+f4",
+    "pl+m4",
+    "pt+f2",
+    "pt+m6"
+  ],
+  "dialogue_duration_seconds": {
+    "minimum": 14.79175,
+    "maximum": 35.33725,
+    "all": [
+      17.298000000000002,
+      23.0045,
+      18.158,
+      19.5895,
+      14.79175,
+      26.168750000000003,
+      21.632250000000003,
+      35.33725
+    ]
+  },
+  "silence_after_seconds": {
+    "minimum": 0.2,
+    "maximum": 1.55
+  },
+  "duration_seconds": 38,
+  "audio_processing": {
+    "method": "Welch spectrum over complete PCM16 reference, including scheduled silence",
+    "pass_threshold_energy_fraction_300_3400_hz": 0.995,
+    "minimum_energy_fraction_300_3400_hz": 0.9976590627461174,
+    "files": [
+      {
+        "conversation": "conversation_01",
+        "direction": "ab",
+        "source_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 22050,
+          "samples": 381421
+        },
+        "telephone_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 8000,
+          "samples": 138384,
+          "peak_pcm16": 18496,
+          "clipped_samples": 0,
+          "energy_fraction_300_3400_hz": 0.9995548506465478
+        },
+        "alaw_octets": 138384,
+        "alaw_matches_sample_count": true
+      },
+      {
+        "conversation": "conversation_01",
+        "direction": "ba",
+        "source_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 22050,
+          "samples": 381421
+        },
+        "telephone_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 8000,
+          "samples": 138384,
+          "peak_pcm16": 18317,
+          "clipped_samples": 0,
+          "energy_fraction_300_3400_hz": 0.9982662949309623
+        },
+        "alaw_octets": 138384,
+        "alaw_matches_sample_count": true
+      },
+      {
+        "conversation": "conversation_02",
+        "direction": "ab",
+        "source_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 22050,
+          "samples": 507250
+        },
+        "telephone_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 8000,
+          "samples": 184036,
+          "peak_pcm16": 19005,
+          "clipped_samples": 0,
+          "energy_fraction_300_3400_hz": 0.9994245406033145
+        },
+        "alaw_octets": 184036,
+        "alaw_matches_sample_count": true
+      },
+      {
+        "conversation": "conversation_02",
+        "direction": "ba",
+        "source_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 22050,
+          "samples": 507250
+        },
+        "telephone_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 8000,
+          "samples": 184036,
+          "peak_pcm16": 19005,
+          "clipped_samples": 0,
+          "energy_fraction_300_3400_hz": 0.9993407581168008
+        },
+        "alaw_octets": 184036,
+        "alaw_matches_sample_count": true
+      },
+      {
+        "conversation": "conversation_03",
+        "direction": "ab",
+        "source_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 22050,
+          "samples": 400384
+        },
+        "telephone_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 8000,
+          "samples": 145264,
+          "peak_pcm16": 19005,
+          "clipped_samples": 0,
+          "energy_fraction_300_3400_hz": 0.9998943850276768
+        },
+        "alaw_octets": 145264,
+        "alaw_matches_sample_count": true
+      },
+      {
+        "conversation": "conversation_03",
+        "direction": "ba",
+        "source_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 22050,
+          "samples": 400384
+        },
+        "telephone_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 8000,
+          "samples": 145264,
+          "peak_pcm16": 19005,
+          "clipped_samples": 0,
+          "energy_fraction_300_3400_hz": 0.9991370135845367
+        },
+        "alaw_octets": 145264,
+        "alaw_matches_sample_count": true
+      },
+      {
+        "conversation": "conversation_04",
+        "direction": "ab",
+        "source_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 22050,
+          "samples": 431949
+        },
+        "telephone_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 8000,
+          "samples": 156716,
+          "peak_pcm16": 17919,
+          "clipped_samples": 0,
+          "energy_fraction_300_3400_hz": 0.9998181831190891
+        },
+        "alaw_octets": 156716,
+        "alaw_matches_sample_count": true
+      },
+      {
+        "conversation": "conversation_04",
+        "direction": "ba",
+        "source_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 22050,
+          "samples": 431949
+        },
+        "telephone_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 8000,
+          "samples": 156716,
+          "peak_pcm16": 19005,
+          "clipped_samples": 0,
+          "energy_fraction_300_3400_hz": 0.998265703921764
+        },
+        "alaw_octets": 156716,
+        "alaw_matches_sample_count": true
+      },
+      {
+        "conversation": "conversation_05",
+        "direction": "ab",
+        "source_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 22050,
+          "samples": 326159
+        },
+        "telephone_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 8000,
+          "samples": 118334,
+          "peak_pcm16": 19005,
+          "clipped_samples": 0,
+          "energy_fraction_300_3400_hz": 0.9998887904272922
+        },
+        "alaw_octets": 118334,
+        "alaw_matches_sample_count": true
+      },
+      {
+        "conversation": "conversation_05",
+        "direction": "ba",
+        "source_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 22050,
+          "samples": 326159
+        },
+        "telephone_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 8000,
+          "samples": 118334,
+          "peak_pcm16": 19005,
+          "clipped_samples": 0,
+          "energy_fraction_300_3400_hz": 0.9981303347106207
+        },
+        "alaw_octets": 118334,
+        "alaw_matches_sample_count": true
+      },
+      {
+        "conversation": "conversation_06",
+        "direction": "ab",
+        "source_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 22050,
+          "samples": 577021
+        },
+        "telephone_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 8000,
+          "samples": 209351,
+          "peak_pcm16": 19005,
+          "clipped_samples": 0,
+          "energy_fraction_300_3400_hz": 0.999957741821491
+        },
+        "alaw_octets": 209351,
+        "alaw_matches_sample_count": true
+      },
+      {
+        "conversation": "conversation_06",
+        "direction": "ba",
+        "source_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 22050,
+          "samples": 577021
+        },
+        "telephone_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 8000,
+          "samples": 209351,
+          "peak_pcm16": 19005,
+          "clipped_samples": 0,
+          "energy_fraction_300_3400_hz": 0.9976590627461174
+        },
+        "alaw_octets": 209351,
+        "alaw_matches_sample_count": true
+      },
+      {
+        "conversation": "conversation_07",
+        "direction": "ab",
+        "source_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 22050,
+          "samples": 476992
+        },
+        "telephone_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 8000,
+          "samples": 173059,
+          "peak_pcm16": 19005,
+          "clipped_samples": 0,
+          "energy_fraction_300_3400_hz": 0.9997049305529808
+        },
+        "alaw_octets": 173059,
+        "alaw_matches_sample_count": true
+      },
+      {
+        "conversation": "conversation_07",
+        "direction": "ba",
+        "source_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 22050,
+          "samples": 476992
+        },
+        "telephone_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 8000,
+          "samples": 173059,
+          "peak_pcm16": 19005,
+          "clipped_samples": 0,
+          "energy_fraction_300_3400_hz": 0.9982691643375955
+        },
+        "alaw_octets": 173059,
+        "alaw_matches_sample_count": true
+      },
+      {
+        "conversation": "conversation_08",
+        "direction": "ab",
+        "source_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 22050,
+          "samples": 779187
+        },
+        "telephone_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 8000,
+          "samples": 282698,
+          "peak_pcm16": 19005,
+          "clipped_samples": 0,
+          "energy_fraction_300_3400_hz": 0.9999481001606524
+        },
+        "alaw_octets": 282698,
+        "alaw_matches_sample_count": true
+      },
+      {
+        "conversation": "conversation_08",
+        "direction": "ba",
+        "source_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 22050,
+          "samples": 779187
+        },
+        "telephone_wav": {
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 8000,
+          "samples": 282698,
+          "peak_pcm16": 19005,
+          "clipped_samples": 0,
+          "energy_fraction_300_3400_hz": 0.9997904248479895
+        },
+        "alaw_octets": 282698,
+        "alaw_matches_sample_count": true
+      }
+    ],
+    "verdict": "PASS"
+  },
+  "source_protocol": {
+    "packets": 40,
+    "parsed_packets": 40,
+    "calls": {
+      "1": {
+        "state": "IDLE",
+        "events": [
+          {
+            "time": 0.4,
+            "direction": "ab",
+            "message": "IAM",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 0.48,
+            "direction": "ba",
+            "message": "ACM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 0.56,
+            "direction": "ba",
+            "message": "ANM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 18.358,
+            "direction": "ab",
+            "message": "REL",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 18.438,
+            "direction": "ba",
+            "message": "RLC",
+            "route": [
+              2,
+              1
+            ]
+          }
+        ],
+        "origin": [
+          1,
+          2
+        ],
+        "connected": null,
+        "intervals": [
+          [
+            0.56,
+            18.358
+          ]
+        ]
+      },
+      "2": {
+        "state": "IDLE",
+        "events": [
+          {
+            "time": 0.51,
+            "direction": "ab",
+            "message": "IAM",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 0.59,
+            "direction": "ba",
+            "message": "ACM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 0.67,
+            "direction": "ba",
+            "message": "ANM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 24.1745,
+            "direction": "ab",
+            "message": "REL",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 24.2545,
+            "direction": "ba",
+            "message": "RLC",
+            "route": [
+              2,
+              1
+            ]
+          }
+        ],
+        "origin": [
+          1,
+          2
+        ],
+        "connected": null,
+        "intervals": [
+          [
+            0.67,
+            24.1745
+          ]
+        ]
+      },
+      "3": {
+        "state": "IDLE",
+        "events": [
+          {
+            "time": 0.62,
+            "direction": "ab",
+            "message": "IAM",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 0.7,
+            "direction": "ba",
+            "message": "ACM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 0.78,
+            "direction": "ba",
+            "message": "ANM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 19.438,
+            "direction": "ab",
+            "message": "REL",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 19.518,
+            "direction": "ba",
+            "message": "RLC",
+            "route": [
+              2,
+              1
+            ]
+          }
+        ],
+        "origin": [
+          1,
+          2
+        ],
+        "connected": null,
+        "intervals": [
+          [
+            0.78,
+            19.438
+          ]
+        ]
+      },
+      "4": {
+        "state": "IDLE",
+        "events": [
+          {
+            "time": 0.73,
+            "direction": "ab",
+            "message": "IAM",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 0.81,
+            "direction": "ba",
+            "message": "ACM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 0.89,
+            "direction": "ba",
+            "message": "ANM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 20.9795,
+            "direction": "ab",
+            "message": "REL",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 21.0595,
+            "direction": "ba",
+            "message": "RLC",
+            "route": [
+              2,
+              1
+            ]
+          }
+        ],
+        "origin": [
+          1,
+          2
+        ],
+        "connected": null,
+        "intervals": [
+          [
+            0.89,
+            20.9795
+          ]
+        ]
+      },
+      "5": {
+        "state": "IDLE",
+        "events": [
+          {
+            "time": 0.84,
+            "direction": "ab",
+            "message": "IAM",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 0.92,
+            "direction": "ba",
+            "message": "ACM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 1.0,
+            "direction": "ba",
+            "message": "ANM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 16.29175,
+            "direction": "ab",
+            "message": "REL",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 16.37175,
+            "direction": "ba",
+            "message": "RLC",
+            "route": [
+              2,
+              1
+            ]
+          }
+        ],
+        "origin": [
+          1,
+          2
+        ],
+        "connected": null,
+        "intervals": [
+          [
+            1.0,
+            16.29175
+          ]
+        ]
+      },
+      "6": {
+        "state": "IDLE",
+        "events": [
+          {
+            "time": 0.95,
+            "direction": "ab",
+            "message": "IAM",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 1.03,
+            "direction": "ba",
+            "message": "ACM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 1.11,
+            "direction": "ba",
+            "message": "ANM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 27.77875,
+            "direction": "ab",
+            "message": "REL",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 27.85875,
+            "direction": "ba",
+            "message": "RLC",
+            "route": [
+              2,
+              1
+            ]
+          }
+        ],
+        "origin": [
+          1,
+          2
+        ],
+        "connected": null,
+        "intervals": [
+          [
+            1.11,
+            27.77875
+          ]
+        ]
+      },
+      "7": {
+        "state": "IDLE",
+        "events": [
+          {
+            "time": 1.06,
+            "direction": "ab",
+            "message": "IAM",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 1.14,
+            "direction": "ba",
+            "message": "ACM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 1.22,
+            "direction": "ba",
+            "message": "ANM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 23.35225,
+            "direction": "ab",
+            "message": "REL",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 23.43225,
+            "direction": "ba",
+            "message": "RLC",
+            "route": [
+              2,
+              1
+            ]
+          }
+        ],
+        "origin": [
+          1,
+          2
+        ],
+        "connected": null,
+        "intervals": [
+          [
+            1.22,
+            23.35225
+          ]
+        ]
+      },
+      "8": {
+        "state": "IDLE",
+        "events": [
+          {
+            "time": 1.17,
+            "direction": "ab",
+            "message": "IAM",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 1.25,
+            "direction": "ba",
+            "message": "ACM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 1.33,
+            "direction": "ba",
+            "message": "ANM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 37.16725,
+            "direction": "ab",
+            "message": "REL",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 37.24725,
+            "direction": "ba",
+            "message": "RLC",
+            "route": [
+              2,
+              1
+            ]
+          }
+        ],
+        "origin": [
+          1,
+          2
+        ],
+        "connected": null,
+        "intervals": [
+          [
+            1.33,
+            37.16725
+          ]
+        ]
+      }
+    },
+    "transactions": {},
+    "sms_count": 0,
+    "concatenated_references": {},
+    "pcm": {
+      "checked": true,
+      "verdict": "PASS",
+      "circuits": {
+        "1": {
+          "connected_intervals": [
+            [
+              0.56,
+              18.358
+            ]
+          ],
+          "directions": {
+            "ab": {
+              "outside_silent": true,
+              "inside_active": true
+            },
+            "ba": {
+              "outside_silent": true,
+              "inside_active": true
+            }
+          }
+        },
+        "2": {
+          "connected_intervals": [
+            [
+              0.67,
+              24.1745
+            ]
+          ],
+          "directions": {
+            "ab": {
+              "outside_silent": true,
+              "inside_active": true
+            },
+            "ba": {
+              "outside_silent": true,
+              "inside_active": true
+            }
+          }
+        },
+        "3": {
+          "connected_intervals": [
+            [
+              0.78,
+              19.438
+            ]
+          ],
+          "directions": {
+            "ab": {
+              "outside_silent": true,
+              "inside_active": true
+            },
+            "ba": {
+              "outside_silent": true,
+              "inside_active": true
+            }
+          }
+        },
+        "4": {
+          "connected_intervals": [
+            [
+              0.89,
+              20.9795
+            ]
+          ],
+          "directions": {
+            "ab": {
+              "outside_silent": true,
+              "inside_active": true
+            },
+            "ba": {
+              "outside_silent": true,
+              "inside_active": true
+            }
+          }
+        },
+        "5": {
+          "connected_intervals": [
+            [
+              1.0,
+              16.29175
+            ]
+          ],
+          "directions": {
+            "ab": {
+              "outside_silent": true,
+              "inside_active": true
+            },
+            "ba": {
+              "outside_silent": true,
+              "inside_active": true
+            }
+          }
+        },
+        "6": {
+          "connected_intervals": [
+            [
+              1.11,
+              27.77875
+            ]
+          ],
+          "directions": {
+            "ab": {
+              "outside_silent": true,
+              "inside_active": true
+            },
+            "ba": {
+              "outside_silent": true,
+              "inside_active": true
+            }
+          }
+        },
+        "7": {
+          "connected_intervals": [
+            [
+              1.22,
+              23.35225
+            ]
+          ],
+          "directions": {
+            "ab": {
+              "outside_silent": true,
+              "inside_active": true
+            },
+            "ba": {
+              "outside_silent": true,
+              "inside_active": true
+            }
+          }
+        },
+        "8": {
+          "connected_intervals": [
+            [
+              1.33,
+              37.16725
+            ]
+          ],
+          "directions": {
+            "ab": {
+              "outside_silent": true,
+              "inside_active": true
+            },
+            "ba": {
+              "outside_silent": true,
+              "inside_active": true
+            }
+          }
+        }
+      }
+    },
+    "errors": [],
+    "verdict": "PASS"
+  },
+  "reconstructed_protocol": {
+    "packets": 40,
+    "parsed_packets": 40,
+    "calls": {
+      "1": {
+        "state": "IDLE",
+        "events": [
+          {
+            "time": 0.4,
+            "direction": "ab",
+            "message": "IAM",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 0.48,
+            "direction": "ba",
+            "message": "ACM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 0.56,
+            "direction": "ba",
+            "message": "ANM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 18.358,
+            "direction": "ab",
+            "message": "REL",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 18.438,
+            "direction": "ba",
+            "message": "RLC",
+            "route": [
+              2,
+              1
+            ]
+          }
+        ],
+        "origin": [
+          1,
+          2
+        ],
+        "connected": null,
+        "intervals": [
+          [
+            0.56,
+            18.358
+          ]
+        ]
+      },
+      "2": {
+        "state": "IDLE",
+        "events": [
+          {
+            "time": 0.51,
+            "direction": "ab",
+            "message": "IAM",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 0.59,
+            "direction": "ba",
+            "message": "ACM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 0.67,
+            "direction": "ba",
+            "message": "ANM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 24.1745,
+            "direction": "ab",
+            "message": "REL",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 24.2545,
+            "direction": "ba",
+            "message": "RLC",
+            "route": [
+              2,
+              1
+            ]
+          }
+        ],
+        "origin": [
+          1,
+          2
+        ],
+        "connected": null,
+        "intervals": [
+          [
+            0.67,
+            24.1745
+          ]
+        ]
+      },
+      "3": {
+        "state": "IDLE",
+        "events": [
+          {
+            "time": 0.62,
+            "direction": "ab",
+            "message": "IAM",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 0.7,
+            "direction": "ba",
+            "message": "ACM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 0.78,
+            "direction": "ba",
+            "message": "ANM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 19.438,
+            "direction": "ab",
+            "message": "REL",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 19.518,
+            "direction": "ba",
+            "message": "RLC",
+            "route": [
+              2,
+              1
+            ]
+          }
+        ],
+        "origin": [
+          1,
+          2
+        ],
+        "connected": null,
+        "intervals": [
+          [
+            0.78,
+            19.438
+          ]
+        ]
+      },
+      "4": {
+        "state": "IDLE",
+        "events": [
+          {
+            "time": 0.73,
+            "direction": "ab",
+            "message": "IAM",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 0.81,
+            "direction": "ba",
+            "message": "ACM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 0.89,
+            "direction": "ba",
+            "message": "ANM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 20.9795,
+            "direction": "ab",
+            "message": "REL",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 21.0595,
+            "direction": "ba",
+            "message": "RLC",
+            "route": [
+              2,
+              1
+            ]
+          }
+        ],
+        "origin": [
+          1,
+          2
+        ],
+        "connected": null,
+        "intervals": [
+          [
+            0.89,
+            20.9795
+          ]
+        ]
+      },
+      "5": {
+        "state": "IDLE",
+        "events": [
+          {
+            "time": 0.84,
+            "direction": "ab",
+            "message": "IAM",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 0.92,
+            "direction": "ba",
+            "message": "ACM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 1.0,
+            "direction": "ba",
+            "message": "ANM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 16.29175,
+            "direction": "ab",
+            "message": "REL",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 16.37175,
+            "direction": "ba",
+            "message": "RLC",
+            "route": [
+              2,
+              1
+            ]
+          }
+        ],
+        "origin": [
+          1,
+          2
+        ],
+        "connected": null,
+        "intervals": [
+          [
+            1.0,
+            16.29175
+          ]
+        ]
+      },
+      "6": {
+        "state": "IDLE",
+        "events": [
+          {
+            "time": 0.95,
+            "direction": "ab",
+            "message": "IAM",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 1.03,
+            "direction": "ba",
+            "message": "ACM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 1.11,
+            "direction": "ba",
+            "message": "ANM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 27.77875,
+            "direction": "ab",
+            "message": "REL",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 27.85875,
+            "direction": "ba",
+            "message": "RLC",
+            "route": [
+              2,
+              1
+            ]
+          }
+        ],
+        "origin": [
+          1,
+          2
+        ],
+        "connected": null,
+        "intervals": [
+          [
+            1.11,
+            27.77875
+          ]
+        ]
+      },
+      "7": {
+        "state": "IDLE",
+        "events": [
+          {
+            "time": 1.06,
+            "direction": "ab",
+            "message": "IAM",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 1.14,
+            "direction": "ba",
+            "message": "ACM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 1.22,
+            "direction": "ba",
+            "message": "ANM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 23.35225,
+            "direction": "ab",
+            "message": "REL",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 23.43225,
+            "direction": "ba",
+            "message": "RLC",
+            "route": [
+              2,
+              1
+            ]
+          }
+        ],
+        "origin": [
+          1,
+          2
+        ],
+        "connected": null,
+        "intervals": [
+          [
+            1.22,
+            23.35225
+          ]
+        ]
+      },
+      "8": {
+        "state": "IDLE",
+        "events": [
+          {
+            "time": 1.17,
+            "direction": "ab",
+            "message": "IAM",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 1.25,
+            "direction": "ba",
+            "message": "ACM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 1.33,
+            "direction": "ba",
+            "message": "ANM",
+            "route": [
+              2,
+              1
+            ]
+          },
+          {
+            "time": 37.16725,
+            "direction": "ab",
+            "message": "REL",
+            "route": [
+              1,
+              2
+            ]
+          },
+          {
+            "time": 37.24725,
+            "direction": "ba",
+            "message": "RLC",
+            "route": [
+              2,
+              1
+            ]
+          }
+        ],
+        "origin": [
+          1,
+          2
+        ],
+        "connected": null,
+        "intervals": [
+          [
+            1.33,
+            37.16725
+          ]
+        ]
+      }
+    },
+    "transactions": {},
+    "sms_count": 0,
+    "concatenated_references": {},
+    "pcm": {
+      "checked": true,
+      "verdict": "PASS",
+      "circuits": {
+        "1": {
+          "connected_intervals": [
+            [
+              0.56,
+              18.358
+            ]
+          ],
+          "directions": {
+            "ab": {
+              "outside_silent": true,
+              "inside_active": true
+            },
+            "ba": {
+              "outside_silent": true,
+              "inside_active": true
+            }
+          }
+        },
+        "2": {
+          "connected_intervals": [
+            [
+              0.67,
+              24.1745
+            ]
+          ],
+          "directions": {
+            "ab": {
+              "outside_silent": true,
+              "inside_active": true
+            },
+            "ba": {
+              "outside_silent": true,
+              "inside_active": true
+            }
+          }
+        },
+        "3": {
+          "connected_intervals": [
+            [
+              0.78,
+              19.438
+            ]
+          ],
+          "directions": {
+            "ab": {
+              "outside_silent": true,
+              "inside_active": true
+            },
+            "ba": {
+              "outside_silent": true,
+              "inside_active": true
+            }
+          }
+        },
+        "4": {
+          "connected_intervals": [
+            [
+              0.89,
+              20.9795
+            ]
+          ],
+          "directions": {
+            "ab": {
+              "outside_silent": true,
+              "inside_active": true
+            },
+            "ba": {
+              "outside_silent": true,
+              "inside_active": true
+            }
+          }
+        },
+        "5": {
+          "connected_intervals": [
+            [
+              1.0,
+              16.29175
+            ]
+          ],
+          "directions": {
+            "ab": {
+              "outside_silent": true,
+              "inside_active": true
+            },
+            "ba": {
+              "outside_silent": true,
+              "inside_active": true
+            }
+          }
+        },
+        "6": {
+          "connected_intervals": [
+            [
+              1.11,
+              27.77875
+            ]
+          ],
+          "directions": {
+            "ab": {
+              "outside_silent": true,
+              "inside_active": true
+            },
+            "ba": {
+              "outside_silent": true,
+              "inside_active": true
+            }
+          }
+        },
+        "7": {
+          "connected_intervals": [
+            [
+              1.22,
+              23.35225
+            ]
+          ],
+          "directions": {
+            "ab": {
+              "outside_silent": true,
+              "inside_active": true
+            },
+            "ba": {
+              "outside_silent": true,
+              "inside_active": true
+            }
+          }
+        },
+        "8": {
+          "connected_intervals": [
+            [
+              1.33,
+              37.16725
+            ]
+          ],
+          "directions": {
+            "ab": {
+              "outside_silent": true,
+              "inside_active": true
+            },
+            "ba": {
+              "outside_silent": true,
+              "inside_active": true
+            }
+          }
+        }
+      }
+    },
+    "errors": [],
+    "verdict": "PASS"
+  },
+  "pipelines": [
+    {
+      "direction": "ab",
+      "duration_seconds": 38,
+      "bursts": 811,
+      "chunks": 6,
+      "chunk_bursts": [
+        160,
+        160,
+        160,
+        160,
+        160,
+        11
+      ],
+      "reference_bits": 77824000,
+      "bit_errors_on_received": 0,
+      "erased_bits": 0,
+      "reference_e1_sha256": "6e0ccf556153259090cc35d9dbaff1bbb3c831196cad3ef600235e0044d04d81",
+      "reconstructed_e1_sha256": "6e0ccf556153259090cc35d9dbaff1bbb3c831196cad3ef600235e0044d04d81",
+      "e1_exact": true,
+      "iq_chunk_sha256": [
+        "4aeaf8e66824750290db4271dd2705d7c0edde084464b85cdbf6980f7b6767e8",
+        "ce2b402f6c398a1478cc9e85b5ef96f40a3453e1101ade45ad5bc651ce2a8c1f",
+        "10a6e6e341007ff018f693f417f2028fddea175d85f13460ce3de412c50c24ca",
+        "c280588977022504de088adee25702ba66033b9268d5dbbc0d7b26f8bca2c80f",
+        "f263c4f88d12cff8743fdd8a9aaa20435bd662184d06cae2c835ff52914bf44c",
+        "dd24f40be80a0f4ce692ad46c4980383699e3590b9009cb8fb20a3947bf5deb6"
+      ],
+      "iq_chunk_manifest_sha256": "037cba4f894da746724e0800886aaa2b6796f82e4e265d403acfe90ec5a15ea2",
+      "iq_bytes_processed": 2433000000,
+      "wall_seconds_sum": 331.723078744486,
+      "cpu_tx_evaluator_seconds": 271.831259992,
+      "maxrss_tx_evaluator_kib": 432664,
+      "receiver": {
+        "crc_checks": 37999,
+        "crc_errors": 0,
+        "fas_errors": 0,
+        "frames": 304000,
+        "chunk_process_receipts": [
+          {
+            "incomplete_samples_bytes": 0,
+            "crc_checks": 7499,
+            "crc_errors": 0,
+            "fas_errors": 0,
+            "frames": 60000,
+            "invalid_hdlc": 0,
+            "cpu_seconds": 31.905679513000003,
+            "wall_seconds": 62.88294171448797,
+            "maxrss_kib": 291516,
+            "iq_sha256": "4aeaf8e66824750290db4271dd2705d7c0edde084464b85cdbf6980f7b6767e8",
+            "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+          },
+          {
+            "incomplete_samples_bytes": 0,
+            "crc_checks": 7499,
+            "crc_errors": 0,
+            "fas_errors": 0,
+            "frames": 60000,
+            "invalid_hdlc": 0,
+            "cpu_seconds": 32.176905603,
+            "wall_seconds": 63.733045956119895,
+            "maxrss_kib": 291276,
+            "iq_sha256": "ce2b402f6c398a1478cc9e85b5ef96f40a3453e1101ade45ad5bc651ce2a8c1f",
+            "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+          },
+          {
+            "incomplete_samples_bytes": 0,
+            "crc_checks": 7499,
+            "crc_errors": 0,
+            "fas_errors": 0,
+            "frames": 60000,
+            "invalid_hdlc": 0,
+            "cpu_seconds": 31.621666867,
+            "wall_seconds": 61.82458063121885,
+            "maxrss_kib": 291128,
+            "iq_sha256": "10a6e6e341007ff018f693f417f2028fddea175d85f13460ce3de412c50c24ca",
+            "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+          },
+          {
+            "incomplete_samples_bytes": 0,
+            "crc_checks": 7499,
+            "crc_errors": 0,
+            "fas_errors": 0,
+            "frames": 60000,
+            "invalid_hdlc": 0,
+            "cpu_seconds": 33.579185222,
+            "wall_seconds": 63.934130273759365,
+            "maxrss_kib": 290948,
+            "iq_sha256": "c280588977022504de088adee25702ba66033b9268d5dbbc0d7b26f8bca2c80f",
+            "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+          },
+          {
+            "incomplete_samples_bytes": 0,
+            "crc_checks": 7499,
+            "crc_errors": 0,
+            "fas_errors": 0,
+            "frames": 60000,
+            "invalid_hdlc": 0,
+            "cpu_seconds": 32.916999063999995,
+            "wall_seconds": 63.600321552716196,
+            "maxrss_kib": 290144,
+            "iq_sha256": "f263c4f88d12cff8743fdd8a9aaa20435bd662184d06cae2c835ff52914bf44c",
+            "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+          },
+          {
+            "incomplete_samples_bytes": 0,
+            "crc_checks": 499,
+            "crc_errors": 0,
+            "fas_errors": 0,
+            "frames": 4000,
+            "invalid_hdlc": 0,
+            "cpu_seconds": 3.8804671720000004,
+            "wall_seconds": 5.7991773542016745,
+            "maxrss_kib": 291560,
+            "iq_sha256": "dd24f40be80a0f4ce692ad46c4980383699e3590b9009cb8fb20a3947bf5deb6",
+            "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+          }
+        ]
+      },
+      "channel": {
+        "esn0_db": 12,
+        "cfo_hz": 5000,
+        "delay_samples": 3.25,
+        "iq_gain": 0.02,
+        "dc": 0.002
+      },
+      "complete_chain": [
+        "E1 CRC-4",
+        "profile-B header/CRC32",
+        "scrambler",
+        "RS(204,188)",
+        "I=12/M=17 interleaver",
+        "K=7 rate-3/4 convolutional code",
+        "QPSK/RRC",
+        "complex IQ channel",
+        "matched filter/carrier/timing",
+        "Viterbi/deinterleaver/RS/descrambler",
+        "reconstructed E1"
+      ],
+      "execution_note": "receiver acquisition state restarts at each bounded-time chunk; channel seed and phase follow the global burst index",
+      "verdict": "PASS"
+    },
+    {
+      "direction": "ba",
+      "duration_seconds": 38,
+      "bursts": 811,
+      "chunks": 6,
+      "chunk_bursts": [
+        160,
+        160,
+        160,
+        160,
+        160,
+        11
+      ],
+      "reference_bits": 77824000,
+      "bit_errors_on_received": 0,
+      "erased_bits": 0,
+      "reference_e1_sha256": "b14644f8a482d0b41895985500f94fac7499e4a46c7e09c80e229711df1651e7",
+      "reconstructed_e1_sha256": "b14644f8a482d0b41895985500f94fac7499e4a46c7e09c80e229711df1651e7",
+      "e1_exact": true,
+      "iq_chunk_sha256": [
+        "f41f0baa7e771dbab88534b964b399cac497ef6fed9be9e94e40b1d47a1200f2",
+        "7f0b8c7df5bc053d27b07dfa639833b0444cf5ce6ae2d08414403e8f99deafea",
+        "53f5c2142fe3a1053851efde327c15d8929358902255efc3782627afef85dad2",
+        "3d36ecc3671191a3aa679ee8aad812d2ade490bcdacc4860b007c53c19601f6e",
+        "0c47e95b49ae0bcbef966610139f88abad287ddbc9a705808d8e1cea1a4d7521",
+        "56fd18a09c3bcacf667cb575b156a7d499464d8365199d5d703bb7eb6280889d"
+      ],
+      "iq_chunk_manifest_sha256": "a5b82dc702cb5aafc02c5ed293f48e139527321ab03e08454111f51ee1611efb",
+      "iq_bytes_processed": 2433000000,
+      "wall_seconds_sum": 331.3716839775443,
+      "cpu_tx_evaluator_seconds": 271.81878906,
+      "maxrss_tx_evaluator_kib": 432664,
+      "receiver": {
+        "crc_checks": 37999,
+        "crc_errors": 0,
+        "fas_errors": 0,
+        "frames": 304000,
+        "chunk_process_receipts": [
+          {
+            "incomplete_samples_bytes": 0,
+            "crc_checks": 7499,
+            "crc_errors": 0,
+            "fas_errors": 0,
+            "frames": 60000,
+            "invalid_hdlc": 0,
+            "cpu_seconds": 31.945292321000004,
+            "wall_seconds": 62.450256353244185,
+            "maxrss_kib": 291144,
+            "iq_sha256": "f41f0baa7e771dbab88534b964b399cac497ef6fed9be9e94e40b1d47a1200f2",
+            "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+          },
+          {
+            "incomplete_samples_bytes": 0,
+            "crc_checks": 7499,
+            "crc_errors": 0,
+            "fas_errors": 0,
+            "frames": 60000,
+            "invalid_hdlc": 0,
+            "cpu_seconds": 32.362442545,
+            "wall_seconds": 63.68117102980614,
+            "maxrss_kib": 291388,
+            "iq_sha256": "7f0b8c7df5bc053d27b07dfa639833b0444cf5ce6ae2d08414403e8f99deafea",
+            "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+          },
+          {
+            "incomplete_samples_bytes": 0,
+            "crc_checks": 7499,
+            "crc_errors": 0,
+            "fas_errors": 0,
+            "frames": 60000,
+            "invalid_hdlc": 0,
+            "cpu_seconds": 32.092810168999996,
+            "wall_seconds": 61.909986772574484,
+            "maxrss_kib": 291304,
+            "iq_sha256": "53f5c2142fe3a1053851efde327c15d8929358902255efc3782627afef85dad2",
+            "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+          },
+          {
+            "incomplete_samples_bytes": 0,
+            "crc_checks": 7499,
+            "crc_errors": 0,
+            "fas_errors": 0,
+            "frames": 60000,
+            "invalid_hdlc": 0,
+            "cpu_seconds": 33.087102873,
+            "wall_seconds": 63.92942875158042,
+            "maxrss_kib": 290600,
+            "iq_sha256": "3d36ecc3671191a3aa679ee8aad812d2ade490bcdacc4860b007c53c19601f6e",
+            "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+          },
+          {
+            "incomplete_samples_bytes": 0,
+            "crc_checks": 7499,
+            "crc_errors": 0,
+            "fas_errors": 0,
+            "frames": 60000,
+            "invalid_hdlc": 0,
+            "cpu_seconds": 32.792304787000006,
+            "wall_seconds": 63.62388552259654,
+            "maxrss_kib": 289760,
+            "iq_sha256": "0c47e95b49ae0bcbef966610139f88abad287ddbc9a705808d8e1cea1a4d7521",
+            "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+          },
+          {
+            "incomplete_samples_bytes": 0,
+            "crc_checks": 499,
+            "crc_errors": 0,
+            "fas_errors": 0,
+            "frames": 4000,
+            "invalid_hdlc": 0,
+            "cpu_seconds": 3.7806275830000002,
+            "wall_seconds": 5.786220943555236,
+            "maxrss_kib": 291132,
+            "iq_sha256": "56fd18a09c3bcacf667cb575b156a7d499464d8365199d5d703bb7eb6280889d",
+            "state_scope": "I/O assembly, carrier estimate, sequence, CRC-4 prior SMF, HDLC tails; intentional air-burst trellis reset"
+          }
+        ]
+      },
+      "channel": {
+        "esn0_db": 12,
+        "cfo_hz": 5000,
+        "delay_samples": 3.25,
+        "iq_gain": 0.02,
+        "dc": 0.002
+      },
+      "complete_chain": [
+        "E1 CRC-4",
+        "profile-B header/CRC32",
+        "scrambler",
+        "RS(204,188)",
+        "I=12/M=17 interleaver",
+        "K=7 rate-3/4 convolutional code",
+        "QPSK/RRC",
+        "complex IQ channel",
+        "matched filter/carrier/timing",
+        "Viterbi/deinterleaver/RS/descrambler",
+        "reconstructed E1"
+      ],
+      "execution_note": "receiver acquisition state restarts at each bounded-time chunk; channel seed and phase follow the global burst index",
+      "verdict": "PASS"
+    }
+  ],
+  "integrity": [
+    {
+      "conversation": "conversation_01",
+      "cic": 1,
+      "language": "fr-FR",
+      "direction": "ab",
+      "samples": 138384,
+      "alaw_bit_errors": 0,
+      "alaw_octet_errors": 0,
+      "reference_sha256": "ac0989990b0478cb309d34ea54433c834d570597d0b6d406cc424f040b7d727b",
+      "reconstructed_sha256": "ac0989990b0478cb309d34ea54433c834d570597d0b6d406cc424f040b7d727b",
+      "sha256_exact": true,
+      "audio_after_anm": true,
+      "audio_before_rel": true
+    },
+    {
+      "conversation": "conversation_02",
+      "cic": 2,
+      "language": "en-GB",
+      "direction": "ab",
+      "samples": 184036,
+      "alaw_bit_errors": 0,
+      "alaw_octet_errors": 0,
+      "reference_sha256": "dd509bb2aa324608bae7d5ace8480cbb039e47ad898302560acbc92da57e1e84",
+      "reconstructed_sha256": "dd509bb2aa324608bae7d5ace8480cbb039e47ad898302560acbc92da57e1e84",
+      "sha256_exact": true,
+      "audio_after_anm": true,
+      "audio_before_rel": true
+    },
+    {
+      "conversation": "conversation_03",
+      "cic": 3,
+      "language": "es-ES",
+      "direction": "ab",
+      "samples": 145264,
+      "alaw_bit_errors": 0,
+      "alaw_octet_errors": 0,
+      "reference_sha256": "1e537caa39738926d4edbcb78b8276882528ecd8ce74327d55202383e7847b1e",
+      "reconstructed_sha256": "1e537caa39738926d4edbcb78b8276882528ecd8ce74327d55202383e7847b1e",
+      "sha256_exact": true,
+      "audio_after_anm": true,
+      "audio_before_rel": true
+    },
+    {
+      "conversation": "conversation_04",
+      "cic": 4,
+      "language": "de-DE",
+      "direction": "ab",
+      "samples": 156716,
+      "alaw_bit_errors": 0,
+      "alaw_octet_errors": 0,
+      "reference_sha256": "8a1a5e45196cc62200a6137968bbb7561b8238f05d078e270b30448014e344fd",
+      "reconstructed_sha256": "8a1a5e45196cc62200a6137968bbb7561b8238f05d078e270b30448014e344fd",
+      "sha256_exact": true,
+      "audio_after_anm": true,
+      "audio_before_rel": true
+    },
+    {
+      "conversation": "conversation_05",
+      "cic": 5,
+      "language": "it-IT",
+      "direction": "ab",
+      "samples": 118334,
+      "alaw_bit_errors": 0,
+      "alaw_octet_errors": 0,
+      "reference_sha256": "556a3768d79e616da8a56cd74deb704034097e65e6842c46394c8811a635c132",
+      "reconstructed_sha256": "556a3768d79e616da8a56cd74deb704034097e65e6842c46394c8811a635c132",
+      "sha256_exact": true,
+      "audio_after_anm": true,
+      "audio_before_rel": true
+    },
+    {
+      "conversation": "conversation_06",
+      "cic": 6,
+      "language": "pt-PT",
+      "direction": "ab",
+      "samples": 209351,
+      "alaw_bit_errors": 0,
+      "alaw_octet_errors": 0,
+      "reference_sha256": "77037a94b96a9771eae3d0fe5da05e5886f255d1f2a261d788af13dd4f3ae176",
+      "reconstructed_sha256": "77037a94b96a9771eae3d0fe5da05e5886f255d1f2a261d788af13dd4f3ae176",
+      "sha256_exact": true,
+      "audio_after_anm": true,
+      "audio_before_rel": true
+    },
+    {
+      "conversation": "conversation_07",
+      "cic": 7,
+      "language": "nl-NL",
+      "direction": "ab",
+      "samples": 173059,
+      "alaw_bit_errors": 0,
+      "alaw_octet_errors": 0,
+      "reference_sha256": "4249487470f9ca2b9bf305ab6b83cfec8adc7fb2757dc8448dda6c8f78bf02ca",
+      "reconstructed_sha256": "4249487470f9ca2b9bf305ab6b83cfec8adc7fb2757dc8448dda6c8f78bf02ca",
+      "sha256_exact": true,
+      "audio_after_anm": true,
+      "audio_before_rel": true
+    },
+    {
+      "conversation": "conversation_08",
+      "cic": 8,
+      "language": "pl-PL",
+      "direction": "ab",
+      "samples": 282698,
+      "alaw_bit_errors": 0,
+      "alaw_octet_errors": 0,
+      "reference_sha256": "78f3e6e9781e9d2c960c226ae2da98a06fce3477a8d4035015a3b0231e8bee08",
+      "reconstructed_sha256": "78f3e6e9781e9d2c960c226ae2da98a06fce3477a8d4035015a3b0231e8bee08",
+      "sha256_exact": true,
+      "audio_after_anm": true,
+      "audio_before_rel": true
+    },
+    {
+      "conversation": "conversation_01",
+      "cic": 1,
+      "language": "fr-FR",
+      "direction": "ba",
+      "samples": 138384,
+      "alaw_bit_errors": 0,
+      "alaw_octet_errors": 0,
+      "reference_sha256": "a46551b159e70dfd25157fdb5a68b9a1df893889e8465389de1b119b923b8361",
+      "reconstructed_sha256": "a46551b159e70dfd25157fdb5a68b9a1df893889e8465389de1b119b923b8361",
+      "sha256_exact": true,
+      "audio_after_anm": true,
+      "audio_before_rel": true
+    },
+    {
+      "conversation": "conversation_02",
+      "cic": 2,
+      "language": "en-GB",
+      "direction": "ba",
+      "samples": 184036,
+      "alaw_bit_errors": 0,
+      "alaw_octet_errors": 0,
+      "reference_sha256": "c3cd22b6f47ce3cf236bffa9cc05f178a19ba0a750139f05d8dc29ed20d864d5",
+      "reconstructed_sha256": "c3cd22b6f47ce3cf236bffa9cc05f178a19ba0a750139f05d8dc29ed20d864d5",
+      "sha256_exact": true,
+      "audio_after_anm": true,
+      "audio_before_rel": true
+    },
+    {
+      "conversation": "conversation_03",
+      "cic": 3,
+      "language": "es-ES",
+      "direction": "ba",
+      "samples": 145264,
+      "alaw_bit_errors": 0,
+      "alaw_octet_errors": 0,
+      "reference_sha256": "5b7eaee0a9e57cb34b97b6070a424ad565f6fc09c8b43c702ea1275fe7ad0af2",
+      "reconstructed_sha256": "5b7eaee0a9e57cb34b97b6070a424ad565f6fc09c8b43c702ea1275fe7ad0af2",
+      "sha256_exact": true,
+      "audio_after_anm": true,
+      "audio_before_rel": true
+    },
+    {
+      "conversation": "conversation_04",
+      "cic": 4,
+      "language": "de-DE",
+      "direction": "ba",
+      "samples": 156716,
+      "alaw_bit_errors": 0,
+      "alaw_octet_errors": 0,
+      "reference_sha256": "00150add4b8eec543a410b6c6fd5fd819db718b7b4dbf338d17abcbee1ba8c1a",
+      "reconstructed_sha256": "00150add4b8eec543a410b6c6fd5fd819db718b7b4dbf338d17abcbee1ba8c1a",
+      "sha256_exact": true,
+      "audio_after_anm": true,
+      "audio_before_rel": true
+    },
+    {
+      "conversation": "conversation_05",
+      "cic": 5,
+      "language": "it-IT",
+      "direction": "ba",
+      "samples": 118334,
+      "alaw_bit_errors": 0,
+      "alaw_octet_errors": 0,
+      "reference_sha256": "1e46355338853edc218801e94a24c7f2b5bb566fc37db0f8b95bc8b7603c2820",
+      "reconstructed_sha256": "1e46355338853edc218801e94a24c7f2b5bb566fc37db0f8b95bc8b7603c2820",
+      "sha256_exact": true,
+      "audio_after_anm": true,
+      "audio_before_rel": true
+    },
+    {
+      "conversation": "conversation_06",
+      "cic": 6,
+      "language": "pt-PT",
+      "direction": "ba",
+      "samples": 209351,
+      "alaw_bit_errors": 0,
+      "alaw_octet_errors": 0,
+      "reference_sha256": "6f7f8f7846eee726e6b134accfdbc2bb8846283cb9aa219ae939bf24d769863e",
+      "reconstructed_sha256": "6f7f8f7846eee726e6b134accfdbc2bb8846283cb9aa219ae939bf24d769863e",
+      "sha256_exact": true,
+      "audio_after_anm": true,
+      "audio_before_rel": true
+    },
+    {
+      "conversation": "conversation_07",
+      "cic": 7,
+      "language": "nl-NL",
+      "direction": "ba",
+      "samples": 173059,
+      "alaw_bit_errors": 0,
+      "alaw_octet_errors": 0,
+      "reference_sha256": "b3fc2fc4821990e8dc3fcf05cd406de9f6e9f273e76c0bc431b4385af77f928a",
+      "reconstructed_sha256": "b3fc2fc4821990e8dc3fcf05cd406de9f6e9f273e76c0bc431b4385af77f928a",
+      "sha256_exact": true,
+      "audio_after_anm": true,
+      "audio_before_rel": true
+    },
+    {
+      "conversation": "conversation_08",
+      "cic": 8,
+      "language": "pl-PL",
+      "direction": "ba",
+      "samples": 282698,
+      "alaw_bit_errors": 0,
+      "alaw_octet_errors": 0,
+      "reference_sha256": "01afe4798d0d27d9bf7e62217675c19770b7abbe84bec8d9cbe9f585a191f857",
+      "reconstructed_sha256": "01afe4798d0d27d9bf7e62217675c19770b7abbe84bec8d9cbe9f585a191f857",
+      "sha256_exact": true,
+      "audio_after_anm": true,
+      "audio_before_rel": true
+    }
+  ],
+  "reference_signals_retained": [
+    "DTMF 1/2/3/A",
+    "425 Hz",
+    "1000 Hz",
+    "440 Hz"
+  ],
+  "external_activity": false,
+  "requirements": {
+    "eight_bidirectional_conversations": "PASS",
+    "distinct_synthetic_voice_specs": "PASS",
+    "multiple_languages": "PASS",
+    "variable_durations": "PASS",
+    "explicit_silences": "PASS",
+    "telephone_filter_resampling_alaw": "PASS",
+    "isup_cic_pcm_timing": "PASS",
+    "complete_iq_fec_chain": "PASS",
+    "binary_voice_integrity": "PASS",
+    "dtmf_and_test_references_retained": "PASS",
+    "local_no_cloud_no_clone": "PASS",
+    "voice_license_evidence_recorded": "PASS",
+    "existing_r3_receipts_unchanged": "PASS",
+    "r4_delivery_preserved_and_chain_unchanged": "PASS"
+  },
+  "verdict": "PASS",
+  "qualification_scope": "separate finite synthetic voice extension; existing R3 receipts remain authoritative and unchanged"
+}

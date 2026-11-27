@@ -1,0 +1,9 @@
+{
+  "verdict": "PASS",
+  "base_commit": "ea302dbdf1a13b66f94c685f5482f8cdd9ecc51c",
+  "tracked_files_checked": 1296,
+  "changed": 0,
+  "baseline_sha256": "f2cdba066338b30fb605760c7ed695e5652ef895292815dc1a2aa04bcbbbc0ce",
+  "private_source_paths_disclosed": false,
+  "historical_manifests_preserved": true
+}

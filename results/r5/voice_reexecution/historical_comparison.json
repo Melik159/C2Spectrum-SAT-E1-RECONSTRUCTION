@@ -1,0 +1,19 @@
+{
+  "comparisons": [
+    {
+      "direction": "ab",
+      "r5_sha256": "6e0ccf556153259090cc35d9dbaff1bbb3c831196cad3ef600235e0044d04d81",
+      "historical_sha256": "6e0ccf556153259090cc35d9dbaff1bbb3c831196cad3ef600235e0044d04d81",
+      "identical": true
+    },
+    {
+      "direction": "ba",
+      "r5_sha256": "b14644f8a482d0b41895985500f94fac7499e4a46c7e09c80e229711df1651e7",
+      "historical_sha256": "b14644f8a482d0b41895985500f94fac7499e4a46c7e09c80e229711df1651e7",
+      "identical": true
+    }
+  ],
+  "segments": 12,
+  "acquisition_restarts": true,
+  "receiver_sources_only": true
+}

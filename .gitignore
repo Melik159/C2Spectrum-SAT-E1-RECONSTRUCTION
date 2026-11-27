@@ -1,0 +1,16 @@
+.private/
+.venv*/
+__pycache__/
+.pytest_cache/
+.hypothesis/
+*.nbc
+*.nbi
+*.aux
+*.log
+*.out
+*.toc
+*.blg
+vendor/*.tar.gz
+vendor/wheels/
+
+!evidence/r6/*.log

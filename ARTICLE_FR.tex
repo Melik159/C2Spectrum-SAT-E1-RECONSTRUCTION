@@ -1,0 +1,268 @@
+\documentclass[10pt,a4paper]{article}
+\newcommand{\Edition}{FR}
+\input{article/r4/preamble}
+\usepackage[french]{babel}
+\frenchsetup{SmallCapsFigTabCaptions=false}
+\sisetup{locale=FR}
+\input{article/r4/tables_FR}
+\title{Des échantillons IQ synthétiques à la couche applicative :\\reconstruction contrôlée d'une liaison satellitaire E1 multiservice}
+\author{MELIK LEMARIEY}
+\date{Candidat scientifique R6 \textendash{} 27 novembre 2026}
+\hypersetup{pdftitle={Des échantillons IQ synthétiques à la couche applicative : reconstruction contrôlée d’une liaison E1 multiservice satellitaire},pdfauthor={MELIK LEMARIEY},pdflang={fr-FR}}
+\begin{document}
+\maketitle\thispagestyle{fancy}
+\begin{abstract}
+Restituer des services à partir d'une onde numérique exige davantage que reconnaître une constellation : estimations de porteuse et d'horloge, correction d'erreurs, transport et sémantique protocolaire doivent rester cohérents. Nous présentons un laboratoire reproductible, entièrement synthétique, transportant deux multiplex E1 multiservices dans un modem QPSK expérimental inspiré des transmissions satellitaires. Un récepteur isolé de la vérité de génération reconstruit la phonie PCM, la signalisation SS7, les SMS, IP, HTTP et le transport TLS chiffré. Les essais bidirectionnels complets de 10, 60 et 300 secondes comparent \num{1515520000} bits E1 sans erreur ni effacement observé dans le profil de perturbations spécifié. Des expériences distinctes au rythme symbole comprennent 576 essais Monte-Carlo et 90 essais d'ablation FEC ; leurs hypothèses interdisent de fusionner leurs résultats en une mesure unique de fiabilité. Repliements matriciels, entropie positionnelle, fiabilité des décisions et cartes de correction relient le traitement physique à la structure numérique ; des dissections protocolaires authentiques relient cette structure aux services. Zéro échec sur 96 essais indépendants donne une borne supérieure bilatérale à 95\% de 3,77\%, et non une probabilité d'erreur nulle. La contribution porte sur une intégration instrumentée et une méthode de preuve, sans nouvel algorithme de démodulation, reconstruction aveugle générale, certification DVB-S ni validation matérielle.
+\end{abstract}
+\noindent\textbf{Mots-clés :} IQ synthétique ; E1 ; codes concaténés ; QPSK ; périodicité matricielle ; reconstruction protocolaire ; reproductibilité.
+
+\section{Introduction et problématique}
+Une onde de télécommunications superpose plusieurs structures. La mise en forme et la modulation déterminent sa géométrie complexe locale. Le codage crée des dépendances entre bits ou symboles. Le tramage organise ces dépendances en unités de transport, tandis que le multiplexage attribue certaines positions à différents services. Un motif plausible à une couche peut coexister avec une interprétation invalide à la suivante. Une reconstruction cohérente nécessite donc une succession de vérifications reliant les échantillons aux octets applicatifs.
+
+La question étudiée est volontairement bornée : un laboratoire reproductible peut-il récupérer le contenu et les relations de plusieurs services E1 après un trajet IQ perturbé complet, en interdisant au récepteur l'accès aux données originales ? Une seconde question est méthodologique : quelles visualisations rendent ce trajet compréhensible sans exagérer la portée des mesures ? Ces questions concernent l'enseignement des récepteurs, l'ingénierie protocolaire et les expériences reproductibles de traitement du signal. Elles ne nécessitent aucune interception opérationnelle.
+
+Les méthodes constitutives sont connues. Communications numériques et synchronisation sont décrites dans les ouvrages de référence \cite{proakis2008,meyr1998} ; le tramage E1, la PCM et le codage DVB-S disposent de spécifications propres \cite{g704,g706,g711,dvbs}. Notre contribution associe ces couches à une séparation explicite entre générateur, récepteur et évaluateur, à des diagnostics traçables et à des comparaisons au niveau des services. Aucune priorité scientifique, nouveau théorème de codage ou supériorité sur un modem indépendant n'est revendiquée.
+
+L'article suit le signal dans l'expérience. La géométrie fournit un contexte de faisabilité, sans déterminer la réalisation du canal. Le modem restitue un flux E1, puis celui-ci permet des vérifications protocolaires et applicatives. La vue matricielle de type Hellschreiber définie dans le référentiel fourni \cite{reference2026} sert de vocabulaire visuel. Ses illustrations ne sont pas réutilisées comme mesures. L'historique des révisions et les détails de qualification figurent dans les annexes, afin que l'argument principal reste autonome.
+
+\section{Sélection du satellite de référence}
+Eutelsat 10B, à \ang{10} Est, est retenu uniquement comme référence publique de position orbitale et de couverture. L'opérateur décrit des charges utiles en bandes C et Ku et une couverture incluant l'Europe \cite{eutelsat}. Une référence géostationnaire est pertinente parce qu'un site terrestre fixe possède une direction de pointage nominale presque stationnaire et un délai de propagation long, prévisible. Elle permet d'étudier le rapport entre tramage E1 continu et transport satellitaire sans introduire un modèle de poursuite orbitale mobile.
+
+Ce choix n'est pas une affectation opérationnelle. Aucun multiplex E1, fréquence porteuse, polarisation, EIRP de faisceau ou transpondeur n'est attribué à un service réel. Les informations publiques rendent la géographie plausible ; elles ne prouvent ni la disponibilité commerciale d'une capacité ni le respect d'un objectif de disponibilité par une antenne donnée. Les valeurs de fréquence et de puissance ci-dessous sont explicitement hypothétiques.
+
+Seule une bande de base complexe synthétique est traitée. Le laboratoire ne comporte ni acquisition RF, ni antenne d'émission, ni connexion SS7 réelle. La référence géométrique et les perturbations simulées sont deux objets distincts : nommer un satellite ne transforme pas le canal logiciel en modèle mesuré de ce satellite.
+
+\section{Géométrie et bilan de liaison}
+La station illustrative est située à Paris, à la latitude \ang{48.8566} et à la longitude \ang{2.3522}. Pour une Terre sphérique de rayon $R_E=\qty{6378.137}{\kilo\metre}$ et une orbite géostationnaire idéale de rayon $R_G=\qty{42164}{\kilo\metre}$, on note $\mathbf r$ et $\mathbf s$ les positions géocentriques du site et du satellite. La distance oblique est
+\begin{equation}
+d=\lVert\mathbf s-\mathbf r\rVert,\qquad
+A=\operatorname{atan2}(v_E,v_N),\qquad
+e=\operatorname{atan2}\!\left(v_U,\sqrt{v_E^2+v_N^2}\right),
+\end{equation}
+où $(v_E,v_N,v_U)$ sont les composantes Est, Nord et verticale de $\mathbf s-\mathbf r$. La figure~\ref{fig:geometry} projette la géométrie dans le plan contenant le centre de la Terre, le site et le satellite ; ce n'est pas une carte de faisceau.
+\Figure{geometry}{Géométrie calculée pour le site parisien hypothétique et une position GEO idéale à \ang{10} Est. La distance oblique vaut \qty{38311.245}{\kilo\metre}, l'azimut \ang{169.890} et l'élévation \ang{33.449}. Le délai à deux trajets suppose deux distances sol--satellite identiques. L'aplatissement terrestre, la réfraction et le maintien à poste sont omis.}
+
+\Needspace{7\baselineskip}
+Pour une liaison descendante supposée à \qty{12}{\giga\hertz}, une parabole de \qty{1.2}{\metre}, une efficacité $\eta=0,65$ et une température système $T=\qty{150}{\kelvin}$,
+\begin{align}
+L_{\mathrm{FS}}&=20\log_{10}(4\pi d/\lambda), &
+G&=10\log_{10}\!\left[\eta(\pi D/\lambda)^2\right],\\
+G/T&=G-10\log_{10}T, &
+C/N_0&=\mathrm{EIRP}-L_{\mathrm{FS}}-L+G/T+228{,}6.
+\end{align}
+La dernière expression emploie les références logarithmiques usuelles de chaque terme. Les hypothèses EIRP $=48$ dBW et pertes supplémentaires $L=2$ dB donnent $L_{\mathrm{FS}}=205{,}698$ dB, $G=41{,}703$ dBi, $G/T=19{,}942$ dB/K et $C/N_0=88{,}844$ dB Hz. La figure~\ref{fig:link_budget} explicite leurs contributions additives.
+\Figure{link_budget}{Bilan descendant hypothétique. Le terme EIRP de 48 dBW est une hypothèse, et non une valeur publiée pour un faisceau Eutelsat. Le $C/N_0$ calculé vaut 88,844 dB Hz. Le graphique combine les termes logarithmiques conventionnels d'un bilan, et non des grandeurs ayant une unité linéaire commune.}
+
+À $R_s=\qty{2e6}{\per\second}$, on obtient $E_s/N_0=C/N_0-10\log_{10}R_s=25{,}834$ dB. Une bande de bruit de \qty{2.7}{\mega\hertz} donne $C/N=24{,}530$ dB. La convention d'énergie par bit utilisant le débit E1 donne $E_b/N_0=25{,}731$ dB. Ces valeurs ne doivent pas être confondues avec les niveaux de bruit plus sévères imposés dans les expériences logicielles. Combiner bruit montant, bruit descendant et interférences demande d'additionner des rapports linéaires inverses ; les statistiques de pluie et l'objectif d'indisponibilité manquent également. Ce seul bilan illustratif ne fournit aucune marge de disponibilité.
+
+\section{Architecture de télécommunications multiservice}
+Deux extrémités fictives A et B génèrent des multiplex E1 distincts dans les deux sens. L'émetteur crée tonalités, unités de signalisation, SMS et trafic réseau ; le canal modifie les échantillons complexes ; le récepteur reconstruit les données ; seul l'évaluateur les compare aux originaux. La figure~\ref{fig:architecture} représente ces responsabilités. Dans l'expérience complète, le récepteur s'exécute dans un espace de noms Linux pour les fichiers et le réseau, contenant les modules publics, l'entrée IQ et un répertoire de sortie. Les données du générateur, les modules d'évaluation et les secrets TLS n'y sont pas montés.
+\Figure{architecture}{Flux d'information implémenté et séparation des preuves. Les deux sens utilisent le même profil public, avec des flux E1 et IQ distincts. L'évaluateur compare les sorties restituées aux références conservées. Le schéma décrit les rôles logiciels et l'ordre des opérations ; la longueur des flèches ne représente pas une latence.}
+
+La PCM utilise des intervalles dédiés et la signalisation un canal commun séparé. ISUP repose directement sur MTP3. MAP transporte les SMS au-dessus de TCAP et SCCP, eux-mêmes portés par MTP3. Cette distinction est essentielle : encapsuler un objet applicatif arbitraire dans un flux d'octets ne testerait pas les relations protocolaires étudiées. Le laboratoire émet des unités binaires effectivement analysables localement et par TShark.
+
+Le générateur réseau produit des numéros de séquence et des sommes de contrôle cohérents ; un véritable échange TLS 1.3 local fournit le train chiffré. La mise en paquets TCP/IP est synthétique. Le scénario long répète appels, SMS et activité UDP toutes les cinq secondes et contient un échange HTTP/TLS initial. Il constitue une charge mixte contrôlée, sans saturation continue de tous les circuits. Les calendriers originaux restent du côté génération/évaluation ; le récepteur exploite les octets reçus et l'allocation publique.
+
+\section{Construction du multiplex E1}
+Une trame E1 contient 32 intervalles de huit bits. La cadence de \qty{8000}{\per\second} donne donc
+\begin{equation}
+R_{E1}=8000\times32\times8=\qty{2048000}{\bit\per\second},
+\qquad T_f=\qty{125}{\micro\second}.
+\end{equation}
+Chaque intervalle transporte \qty{64}{\kilo\bit\per\second}. La figure~\ref{fig:e1_layout} présente l'allocation expérimentale. TS1--TS8 sont des voies PCM, TS16 porte la signalisation commune et TS17--TS24 forment un canal logique PPP/HDLC de \qty{512}{\kilo\bit\per\second}. Les autres intervalles contiennent du remplissage réservé. TS16 est utilisé en CCS, sans signalisation CAS.
+\Figure{e1_layout}{Allocation des 32 intervalles E1 du modem complet. La numérotation commence à zéro. Les huit intervalles IP consécutifs sont concaténés dans l'ordre des trames pour conserver un flux logique unique. Cette allocation est connue du récepteur qualifié ; elle ne résulte pas d'une découverte aveugle des voies.}
+
+TS0 alterne FAS et NFAS selon le profil G.704 implémenté \cite{g704}. Dans les trames FAS, les bits 2--8 portent \texttt{0011011} ; dans les trames NFAS, le bit 2 est fixé à un. Le CRC-4 emploie le polynôme $x^4+x+1$. Une multitrame de 16 trames comporte deux sous-multitrames de huit trames : le CRC émis dans une sous-multitrame protège la précédente. Le récepteur doit donc conserver le reste calculé précédent entre blocs d'entrée. Traiter chaque bloc comme un nouvel E1 romprait silencieusement cette dépendance.
+
+Les contrôles CRC-4 et FAS vérifient certains comportements de tramage, sans valider toutes les procédures d'alignement et d'alarme des équipements G.706 \cite{g706}. Le multiplex numérique G.704 est également distinct de l'interface électrique et du codage de ligne HDB3. Le modem satellitaire synthétique transporte des octets tramés, et non une onde HDB3 mesurée. L'expérience reste ainsi définie par ses interfaces d'entrée et de sortie effectives.
+
+\section{Encapsulation et codage canal}
+L'expérience IQ complète utilise un transport explicitement expérimental, le profil B. Au plus \num{12000} octets E1 et un en-tête de 32 octets forment \num{12032} octets, soit exactement 64 charges utiles de 188 octets. L'en-tête contient un marqueur public, un numéro de séquence, une longueur utile et un CRC-32. La dernière rafale courte est complétée, mais sa longueur réelle reste accessible au décodeur. Aucun en-tête de fichier PCAPNG n'est transporté dans E1.
+
+Un embrouilleur additif PN traite les bits de poids fort d'abord, se réinitialise à \texttt{0x4a80} à chaque rafale et utilise le retour documenté correspondant à $1+x^{14}+x^{15}$. Il redistribue les motifs binaires ; il ne chiffre pas les données. Le code RS travaille dans $\mathrm{GF}(2^8)$ avec le polynôme primitif \texttt{0x11d}, l'élément générateur 2 et la première racine zéro. RS$(204,188)$ raccourci ajoute 16 symboles de parité et corrige nominalement huit symboles erronés par mot \cite{reed1960,dvbs}. Au-delà, un échec déclaré comme une correction incorrecte acceptée sont possibles.
+
+L'entrelaceur comporte $I=12$ branches dont les retards progressent par $M=17$. Dans ce profil réinitialisé par rafale, le vidage des mémoires d'émission/réception demande 2244 octets supplémentaires. Le code convolutionnel de longueur de contrainte sept utilise les générateurs octaux 171 et 133 ; six bits de terminaison et le poinçonnage de rendement $3/4$ produisent \num{163208} bits codés. La figure~\ref{fig:fec_chain} comptabilise ces blocs finis, au lieu de multiplier seulement des rendements nominaux.
+\Figure{fec_chain}{Progression exacte des longueurs d'une rafale expérimentale pleine. Les unités octet, bit et symbole sont explicites. Le préambule public de 128 symboles est compris dans le dernier total. Les transitoires RRC et le remplissage terminent l'intervalle radio fixe de \num{375000} échantillons. Ces conventions distinguent le profil B du transport DVB-S.}
+
+Un profil A distinct comprend PAT/PMT MPEG-TS, une adaptation PES privée et des composants DVB-S. Une extraction logicielle restreinte par FFmpeg restitue exactement \num{130000} octets. Des implémentations algorithmiques indépendantes concordent sur les vecteurs RS et convolutionnels testés, mais aucun récepteur DVB-S tiers complet n'est qualifié. La présence de RS et de QPSK ne certifie pas DVB-S ; les tests de composants du profil A ne remplacent pas l'expérience complète du profil B.
+
+\section{Modulation et génération IQ}
+Le mapping regroupe les bits codés en symboles QPSK Gray normalisés,
+\begin{equation}
+s_k=\frac{(1-2b_{2k})+j(1-2b_{2k+1})}{\sqrt{2}},\qquad
+x[n]=\sum_k s_k h[n-4k],\quad \sum_n |h[n]|^2=1.
+\end{equation}
+Un filtre en racine de cosinus surélevé de 49 coefficients possède un roll-off de 0,35 et couvre 12 périodes symbole. Ses coefficients et sa réponse effectifs figurent dans la figure~\ref{fig:rrc}. Le préambule public compte 128 symboles. Avec \qty{2}{\mega\symb\per\second} et quatre échantillons par symbole, le flux complex64 est échantillonné à \qty{8}{\mega\hertz}.
+\Figure{rrc}{Filtre RRC à énergie unité implémenté, dans les domaines temporel et fréquentiel. Sa troncature produit des lobes résiduels. La réponse est rapportée à son maximum ; ce n'est pas une mesure de masque spectral RF. Les coefficients proviennent du modem ayant produit l'onde archivée.}
+
+La largeur occupée nominale est $R_s(1+\alpha)=\qty{2.7}{\mega\hertz}$. Le débit E1 de \qty{2.048}{\mega\bit\per\second} n'est pas une largeur de bande RF. Une rafale pleine transporte 375 trames E1 et occupe \qty{46.875}{\milli\second} ; le remplissage terminal fixe sa longueur à \num{375000} échantillons. Les transitoires et le remplissage sont conservés dans les vues spectrales : elles décrivent la rafale implémentée, et non un processus QPSK infini idéal.
+
+\section{Modélisation des perturbations}
+La condition longue combine un décalage de porteuse de \qty{5000}{\hertz}, un retard de 3,25 échantillons, une rotation de phase évoluant avec le temps absolu, un déséquilibre de gain I/Q de 0,02, un offset DC de 0,002 et du bruit complexe AWGN. Le $E_s/N_0$ de référence vaut 12 dB avant interpolation et déséquilibre. Pour une énergie symbole unitaire, la variance complexe du bruit est $N_0=10^{-12/10}$, répartie également entre les composantes réelles et imaginaires :
+\begin{equation}
+w[n]=\sqrt{N_0/2}\,(u_n+jv_n),\qquad u_n,v_n\sim\mathcal N(0,1).
+\end{equation}
+L'ordre des opérations compte : l'interpolation du retard fractionnaire peut modifier l'énergie, et une constellation ne suffit pas à caractériser la couleur du bruit. Ces effets ne sont pas absorbés dans une modification non documentée du $E_s/N_0$.
+\Figure{spectrum}{Périodogrammes à fenêtre de Hann et DSP de Welch de la même rafale conservée, propre puis perturbée. Welch utilise des segments de 2048 échantillons avec 50\% de recouvrement. L'ordonnée est une puissance IQ complexe normalisée par hertz, et non des dBm. Le moyennage des segments explique le lissage par rapport au périodogramme unique ; les segments recouvrants ne sont pas indépendants.}
+
+Les figures~\ref{fig:spectrum} et \ref{fig:waterfall} séparent l'occupation spectrale de sa répartition temporelle. Le moyennage de Welch réduit la variabilité d'un périodogramme individuel \cite{welch1967} ; le spectrogramme conserve une localisation temporelle. Aucun des deux n'identifie à lui seul E1 ni ne constitue un bilan satellitaire. Le waterfall révèle aussi la fin complétée de la rafale : le signal propre y disparaît tandis que le bruit injecté demeure.
+\Figure{waterfall}{Vues temps--fréquence de la rafale rejouée à l'identique, avec fenêtres de 1024 échantillons et recouvrement de 768. Les deux panneaux partagent leur échelle d'intensité. Le remplissage terminal du signal propre et le plancher de bruit perturbé sont des propriétés effectives de cet enregistrement synthétique, sans effet graphique ajouté ni émission satellitaire acquise.}
+
+La bibliothèque de canal comporte d'autres options de perturbation, mais les six essais longs n'en qualifient pas toutes les combinaisons. Les essais AWGN au rythme symbole et les rafales d'erreurs d'octets injectées après démodulation restent distincts. Leurs modèles de bruit, dénominateurs et hypothèses de synchronisation accompagnent leurs résultats, au lieu d'être regroupés sous une affirmation générique de fonctionnement en canal bruité.
+
+\section{Démodulation et synchronisation}
+Le récepteur connaît la famille de modulation, les cadences d'échantillonnage et de symbole, le pilote, le profil FEC et les frontières de rafales. Il doit néanmoins estimer les décalages. Un spectre à la puissance quatrième fournit l'estimation initiale de fréquence QPSK dans une recherche publique bornée. La correction fréquentielle précède le filtrage adapté RRC. La corrélation au pilote choisit ensuite l'échantillon de départ parmi quatre phases fractionnaires dans une fenêtre initiale limitée. Il s'agit d'un format coopératif à offsets inconnus, sans recherche sur des ondes arbitraires.
+\Figure{constellations}{Symboles de référence, échantillons perturbés après filtrage adapté à cadence nominale sans synchronisation, puis symboles récupérés d'une rafale archivée à 12 dB. Les 12000 premiers symboles utiles sont utilisés. Les points de référence appartiennent à l'évaluateur ; seul l'IQ reçu est fourni au récepteur instrumenté. Une constellation compacte ne prouve ni les bits ni le tramage.}
+
+Après initialisation sur le pilote, une boucle dirigée par les décisions met à jour phase et fréquence. Pour le symbole $z_k$, l'erreur est l'angle entre l'échantillon corrigé et sa décision de quadrant. L'implémentation utilise les gains fixes 0,025 et 0,00005. Les métriques souples sont les coordonnées I/Q signées après normalisation par le gain estimé ; une valeur positive désigne le bit zéro. Elles sont proportionnelles aux rapports logarithmiques de vraisemblance AWGN idéaux, mais ne sont pas des probabilités a posteriori étalonnées dans le modèle perturbé complet.
+La vue de l'œil de la figure~\ref{fig:eye} situe ces décisions temporelles dans les trajectoires des échantillons ; son ouverture diagnostique cette rafale sans constituer un test indépendant de l'intégrité binaire.
+\Figure{eye}{Diagrammes de l'œil à deux symboles sur la composante en phase après filtrage adapté. Deux cents tracés se superposent avec la même échelle d'amplitude. La vue récupérée retire la phase estimée avant interpolation sur la grille d'affichage ; la ligne rouge indique le centre de décision estimé. Il s'agit d'un diagnostic numérique, pas d'une mesure d'oscilloscope.}
+
+Les figures~\ref{fig:constellations} à \ref{fig:synchronization} présentent la même rafale à des résolutions complémentaires. L'estimation grossière vaut \qty{5001.068}{\hertz}, l'estimation finale \qty{5014.532}{\hertz} et la position retenue après filtrage adapté est l'échantillon 51, contre la référence nominale 51,25 de l'évaluateur. Une estimation fréquentielle résiduelle peut fluctuer malgré un décodage réussi ; ces courbes ne garantissent pas une borne de convergence.
+\Figure{synchronization}{Diagnostics effectifs du récepteur sur la rafale conservée. Seul l'évaluateur soustrait les \qty{5}{\kilo\hertz} injectés dans le panneau fréquentiel ; la phase est la correction estimée, sans mesure physique indépendante. Les courbes de corrélation montrent les quatre phases fractionnaires. Le dernier panneau représente la distribution de l'erreur de boucle.}
+
+Les frontières arbitraires de lecture conservent l'assemblage IQ, l'estimation de porteuse, le contrôle des séquences, la sous-multitrame CRC précédente et les fragments HDLC. Embrouilleur, entrelaceur et treillis sont réinitialisés aux frontières intentionnelles des rafales transmises. Cette distinction permet de borner les tampons d'onde tout en conservant la sémantique du flux. Le rétablissement après insertion/suppression arbitraire d'échantillons ou perte des frontières de rafales n'est pas qualifié.
+
+\section{Visualisation des trains binaires}
+Pour une période candidate $P$ et un décalage $\phi$, la vue de type Hellschreiber s'écrit simplement
+\begin{equation}
+M_{P,\phi}[r,c]=b[\phi+rP+c],\qquad 0\le c<P.
+\end{equation}
+C'est un repliement en bitmap, et non un décodeur supplémentaire. Une période adaptée peut aligner verticalement certains champs ; une erreur de période produit une dérive entre lignes. Le référentiel fourni définit cet usage de la périodicité matricielle \cite{reference2026}. Ici, chaque matrice provient des données de laboratoire conservées ou régénérées à l'identique, et les axes précisent le train binaire replié.
+\Figure{raster_stages}{Rasters d'octets, poids fort en premier, avant et après plusieurs transformations du profil B, avec les bits réellement poinçonnés et la charge utile E1. Chaque panneau présente 96 lignes de 256 bits de la première rafale. Cette largeur commune facilite la comparaison ; elle n'attribue pas des trames protocolaires de 256 bits aux flux RS, embrouillés ou poinçonnés.}
+
+La figure~\ref{fig:raster_stages} illustre l'importance de l'ordre de reconstruction. Le remplissage E1 déterministe crée des structures ; l'embrouillage modifie leur apparence ; le codage et l'entrelacement ajoutent ou redistribuent des dépendances. L'inversion des transformations appropriées restitue les octets E1. La complexité visuelle n'est pas une mesure de secret cryptographique : un embrouilleur déterministe connu peut donner à des données non chiffrées une apparence bruitée.
+\Figure{raster_period}{Même séquence E1 reconstruite, repliée à 256 puis 259 bits. Les deux vues comportent 128 lignes et commencent à la trame E1 1600. Les panneaux inférieurs montrent l'entropie binaire positionnelle de chaque repliement. Le cas à 259 bits est une hypothèse d'affichage volontairement incorrecte, et non une nouvelle transmission corrompue.}
+
+La figure~\ref{fig:raster_period} compare les périodes correcte et incorrecte. La bonne période est connue du profil testé ; cette illustration ne la découvre pas indépendamment. Du remplissage fixe peut aussi produire de faibles entropies à des périodes trompeuses. Identifier le protocole demande en plus de vérifier l'alternance FAS/NFAS, les relations de multitrames, les CRC et le sens des unités extraites sur une observation suffisante.
+\Figure{fas_crc}{Bits TS0 effectifs de 32 trames reconstruites consécutives, couvrant deux multitrames CRC-4. Les numéros de bits suivent l'ordre de poids fort. La ligne rouge sépare les multitrames sans signaler une erreur. Les annotations distinguent FAS/NFAS, CRC et positions d'alignement de multitrame ou d'alarme. Ces octets proviennent du sous-ensemble G.704 implémenté.}
+
+Pour $R$ lignes affichées, l'entropie positionnelle empirique vaut
+\begin{equation}
+\hat p_c=R^{-1}\sum_r M[r,c],\qquad
+\hat H_c=-\hat p_c\log_2\hat p_c-(1-\hat p_c)\log_2(1-\hat p_c),
+\end{equation}
+avec prolongement par continuité des termes de probabilité nulle. Conditionner sur la parité des trames évite de mélanger FAS et NFAS dans une seule statistique marginale. Les figures~\ref{fig:fas_crc} et \ref{fig:entropy} rendent cette différence visible. L'entropie sur échantillon fini est descriptive, éventuellement biaisée et influencée par le scénario répété ; elle ne démontre ni indépendance ni chiffrement.
+\Figure{entropy}{Entropie positionnelle des 80000 trames reconstruites du flux AB de 10 secondes, puis séparément des trames FAS et NFAS. Le panneau inférieur moyenne les entropies binaires de chaque intervalle. Remplissage répété, silence, tramage et rareté des services interviennent tous : une barre haute ou basse n'est pas une étiquette sémantique.}
+
+\section{Décodage et reconstruction E1}
+Le dépoinçonnage insère des métriques neutres aux positions omises. Le Viterbi à décisions souples effectue une remontée complète du treillis pour chaque rafale bornée et terminée. Le résultat est remis en octets, désentrelacé, décodé RS, désembrouillé, puis vérifié par le marqueur, la séquence, la longueur et le CRC-32 du transport. Seuls les octets acceptés alimentent la reconstruction E1. Aucun rejet n'est remplacé par les originaux.
+\Figure{reliability}{Vues alignées des décisions dures, de la valeur absolue des métriques souples (blanc : 0 ; noir : 1,5 ou plus) et des erreurs effectives sur les 16384 premiers bits codés après synchronisation. La fiabilité désigne ici une distance à la frontière de décision, sans vraisemblance étalonnée. Le panneau d'erreurs exige la référence codée de l'évaluateur ; il ne fournit pas cette vérité au récepteur.}
+
+Les cartes de fiabilité conservent une information supprimée par les décisions dures. La figure~\ref{fig:reliability} les place à côté d'une carte d'erreurs assistée par la référence, sans confondre les rôles. Une métrique faible n'est pas nécessairement incorrecte et une métrique forte peut l'être. Ce sont les contraintes ultérieures du code, pas l'image, qui déterminent l'acceptabilité de la charge utile.
+\Figure{rs_corrections}{Positions des symboles corrigés déclarées par le décodeur. La rafale IQ complète à 12 dB n'a demandé aucune correction RS après Viterbi. À droite, le rejeu d'un essai au rythme symbole déjà enregistré à 6 dB présente trois bits erronés après Viterbi dans deux symboles RS corrigés. Les contours rendent visibles les pixels isolés. Cet exemple choisi illustre les positions de correction ; ce n'est ni un nouvel essai indépendant ni un résultat IQ complet à 6 dB.}
+
+Une carte de corrections vide est un résultat légitime, sans justifier l'injection d'erreurs non déclarées. Pour montrer des positions non vides, la figure~\ref{fig:rs_corrections} exploite un essai bruité existant dont les totaux étaient déjà enregistrés. Les diagnostics par symbole ont été régénérés parce que l'enregistrement antérieur ne contenait que des agrégats. La règle de sélection et les empreintes sont conservées. Enfin, parité des trames E1 et CRC-4 sont contrôlés avec un état persistant : un CRC de transport valide ne remplace pas la validation E1 et applicative.
+
+\section{Démultiplexage et restitution des services}
+L'E1 reconstruit est séparé selon l'allocation publique. Les octets PCM deviennent des échantillons A-law décodés ; TS16 fournit les unités SS7 après délimitation HDLC ; huit intervalles IP donnent un flux PPP ordonné. L'activité peut être résumée sans identifier prématurément un service. La figure~\ref{fig:timeslot_activity} utilise la fraction d'octets adjacents différents dans chaque fenêtre de \qty{10}{\milli\second}, distinguant variation temporelle et contenu sémantique.
+\Figure{timeslot_activity}{Activité des 32 intervalles E1 reconstruits pendant 10 secondes. Les valeurs sont des fractions de changements d'octets, sans être amplitudes, entropies ni nombres de paquets. Remplissage constant et silence peuvent paraître inactifs tout en contenant des octets valides. Les deux groupes d'activité correspondent au cycle de charge de cinq secondes.}
+
+\subsection{Signalisation et association des circuits}
+Les champs de longueur/séquence MTP2 et les étiquettes de routage MTP3 sont restitués sous forme binaire. La figure~\ref{fig:mtp_stack} est un extrait contigu authentique de dissection TShark, composé pour la lecture, sans fenêtre Wireshark fabriquée. L'implémentation couvre un sous-ensemble utile, et non toutes les procédures de reprise et de gestion de liaison \cite{q703,q763}.
+\Figure{mtp_stack}{Champs MTP2/MTP3/ISUP authentiques de la trame 1 de la capture SS7 reconstruite de 10 secondes. TShark reçoit les octets PCAPNG archivés par l'entrée standard, son confinement ne permettant pas l'ouverture directe du chemin de travail. Aucun paquet original n'est substitué aux unités reconstruites.}
+
+Lors d'un appel établi, IAM, ACM et ANM précèdent l'activité vocale ; REL et RLC libèrent le circuit. Le laboratoire associe CIC et intervalles PCM par une convention explicite. La figure~\ref{fig:isup_pcm} compare les instants des messages décodés à l'occupation PCM mesurée. Les deux sens sont nécessaires pour valider cette séquence. Cohérence des états et intégrité des octets étayent l'association des circuits ; elles ne prouvent pas l'interopérabilité de variantes nationales ISUP arbitraires.
+\Figure{isup_pcm}{Établissement et libération récupérés pour CIC 1, avec numéros de trames de la capture SS7 synthétique. À droite, l'activité de TS1--TS3 est extraite indépendamment d'E1. Les circuits 1 et 2 se chevauchent ; CIC 3 ne possède pas d'intervalle PCM connecté. Les instants proviennent des positions binaires reconstruites, sans copie du calendrier d'émission.}
+
+\subsection{Transactions SMS}
+MAP emploie les transactions TCAP et l'adressage SCCP au-dessus de MTP3. Le laboratoire transporte des TPDU GSM 7 bits et UCS-2, avec segments concaténés, dans un scénario mo-ForwardSM restreint \cite{map,sms}. Identifiants BEGIN/END, routage inverse et composants de résultat permettent l'association des transactions. La figure~\ref{fig:sms_flow} montre les quatre transactions restituées dans la capture de 10 secondes. Les chaînes historiques figurant dans les textes sont les contenus synthétiques littéraux.
+\Figure{sms_flow}{Échanges MAP/TCAP reconstruits depuis la capture SS7 de 10 secondes. Chaque flèche indique l'instant E1 reconstruit, l'identifiant de transaction et, s'il existe, le texte SMS décodé. L'espacement vertical facilite la lecture ; les horodatages numériques expriment le temps écoulé. Les quatre transactions comprennent les deux segments d'un message concaténé.}
+
+\subsection{IP, HTTP et TLS}
+La reconstruction PPP/HDLC conserve les paquets IP, exportés avec un type de liaison raw-IP adapté, sans transporter d'en-tête PCAPNG dans E1 \cite{ppp}. La figure~\ref{fig:tcp_session} expose séquences et acquittements de la session HTTP. Le réassemblage par numéro de séquence TCP donne le corps littéral de la figure~\ref{fig:http_recovery}. Ce fichier ne contient que 41 octets ; sa restitution n'autorise pas une extrapolation au débit de gros fichiers ou d'une liaison saturée.
+\Figure{tcp_session}{Progression des numéros de séquence TCP de l'échange HTTP reconstruit. Les drapeaux sont lus dans la capture ; les espaces de séquence initiaux diffèrent entre sens. Les données numériques associées conservent aussi acquittements et longueurs utiles. La mise en paquets est synthétique, mais la restitution est issue de l'E1 reçu.}
+\Figure{http_recovery}{En-tête HTTP littéral et corps JSON de 41 octets reconstruits à partir des charges TCP. L'empreinte SHA-256 du corps concorde avec celle de l'évaluation conservée. Il s'agit du contenu restitué mis en forme, sans capture de navigateur ni fichier original régénéré à sa place.}
+
+Les enregistrements TLS 1.3 proviennent d'une véritable session cryptographique locale client/serveur \cite{tls}. TShark identifie ClientHello, ServerHello et les enregistrements chiffrés suivants dans la figure~\ref{fig:tls_records}. Après ServerHello, les enregistrements externes étiquetés Application Data peuvent contenir aussi des messages de négociation chiffrés. Sans secrets de trafic, le récepteur ne peut pas attribuer à ces octets une signification en clair. Restituer exactement le transport chiffré reste distinct du déchiffrement.
+\Figure{tls_records}{Champs authentiques de la liste de paquets TShark issue de la capture IP reconstruite. Les longues informations sont explicitement abrégées par des points de suspension ; le texte intégral est conservé avec la provenance. Le récepteur identifie une négociation TLS 1.3 et transporte les enregistrements chiffrés, sans clés ni contenu applicatif déchiffré. Aucune capture d'interface graphique n'est suggérée.}
+
+\subsection{Intégrité de la PCM}
+La source longue contient des tonalités et des silences générés, et non des conversations naturelles. La figure~\ref{fig:pcm_spectrograms} compare les signaux originaux décodés A-law aux signaux reconstruits pour deux circuits. Des spectres identiques confortent la comparaison exacte des octets, mais ne sont pas une preuve indépendante : ils dérivent des mêmes octets reçus. Aucun score perceptuel de parole ni affirmation d'intelligibilité n'est produit.
+\Figure{pcm_spectrograms}{PCM synthétique originale et reconstruite pour TS1 et TS2 pendant la première seconde. A-law est décodé à \qty{8}{\kilo\hertz} ; les spectrogrammes utilisent des fenêtres de 256 échantillons avec recouvrement de 192 et une échelle commune dB-FS/Hz. Les sources sont des tonalités de \qty{350}{\hertz} et \qty{400}{\hertz} activées par les appels. L'égalité concerne la représentation PCM transportée, sans restitution d'une parole non quantifiée.}
+
+\section{Résultats expérimentaux}
+\subsection{Chaîne IQ complète}
+Les six essais du tableau~\ref{tab:long} traversent services, E1, encapsulation, embrouillage, RS, entrelacement, code convolutionnel, modulation IQ, perturbations, synchronisation, décodage et extraction applicative. Tous les octets E1 comparés concordent, sans bit effacé, erreur CRC-4, erreur FAS ni trame HDLC invalide. Le total atteint \num{1515520000} bits E1 et \num{47364000000} octets IQ traités. Ce sont des observations finies à une condition de canal, sans BER théorique nulle ni garantie d'indisponibilité.
+\begin{table}[tbp]\centering\small\LongTable\caption{Essais complets du profil B. Le temps mural comprend le traitement concurrent des deux sens ; le RSS est le maximum du processus récepteur, sans représenter le pic simultané de tout le groupe de processus. Erreurs et effacements sont comptés séparément.}\label{tab:long}\end{table}
+\begin{table}[tbp]\centering\small\ServiceTable\caption{Services restitués, les deux sens réunis pour chaque durée. Les SMS sont des transactions TCAP terminées ; un SMS concaténé peut en utiliser plusieurs. HTTP indique l'intégrité exacte du fichier ; TLS compte des PDUs de transport exactes, sans message déchiffré.}\label{tab:services}\end{table}
+
+Le tableau~\ref{tab:services} montre la récupération des relations entre messages et circuits. Le scénario de 300 secondes contient 180 tentatives d'appel et 120 transactions SMS terminées. Il ne contient toujours que l'échange TLS initial de 27 PDUs ; ce n'est pas un transfert chiffré massif de 300 secondes. La figure~\ref{fig:performance} montre environ huit secondes de traitement mural par seconde de signal et environ \qty{287}{MiB} de RSS récepteur. Les tampons IQ sont bornés, mais les métadonnées de rafales et de services conservées croissent avec la durée.
+\Figure{performance}{Facteur de traitement et maximum RSS mesurés pour les six essais complets. Les deux sens partagent les ressources durant chaque durée. Ces nombres décrivent l'exécution logicielle sur la machine enregistrée ; ils ne prouvent ni capacité matérielle temps réel ni conformité RF/IF.}
+
+\subsection{Incertitude Monte-Carlo}
+Les 576 essais archivés regroupent 96 flux de graines indépendants à chacun des six points $E_s/N_0$, avec appariement des flux entre points. Ils supposent porteuse et rythme symbole parfaits, et omettent mise en forme IQ, acquisition, entrelacement, embrouillage et encapsulation. Seuls 32 des 47 blocs de taille trame ont un TS0 normalisé ; quatre segments de 24 octets sont des indicateurs historiques de charge utile, sans être des services décodés. La figure~\ref{fig:ber_evm} et le tableau~\ref{tab:stat} ne valent que pour ce modèle.
+\Figure{ber_evm}{Mesures Monte-Carlo au rythme symbole et théorie QPSK non codée applicable. La distance après RS inclut les mots remplacés par des zéros lors d'un échec ; ce n'est pas une BER limitée aux sorties acceptées. Les observations nulles à 6 et 8 dB sont omises de l'axe logarithmique, sans plancher artificiel. SER et EVM conservent leurs dénominateurs propres.}
+\begin{table}[tbp]\centering\scriptsize\StatisticsTable\caption{Résultats archivés au rythme symbole. Le compteur d'échecs RS regroupe exceptions du décodeur et sorties acceptées incorrectes, sans séparation dans les données historiques. La fraction E1 exacte compare des blocs de taille trame, y compris les 15 blocs à TS0 non normalisé.}\label{tab:stat}\end{table}
+
+Pour une QPSK Gray cohérente en bruit complexe AWGN, $p_b=Q(\sqrt{E_s/N_0})$, $p_s=2p_b-p_b^2$ et l'EVM RMS vaut $\sqrt{N_0/E_s}$. L'énergie par bit utile suit $E_b/N_0=E_s/N_0-10\log_{10}(2R)$. La terminaison donne $R=0{,}690780$, légèrement inférieur au rendement nominal $(188/204)(3/4)=0{,}691176$. Ces relations justifient la normalisation de référence, sans prédire les performances d'acquisition codée.
+
+À 6 dB, aucun essai ne présente d'erreur résiduelle de charge utile après RS. Pour $n=96$ essais indépendants sans échec, la borne supérieure bilatérale de Clopper--Pearson à 95\% vaut
+\begin{equation}
+p_{\mathrm{échec,sup}}=1-(0{,}025)^{1/96}=0{,}0376969.
+\end{equation}
+Ainsi, 6 dB est le premier point de grille testé où toutes les charges utiles sont exactes, sans qualification statistique d'un risque inférieur à 1\%. Les erreurs dans les blocs FEC sont dépendantes ; les enregistrements conservent les intervalles obtenus par bootstrap des essais entiers. Des intervalles bootstrap dégénérés en zéro ne prouvent pas une probabilité nulle.
+
+\subsection{Ablation et conséquences inter-couches}
+Quatre-vingt-dix essais conservés comparent absence de FEC, convolution seule, RS seul, concaténation et concaténation entrelacée. Chaque sens utilise le même E1 d'une seconde, avec trois réalisations de bruit aux niveaux utiles $E_b/N_0=0,4,8$ dB. Le rendement effectif inclut terminaison, remplissage et vidage de l'entrelaceur. Le bruit est ajusté par bloc pour égaliser l'énergie par bit utile ; ce n'est pas un canal RF à puissance fixe. La figure~\ref{fig:ablation} montre les différences de récupération obtenues.
+\Figure{ablation}{Ablation conservée à énergie égale par bit E1 utile, avec surcharge des blocs finis. Trames E1, PDUs IP et PDUs TLS ont des dénominateurs de récupération distincts. Trois réalisations de bruit par sens ne permettent pas une courbe précise de fiabilité. Les protocoles réels sont analysés, mais l'acquisition de porteuse et de rythme est hors de cette expérience.}
+
+Le dernier bloc ne contient que 320 octets utiles tout en consommant un bloc codé complet ; les pertes terminales sont conservées même à 8 dB. Les échecs RS ont un masque d'effacement explicite. Une unité HDLC n'est acceptée que si toute son étendue, drapeaux compris, évite les effacements et satisfait le FCS. Cela empêche de compter des zéros substitués comme un service correctement restitué.
+\Figure{interleaver}{Expérience séparée de rafales d'octets après démodulation : 24 graines appariées pour chacune des huit longueurs, avec et sans entrelacement. Le bénéfice à 96 octets ne se généralise pas à 192, où la dispersion endommage davantage de mots. Il s'agit d'erreurs d'octets injectées, sans modèle d'évanouissement analogique.}
+
+Le résultat de l'entrelacement dépend des conditions. Pour 96 octets perturbés, 34 mots RS échouent sans entrelacement contre aucun avec ; pour 192 octets, les totaux deviennent 46 et 288. La figure~\ref{fig:interleaver} conserve ces deux observations. La figure~\ref{fig:cross_layer} montre qu'une bonne restitution des octets PCM ne garantit pas des unités SMS, HTTP ou TLS intactes. Une transaction complète exige davantage que des PDUs isolées concordantes.
+\Figure{cross_layer}{Intégrité des services pour deux conditions d'ablation conservées. Les cellules portent sur des octets PCM exacts ou des PDUs exactes, selon les données ; leurs fractions ne sont pas interchangeables. Une valeur TLS de un signifie seulement des unités chiffrées concordantes. Les contrôles de transactions bidirectionnelles complètes sont conservés séparément.}
+
+\section{Extension vocale et laboratoire interactif}
+Une extension distincte du corpus multiservice ajoute huit conversations synthétiques bidirectionnelles en huit langues. eSpeak NG 1.52.0 génère localement les deux interlocuteurs ; aucun enregistrement humain, modèle appris, clonage vocal ou service distant n’intervient. Le traitement applique un filtrage téléphonique de 300 à 3\,400 Hz, un rééchantillonnage à 8 kHz et le codage G.711 A-law. Les dialogues originaux et leurs silences sont conservés. La lecture stéréo place AB à gauche et BA à droite sur une même base de temps, avec zéro de remplissage après la fin éventuelle de la voie la plus courte.
+
+La campagne transporte 77\,824\,000 bits E1 par sens sur 38 secondes synthétiques. Chaque direction comporte six segments de 160/160/160/160/160/11 blocs, soit 811 blocs et 304\,000 trames E1. L’acquisition du récepteur redémarre entre segments. Il ne s’agit donc pas d’une réception continue de 38 secondes sans réacquisition. Après concaténation ordonnée, les deux multiplex sont identiques à leurs références, sans erreur binaire ni effacement observé, avec 37\,999 contrôles CRC-4 par sens sans erreur. Les 40 unités SS7 correspondent aux huit appels. Ce corpus n’est pas celui des sessions Internet historiques.
+
+La table~\ref{tab:voice_integrity} détaille les seize voies ; la figure~\ref{fig:voice_conversation} compare les spectrogrammes A-law de référence et reconstruits. Le fichier \SourcePath{results/r3_voice_extension/integrity.csv} conserve les empreintes complètes. La réexécution autonome R5, sans transition de checkpoint, a retrouvé les mêmes E1 en 625,715 secondes murales dans son environnement enregistré. Ce temps n’est pas une comparaison de performances interplateformes.
+\begin{table}[htbp]\centering\small
+\begin{tabular}{rrrrr}\toprule
+CIC & Sens & Échantillons A-law & Erreurs de bits & SHA-256 identique\\\midrule
+1 & AB & 138384 & 0 & oui\\
+2 & AB & 184036 & 0 & oui\\
+3 & AB & 145264 & 0 & oui\\
+4 & AB & 156716 & 0 & oui\\
+5 & AB & 118334 & 0 & oui\\
+6 & AB & 209351 & 0 & oui\\
+7 & AB & 173059 & 0 & oui\\
+8 & AB & 282698 & 0 & oui\\
+1 & BA & 138384 & 0 & oui\\
+2 & BA & 184036 & 0 & oui\\
+3 & BA & 145264 & 0 & oui\\
+4 & BA & 156716 & 0 & oui\\
+5 & BA & 118334 & 0 & oui\\
+6 & BA & 209351 & 0 & oui\\
+7 & BA & 173059 & 0 & oui\\
+8 & BA & 282698 & 0 & oui\\
+\bottomrule\end{tabular}
+\caption{Intégrité des seize voies vocales synthétiques. Les valeurs proviennent du fichier CSV conservé ; l’égalité A-law n’est pas une mesure de qualité perceptuelle.}\label{tab:voice_integrity}\end{table}
+\begin{figure}[htbp]\centering\includegraphics[width=.98\linewidth]{artifacts/r3_voice_extension/figures/spectrogram_conversation_01.pdf}
+\caption{Conversation française synthétique, CIC 1 : spectrogrammes des deux sens, référence A-law décodée et reconstruction. Figure calculée sur les WAV conservés, distincte des tonalités des campagnes R3. Aucune évaluation perceptuelle humaine n’est inférée.}\label{fig:voice_conversation}\end{figure}
+L’interface R6 est un outil local de consultation, de rejeu et d’expérimentation. La consultation lit les résultats conservés ; le rejeu déplace un curseur dans leurs chronologies ; seule une commande de simulation relance le moteur isolé. Les axes et légendes sont bilingues, et chaque corpus conserve sa provenance. Les lecteurs audio natifs restent indépendants du curseur global ; la stéréo synchronise seulement les deux interlocuteurs au sein du même fichier. L’identification TLS ne donne accès à aucun secret.
+
+Les qualifications restent séparées : le moteur scientifique conserve PARTIAL ; l’extension vocale est qualifiée pour son scénario segmenté ; les tests de l’interface portent sur navigation, restitutions et commandes de tâches. La matrice R6 précise les plateformes effectivement exécutées. Windows WSL2 reste NOT\_TESTED tant qu’aucun essai Windows réel n’est disponible. Les résultats R3 ne sont ni remplacés ni agrégés à ceux de cette extension pour augmenter artificiellement l’effectif statistique.
+
+\section{Discussion et limites}
+L'expérience démontre un chemin explicite entre IQ synthétique perturbé et représentations applicatives cohérentes. Son principal apport est de relier un diagnostic local à un contrôle d'acceptation ultérieur : constellation et décisions souples, décisions et contraintes des codes, octets décodés et CRC E1, puis relations protocolaires. Les rasters facilitent l'explication, sans ajouter une probabilité indépendante d'identification. Des vues dérivées des mêmes octets ne constituent pas des répétitions expérimentales indépendantes.
+
+Les connaissances préalables du récepteur sont importantes : frontières de rafales, préambule, FEC et allocation sont publics. Des essais distincts en catalogue fini étudient la reconnaissance de modulation, mais leurs entrées et leurs étiquettes diffèrent de la qualification complète. La figure~\ref{fig:classifier_limits} conserve sept échecs 8PSK à 14 dB : le moment angulaire d'ordre huit descend sous le seuil fixe de 0,55. Le candidat 0,52 améliore le catalogue déjà examiné de 33/40 à 38/40 ; il demeure post hoc, n'est pas déployé et ne concerne pas la conformité DVB-S.
+\Figure{classifier_limits}{Matrice de confusion du catalogue figé et sept échecs 8PSK reproduits. Le seuil candidat n'est présenté qu'à titre diagnostique. Ni l'amélioration sur des entrées réutilisées ni le score initial n'établissent une classification aveugle générale. Les cas attendus UNKNOWN sont des rejets finis, sans représenter toutes les modulations alternatives.}
+
+Aucun matériel RF/IF, transpondeur réel, interface G.703, procédure d'équipement G.706 complète ou réseau SS7 complet n'est qualifié. Vecteurs de composants et interaction FFmpeg restreinte ne certifient pas l'interopérabilité DVB-S intégrale. Les six flux longs ne fournissent pas non plus six réalisations statistiquement indépendantes : certaines plages de graines se recouvrent. La charge répétée et l'échange HTTP/TLS initial unique limitent l'extrapolation à d'autres trafics. Un corpus indépendant plus large, avec plusieurs perturbations, serait nécessaire pour caractériser robustesse et disponibilité.
+
+Toutes les figures conservent sources et tableaux numériques. Lorsqu'un intermédiaire manquait, une seule rafale IQ archivée et un seul essai Monte-Carlo archivé ont été rejoués pour l'exposer ; aucune campagne de qualification n'a été répétée ni modifiée. L'IQ rejoué retrouve son empreinte et les décisions du diagnostic isolé concordent avec le récepteur de production. Résultats négatifs, définitions des erreurs et provenance sont donc aussi nécessaires à la reproductibilité que les exemples réussis de bout en bout.
+
+\section{Conclusion}
+Un laboratoire synthétique contrôlé peut reconstruire des services E1 bidirectionnels à travers un modem IQ perturbé complet et rendre ses traitements vérifiables. Les essais longs conservent \num{1515520000} bits E1 comparés, tandis que les expériences statistiques et d'ablation distinctes montrent où divergent correction, hypothèses de synchronisation et intégrité des services. La normalisation énergétique et l'incertitude au niveau des essais empêchent de transformer un zéro observé en affirmation injustifiée de fiabilité.
+
+La méthode illustrée associe des techniques physiques connues aux contrôles de tramage, de signalisation et d'application. Sa portée reste une reconstruction coopérative dans un profil expérimental déclaré, avec des hypothèses finies étudiées séparément. Les suites de recherche devraient d'abord étendre l'interopérabilité indépendante, la reprise après perte de synchronisation et les répétitions de bruit et de trafic. Des essais matériels et satellitaires opérationnels relèveraient d'un autre programme expérimental. Les preuves présentes étayent une étude logicielle reproductible et ses limites, sans revendiquer ces résultats futurs.
+
+\bibliographystyle{unsrtnat}\bibliography{references}
+\label{LastMainPage}
+\clearpage\appendix
+\input{appendices/r4/FR}
+\end{document}
