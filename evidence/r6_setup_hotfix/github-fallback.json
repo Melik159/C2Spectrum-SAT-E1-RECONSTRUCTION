@@ -1,0 +1,13 @@
+{
+  "verdict": "PASS",
+  "fixture": "Synthetic loopback HTTP 403 followed by the real unmodified official GitHub URL; corrupt initial cache",
+  "official_github_url": "https://github.com/astral-sh/python-build-standalone/releases/download/20260414/cpython-3.14.4%2B20260414-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
+  "expected_sha256": "fe9a9c32d13870af632cbac3dfc7528ae53597e94472aa4c7d6a42e8166136cd",
+  "actual_sha256": "fe9a9c32d13870af632cbac3dfc7528ae53597e94472aa4c7d6a42e8166136cd",
+  "bytes": 36432198,
+  "controlled_403_requests": 1,
+  "corrupt_cache_replaced": true,
+  "unverified_temporary_files": 0,
+  "elapsed_seconds": 1.828,
+  "installer_source_sha256": "8a2c77794cc5af60be2387d6b049e8694d503fe2939a932a322706df93847e24"
+}

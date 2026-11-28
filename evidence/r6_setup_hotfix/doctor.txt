@@ -1,0 +1,28 @@
+{
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "python": "3.14.4",
+  "python_executable": "<SNAPSHOT>/.venv-gui/bin/python",
+  "scientific_checkpoint": "9b68a9e",
+  "imports": {
+    "streamlit": "OK",
+    "plotly": "OK",
+    "numpy": "OK",
+    "scipy": "OK",
+    "numba": "OK",
+    "reedsolo": "OK",
+    "scapy": "OK",
+    "cryptography": "OK",
+    "audioop": "OK",
+    "playwright": "OK"
+  },
+  "tools": {
+    "bwrap": "/usr/bin/bwrap",
+    "tshark": "/usr/bin/tshark",
+    "wireshark": "/usr/bin/wireshark",
+    "ffmpeg": "/usr/bin/ffmpeg"
+  },
+  "receiver_isolation": "ISOLATION_PASS",
+  "git_required": false,
+  "listen": "127.0.0.1:8501",
+  "offline_after_setup": true
+}

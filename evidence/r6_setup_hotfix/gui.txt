@@ -1,0 +1,8 @@
+FR: Laboratoire local / EN: Local laboratory → http://127.0.0.1:59681
+2026-11-28 09:25:18.289 Uvicorn server started on 127.0.0.1:59681
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:59681
+
+  Stopping...

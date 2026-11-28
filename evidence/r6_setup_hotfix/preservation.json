@@ -1,0 +1,12 @@
+{
+  "previous_payload_members_checked": 901,
+  "unchanged": 899,
+  "modified_previous_members": [
+    "evidence/r6/release_allowlist.json",
+    "tools/release/setup.py"
+  ],
+  "science_hashes_verified": 406,
+  "engine_and_isolation_changed": false,
+  "requirements_lock_changed": false,
+  "historical_receipts_changed": false
+}

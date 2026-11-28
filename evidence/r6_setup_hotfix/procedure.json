@@ -1,0 +1,40 @@
+{
+  "scope_fr": "Installation source réelle sur Ubuntu 22.04.5, prérequis système déjà présents ; aucune réinstallation du système ni qualification Windows.",
+  "scope_en": "Actual source installation on Ubuntu 22.04.5 with system prerequisites already installed; no OS reinstall or Windows qualification.",
+  "checked_source_checkpoint": "6e441821c20b373dad5db6003ecd4630a8f3a017",
+  "snapshot_origin": "Authenticated GitHub tarball API of the private repository, exact commit; no local Git archive substitution",
+  "preparation": [
+    "Create an empty user-owned qualification directory with no runtime or virtual environment.",
+    "Download repos/Melik159/C2Spectrum-SAT-E1-RECONSTRUCTION/tarball/6e441821c20b373dad5db6003ecd4630a8f3a017 using gh api into source-snapshot.tar.gz.",
+    "Extract the single archive top-level directory as snapshot; validate member paths and reject symlinks or special files.",
+    "Obtain tools/release/setup.py at checkpoint 125b399 as previous_setup.py for the negative reproduction.",
+    "Copy qualification_driver.py into that qualification directory and run python3 qualification_driver.py."
+  ],
+  "environment": {
+    "PIP_CONFIG_FILE": "/dev/null",
+    "PIP_NO_CACHE_DIR": "1",
+    "PIP_INDEX_URL": "https://pypi.org/simple",
+    "old_python_and_virtualenv_environment": "removed from child process only"
+  },
+  "privacy_transformations": [
+    "User-owned absolute paths replaced by <SNAPSHOT>, <QUALIFICATION> or <USER_HOME>.",
+    "JUnit hostname replaced by qualification-host; test cases, counts, durations and outcomes unchanged."
+  ],
+  "assertions": {
+    "historical_tests_reexecuted": 115,
+    "new_downloader_tests": 19,
+    "total_passed": 134,
+    "failed": 0,
+    "skipped": 0,
+    "locked_dependencies": 86,
+    "isolation": "ISOLATION_PASS",
+    "scientific_and_gui_sources": "unchanged"
+  },
+  "limits": [
+    "GitHub fallback test uses a controlled loopback HTTP 403 followed by the real official GitHub upstream; this is distinct from the unmodified clean installation.",
+    "The clean install succeeded on Astral with the new request header; the old installer independently reproduced HTTP 403. No inference that the upstream refusal is permanent.",
+    "GUI check in this run is local HTTP health plus the existing unit/integration suite; browser matrix and audio playback were not rerun.",
+    "No long scientific campaign was rerun; historical scientific verdicts remain unchanged."
+  ],
+  "font_fallbacks": "Not applicable to machine-readable test receipts; existing documents unchanged"
+}

@@ -1,0 +1,1919 @@
+FR: Téléchargement de python-3.14.4.tar.gz, tentative 1/2 : https://releases.astral.sh/github/python-build-standalone/releases/download/20260414/cpython-3.14.4%2B20260414-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz
+EN: Downloading python-3.14.4.tar.gz, attempt 1/2: https://releases.astral.sh/github/python-build-standalone/releases/download/20260414/cpython-3.14.4%2B20260414-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz
+FR: SHA-256 vérifié : python-3.14.4.tar.gz.
+EN: SHA-256 verified: python-3.14.4.tar.gz.
+Collecting altair==6.3.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 3))
+  Downloading altair-6.3.0-py3-none-any.whl (797 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 797.2/797.2 kB 41.2 MB/s  0:00:00
+Collecting anyio==4.16.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 9))
+  Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+Collecting asttokens==3.0.2 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 16))
+  Downloading asttokens-3.0.2-py3-none-any.whl (28 kB)
+Collecting attrs==26.1.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 22))
+  Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+Collecting audioop-lts==0.2.2 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 29))
+  Downloading audioop_lts-0.2.2-cp313-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (85 kB)
+Collecting certifi==2026.11.20 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 80))
+  Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Collecting cffi==2.1.1 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 86))
+  Downloading cffi-2.1.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+Collecting charset-normalizer==3.5.3 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 190))
+  Downloading charset_normalizer-3.5.3-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+Collecting click==8.5.1 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 366))
+  Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Collecting comm==0.2.3 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 373))
+  Downloading comm-0.2.3-py3-none-any.whl (7.3 kB)
+Collecting contourpy==1.4.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 379))
+  Downloading contourpy-1.4.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (384 kB)
+Collecting cryptography==50.0.2 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 453))
+  Downloading cryptography-50.0.2-cp311-abi3-manylinux_2_34_x86_64.whl (4.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.8/4.8 MB 61.5 MB/s  0:00:00
+Collecting cycler==0.12.1 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 514))
+  Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Collecting debugpy==1.8.22 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 520))
+  Downloading debugpy-1.8.22-cp314-cp314-manylinux_2_34_x86_64.whl (4.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.0/4.0 MB 53.7 MB/s  0:00:00
+Collecting executing==2.3.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 554))
+  Downloading executing-2.3.0-py3-none-any.whl (29 kB)
+Collecting fastjsonschema==2.22.3 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 560))
+  Downloading fastjsonschema-2.22.3-py3-none-any.whl (28 kB)
+Collecting fonttools==4.69.1 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 566))
+  Downloading fonttools-4.69.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.6/6.6 MB 57.1 MB/s  0:00:00
+Collecting greenlet==3.5.6 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 635))
+  Downloading greenlet-3.5.6-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (670 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 670.8/670.8 kB 73.9 MB/s  0:00:00
+Collecting h11==0.16.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 718))
+  Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Collecting hypothesis==6.170.17 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 724))
+  Downloading hypothesis-6.170.17-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 69.4 MB/s  0:00:00
+Collecting idna==3.20 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 809))
+  Downloading idna-3.20-py3-none-any.whl (69 kB)
+Collecting iniconfig==2.3.1 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 816))
+  Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Collecting ipykernel==7.4.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 822))
+  Downloading ipykernel-7.4.0-py3-none-any.whl (123 kB)
+Collecting ipython==9.19.1 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 826))
+  Downloading ipython-9.19.1-py3-none-any.whl (649 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 649.9/649.9 kB 12.8 MB/s  0:00:00
+Collecting ipython-pygments-lexers==1.1.1 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 832))
+  Downloading ipython_pygments_lexers-1.1.1-py3-none-any.whl (8.1 kB)
+Collecting itsdangerous==2.2.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 838))
+  Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Collecting jedi==0.20.1 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 844))
+  Downloading jedi-0.20.1-py2.py3-none-any.whl (4.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 57.7 MB/s  0:00:00
+Collecting jinja2==3.1.6 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 850))
+  Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Collecting jsonschema==4.26.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 857))
+  Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+Collecting jsonschema-specifications==2025.9.1 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 864))
+  Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+Collecting jupyter-client==8.10.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 870))
+  Downloading jupyter_client-8.10.0-py3-none-any.whl (110 kB)
+Collecting jupyter-core==5.9.1 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 877))
+  Downloading jupyter_core-5.9.1-py3-none-any.whl (29 kB)
+Collecting kiwisolver==1.5.1 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 886))
+  Downloading kiwisolver-1.5.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 60.3 MB/s  0:00:00
+Collecting llvmlite==0.50.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1031))
+  Downloading llvmlite-0.50.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (59.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 59.7/59.7 MB 39.4 MB/s  0:00:01
+Collecting markupsafe==3.0.4 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1071))
+  Downloading markupsafe-3.0.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (23 kB)
+Collecting matplotlib==3.11.2 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1226))
+  Downloading matplotlib-3.11.2-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (11.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.0/11.0 MB 34.1 MB/s  0:00:00
+Collecting matplotlib-inline==0.2.2 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1281))
+  Downloading matplotlib_inline-0.2.2-py3-none-any.whl (9.5 kB)
+Collecting narwhals==2.29.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1288))
+  Downloading narwhals-2.29.0-py3-none-any.whl (501 kB)
+Collecting nbclient==0.11.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1295))
+  Downloading nbclient-0.11.0-py3-none-any.whl (25 kB)
+Collecting nbformat==5.11.1 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1299))
+  Downloading nbformat-5.11.1-py3-none-any.whl (79 kB)
+Collecting nest-asyncio2==1.7.4 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1305))
+  Downloading nest_asyncio2-1.7.4-py3-none-any.whl (8.5 kB)
+Collecting numba==0.68.1 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1311))
+  Downloading numba-0.68.1-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (3.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.9/3.9 MB 43.5 MB/s  0:00:00
+Collecting numpy==2.5.5 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1345))
+  Downloading numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 47.6 MB/s  0:00:00
+Collecting packaging==26.4 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1421))
+  Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Collecting pandas==3.1.1 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1432))
+  Downloading pandas-3.1.1-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 36.7 MB/s  0:00:00
+Collecting parso==0.8.7 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1494))
+  Downloading parso-0.8.7-py2.py3-none-any.whl (107 kB)
+Collecting pexpect==4.9.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1500))
+  Downloading pexpect-4.9.0-py2.py3-none-any.whl (63 kB)
+Collecting pillow==13.0.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1506))
+  Downloading pillow-13.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 29.3 MB/s  0:00:00
+Collecting platformdirs==4.14.8 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1594))
+  Downloading platformdirs-4.14.8-py3-none-any.whl (94 kB)
+Collecting playwright==1.65.2 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1600))
+  Downloading playwright-1.65.2-py3-none-manylinux1_x86_64.whl (53.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 53.5/53.5 MB 31.5 MB/s  0:00:01
+Collecting plotly==7.2.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1611))
+  Downloading plotly-7.2.0-py3-none-any.whl (9.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.7/9.7 MB 41.1 MB/s  0:00:00
+Collecting pluggy==1.7.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1615))
+  Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Collecting prompt-toolkit==3.0.53 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1621))
+  Downloading prompt_toolkit-3.0.53-py3-none-any.whl (392 kB)
+Collecting protobuf==7.36.2 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1627))
+  Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl (343 kB)
+Collecting psutil==7.2.2 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1639))
+  Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+Collecting ptyprocess==0.7.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1664))
+  Downloading ptyprocess-0.7.0-py2.py3-none-any.whl (13 kB)
+Collecting pure-eval==0.2.4 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1670))
+  Downloading pure_eval-0.2.4-py3-none-any.whl (11 kB)
+Collecting pyarrow==26.0.1 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1676))
+  Downloading pyarrow-26.0.1-cp314-cp314-manylinux_2_28_x86_64.whl (55.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 55.1/55.1 MB 46.0 MB/s  0:00:01
+Collecting pycparser==3.12 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1730))
+  Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+Collecting pydeck==0.9.3 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1736))
+  Downloading pydeck-0.9.3-py2.py3-none-any.whl (11.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.4/11.4 MB 34.0 MB/s  0:00:00
+Collecting pygments==2.21.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1742))
+  Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 49.3 MB/s  0:00:00
+Collecting pyparsing==3.3.3 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1750))
+  Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Collecting pytest==9.2.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1756))
+  Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Collecting python-dateutil==4.0.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1760))
+  Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Collecting python-multipart==0.0.34 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1768))
+  Downloading python_multipart-0.0.34-py3-none-any.whl (32 kB)
+Collecting pyzmq==27.3.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1774))
+  Downloading pyzmq-27.3.0-cp312-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (855 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 855.2/855.2 kB 52.6 MB/s  0:00:00
+Collecting reedsolo==1.7.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1871))
+  Downloading reedsolo-1.7.0-py3-none-any.whl (32 kB)
+Collecting referencing==0.37.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1875))
+  Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+Collecting requests==2.34.2 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1882))
+  Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Collecting rpds-py==2026.9.1 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 1888))
+  Downloading rpds_py-2026.9.1-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (371 kB)
+Collecting scapy==2.8.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 2021))
+  Downloading scapy-2.8.0-py3-none-any.whl (2.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.8/2.8 MB 44.4 MB/s  0:00:00
+Collecting scipy==1.18.1 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 2025))
+  Downloading scipy-1.18.1-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 36.3 MB/s  0:00:00
+Collecting sortedcontainers==2.4.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 2088))
+  Downloading sortedcontainers-2.4.0-py2.py3-none-any.whl (29 kB)
+Collecting stack-data==0.6.3 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 2094))
+  Downloading stack_data-0.6.3-py3-none-any.whl (24 kB)
+Collecting starlette==1.10.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 2100))
+  Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+Collecting streamlit==1.67.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 2106))
+  Downloading streamlit-1.67.0-py3-none-any.whl (11.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.2/11.2 MB 28.9 MB/s  0:00:00
+Collecting tornado==6.6.1 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 2110))
+  Downloading tornado-6.6.1-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (534 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 534.5/534.5 kB 36.2 MB/s  0:00:00
+Collecting traitlets==5.16.1 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 2158))
+  Downloading traitlets-5.16.1-py3-none-any.whl (86 kB)
+Collecting typing-extensions==4.16.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 2170))
+  Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Collecting tzdata==2026.6 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 2179))
+  Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Collecting urllib3==2.8.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 2185))
+  Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+Collecting uv==0.13.10 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 2191))
+  Downloading uv-0.13.10-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (17.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 17.7/17.7 MB 38.7 MB/s  0:00:00
+Collecting uvicorn==0.54.0 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 2212))
+  Downloading uvicorn-0.54.0-py3-none-any.whl (87 kB)
+Collecting watchdog==7.1.1 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 2218))
+  Downloading watchdog-7.1.1-py3-none-manylinux_2_17_x86_64.whl (116 kB)
+Collecting wcwidth==0.9.5 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 2266))
+  Downloading wcwidth-0.9.5-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (822 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 822.7/822.7 kB 66.1 MB/s  0:00:00
+Collecting websockets==17.4 (from -r <SNAPSHOT>/gui/requirements-hashed.lock (line 2299))
+  Downloading websockets-17.4-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (226 kB)
+Installing collected packages: sortedcontainers, reedsolo, pure-eval, ptyprocess, websockets, wcwidth, watchdog, uv, urllib3, tzdata, typing-extensions, traitlets, tornado, scapy, rpds-py, pyzmq, python-multipart, pyparsing, pygments, pycparser, pyarrow, psutil, protobuf, pluggy, platformdirs, pillow, pexpect, parso, packaging, numpy, nest-asyncio2, narwhals, markupsafe, llvmlite, kiwisolver, itsdangerous, iniconfig, idna, hypothesis, h11, greenlet, fonttools, fastjsonschema, executing, debugpy, cycler, comm, click, charset-normalizer, certifi, audioop-lts, attrs, asttokens, uvicorn, stack-data, scipy, requests, referencing, python-dateutil, pytest, prompt-toolkit, plotly, playwright, numba, matplotlib-inline, jupyter-core, jinja2, jedi, ipython-pygments-lexers, contourpy, cffi, anyio, starlette, pydeck, pandas, matplotlib, jupyter-client, jsonschema-specifications, ipython, cryptography, jsonschema, ipykernel, nbformat, altair, streamlit, nbclient
+
+Successfully installed altair-6.3.0 anyio-4.16.0 asttokens-3.0.2 attrs-26.1.0 audioop-lts-0.2.2 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 comm-0.2.3 contourpy-1.4.0 cryptography-50.0.2 cycler-0.12.1 debugpy-1.8.22 executing-2.3.0 fastjsonschema-2.22.3 fonttools-4.69.1 greenlet-3.5.6 h11-0.16.0 hypothesis-6.170.17 idna-3.20 iniconfig-2.3.1 ipykernel-7.4.0 ipython-9.19.1 ipython-pygments-lexers-1.1.1 itsdangerous-2.2.0 jedi-0.20.1 jinja2-3.1.6 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 jupyter-client-8.10.0 jupyter-core-5.9.1 kiwisolver-1.5.1 llvmlite-0.50.0 markupsafe-3.0.4 matplotlib-3.11.2 matplotlib-inline-0.2.2 narwhals-2.29.0 nbclient-0.11.0 nbformat-5.11.1 nest-asyncio2-1.7.4 numba-0.68.1 numpy-2.5.5 packaging-26.4 pandas-3.1.1 parso-0.8.7 pexpect-4.9.0 pillow-13.0.0 platformdirs-4.14.8 playwright-1.65.2 plotly-7.2.0 pluggy-1.7.0 prompt-toolkit-3.0.53 protobuf-7.36.2 psutil-7.2.2 ptyprocess-0.7.0 pure-eval-0.2.4 pyarrow-26.0.1 pycparser-3.12 pydeck-0.9.3 pygments-2.21.0 pyparsing-3.3.3 pytest-9.2.0 python-dateutil-4.0.0 python-multipart-0.0.34 pyzmq-27.3.0 reedsolo-1.7.0 referencing-0.37.0 requests-2.34.2 rpds-py-2026.9.1 scapy-2.8.0 scipy-1.18.1 sortedcontainers-2.4.0 stack-data-0.6.3 starlette-1.10.0 streamlit-1.67.0 tornado-6.6.1 traitlets-5.16.1 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 uv-0.13.10 uvicorn-0.54.0 watchdog-7.1.1 wcwidth-0.9.5 websockets-17.4
+FR: Téléchargement de espeak-ng-1.52.0-source.tar.gz, tentative 1/2 : https://github.com/espeak-ng/espeak-ng/archive/refs/tags/1.52.0.tar.gz
+EN: Downloading espeak-ng-1.52.0-source.tar.gz, attempt 1/2: https://github.com/espeak-ng/espeak-ng/archive/refs/tags/1.52.0.tar.gz
+FR: SHA-256 vérifié : espeak-ng-1.52.0-source.tar.gz.
+EN: SHA-256 verified: espeak-ng-1.52.0-source.tar.gz.
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Looking for mkstemp
+-- Looking for mkstemp - found
+-- Configuration:
+--   shared: OFF
+--   mbrola: OFF (MBROLA_BIN-NOTFOUND)
+--   libsonic: OFF (SONIC_LIB-NOTFOUND SONIC_INC-NOTFOUND)
+--   libpcaudio: OFF (PCAUDIO_LIB-NOTFOUND PCAUDIO_INC-NOTFOUND)
+--   klatt: ON
+--   speech-player: ON
+--   async: OFF
+-- Configuring done
+-- Generating done
+-- Build files have been written to: <SNAPSHOT>/.private/r6/espeak-build
+[  1%] Building C object src/ucd-tools/CMakeFiles/ucd.dir/src/case.c.o
+[  2%] Building CXX object src/speechPlayer/CMakeFiles/speechPlayer.dir/src/frame.cpp.o
+[  3%] Building C object src/ucd-tools/CMakeFiles/ucd.dir/src/categories.c.o
+[  3%] Building C object src/ucd-tools/CMakeFiles/ucd.dir/src/ctype.c.o
+[  4%] Building C object src/ucd-tools/CMakeFiles/ucd.dir/src/proplist.c.o
+[  4%] Building CXX object src/speechPlayer/CMakeFiles/speechPlayer.dir/src/speechPlayer.cpp.o
+[  4%] Building C object src/ucd-tools/CMakeFiles/ucd.dir/src/scripts.c.o
+[  5%] Building CXX object src/speechPlayer/CMakeFiles/speechPlayer.dir/src/speechWaveGenerator.cpp.o
+[  6%] Building C object src/ucd-tools/CMakeFiles/ucd.dir/src/tostring.c.o
+[  7%] Linking C static library libucd.a
+[  7%] Built target ucd
+[  8%] Linking CXX static library libspeechPlayer.a
+[  8%] Built target speechPlayer
+[  9%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/mnemonics.c.o
+[  9%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/common.c.o
+[  9%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/error.c.o
+[ 10%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/ieee80.c.o
+[ 11%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/compiledata.c.o
+[ 11%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/compiledict.c.o
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c: In function ‘LoadSpect’:
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:923:47: warning: ‘%s’ directive output may be truncated writing up to 199 bytes into a region of size 180 [-Wformat-truncation=]
+  923 |         snprintf(filename, sizeof(filename), "%s/%s", ctx->phsrc, path);
+      |                                               ^~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:923:9: note: ‘snprintf’ output 2 or more bytes (assuming 201) into a destination of size 180
+  923 |         snprintf(filename, sizeof(filename), "%s/%s", ctx->phsrc, path);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c: In function ‘CompilePhonemeFiles’:
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2276:42: warning: ‘%s’ directive writing up to 255 bytes into a region of size between 80 and 279 [-Wformat-overflow=]
+ 2276 |                         sprintf(buf, "%s/%s", ctx->phsrc, ctx->item_string);
+      |                                          ^~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2276:25: note: ‘sprintf’ output between 2 and 456 bytes into a destination of size 280
+ 2276 |                         sprintf(buf, "%s/%s", ctx->phsrc, ctx->item_string);
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c: In function ‘espeak_ng_CompilePhonemeDataPath’:
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2366:27: warning: ‘/phonemes’ directive writing 9 bytes into a region of size between 1 and 200 [-Wformat-overflow=]
+ 2366 |         sprintf(fname, "%s/phonemes", ctx->phsrc);
+      |                           ^~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2366:9: note: ‘sprintf’ output between 10 and 209 bytes into a destination of size 200
+ 2366 |         sprintf(fname, "%s/phonemes", ctx->phsrc);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2374:28: warning: ‘%s’ directive writing 17 bytes into a region of size between 0 and 199 [-Wformat-overflow=]
+ 2374 |         sprintf(fname, "%s/%s", phdst, "phondata-manifest");
+      |                            ^~          ~~~~~~~~~~~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2374:9: note: ‘sprintf’ output between 19 and 218 bytes into a destination of size 200
+ 2374 |         sprintf(fname, "%s/%s", phdst, "phondata-manifest");
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2392:28: warning: ‘%s’ directive writing 8 bytes into a region of size between 0 and 199 [-Wformat-overflow=]
+ 2392 |         sprintf(fname, "%s/%s", phdst, "phondata");
+      |                            ^~          ~~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2392:9: note: ‘sprintf’ output between 10 and 209 bytes into a destination of size 200
+ 2392 |         sprintf(fname, "%s/%s", phdst, "phondata");
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2402:28: warning: ‘%s’ directive writing 9 bytes into a region of size between 0 and 199 [-Wformat-overflow=]
+ 2402 |         sprintf(fname, "%s/%s", phdst, "phonindex");
+      |                            ^~          ~~~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2402:9: note: ‘sprintf’ output between 11 and 210 bytes into a destination of size 200
+ 2402 |         sprintf(fname, "%s/%s", phdst, "phonindex");
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2413:28: warning: ‘%s’ directive writing 7 bytes into a region of size between 0 and 199 [-Wformat-overflow=]
+ 2413 |         sprintf(fname, "%s/%s", phdst, "phontab");
+      |                            ^~          ~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2413:9: note: ‘sprintf’ output between 9 and 208 bytes into a destination of size 200
+ 2413 |         sprintf(fname, "%s/%s", phdst, "phontab");
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2425:27: warning: ‘/compile_prog_log’ directive writing 17 bytes into a region of size between 1 and 200 [-Wformat-overflow=]
+ 2425 |         sprintf(fname, "%s/compile_prog_log", ctx->phsrc);
+      |                           ^~~~~~~~~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2425:9: note: ‘sprintf’ output between 18 and 217 bytes into a destination of size 200
+ 2425 |         sprintf(fname, "%s/compile_prog_log", ctx->phsrc);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledict.c: In function ‘espeak_ng_CompileDictionary’:
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledict.c:1556:30: warning: ‘rules.txt’ directive writing 9 bytes into a region of size between 6 and 205 [-Wformat-overflow=]
+ 1556 |         sprintf(fname_in, "%srules.txt", path);
+      |                              ^~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/compiledict.c:1556:9: note: ‘sprintf’ output between 10 and 209 bytes into a destination of size 205
+ 1556 |         sprintf(fname_in, "%srules.txt", path);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 12%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/dictionary.c.o
+[ 12%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/encoding.c.o
+[ 13%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/intonation.c.o
+[ 14%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/langopts.c.o
+[ 14%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/numbers.c.o
+[ 15%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/phoneme.c.o
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/numbers.c: In function ‘LookupNum3’:
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/numbers.c:1329:60: warning: ‘%s’ directive writing up to 19 bytes into a region of size between 0 and 49 [-Wformat-overflow=]
+ 1329 |                                 sprintf(ph_thousands, "%s%c%s%c", ph_digits, phonEND_WORD, ph_10T, phonEND_WORD);
+      |                                                            ^~                              ~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/numbers.c:1329:33: note: ‘sprintf’ output between 3 and 71 bytes into a destination of size 50
+ 1329 |                                 sprintf(ph_thousands, "%s%c%s%c", ph_digits, phonEND_WORD, ph_10T, phonEND_WORD);
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/numbers.c:1327:60: warning: ‘%s’ directive writing up to 49 bytes into a region of size between 30 and 49 [-Wformat-overflow=]
+ 1327 |                                 sprintf(ph_thousands, "%s%c%s%c", ph_10T, phonEND_WORD, ph_digits, phonEND_WORD);
+      |                                                            ^~                           ~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/numbers.c:1327:33: note: ‘sprintf’ output between 3 and 71 bytes into a destination of size 50
+ 1327 |                                 sprintf(ph_thousands, "%s%c%s%c", ph_10T, phonEND_WORD, ph_digits, phonEND_WORD);
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/numbers.c:1393:36: warning: ‘%s’ directive writing up to 49 bytes into a region of size between 40 and 100 [-Wformat-overflow=]
+ 1393 |                 sprintf(buf1, "%s%s%s%s", ph_thousands, ph_thousand_and, ph_digits, ph_100);
+      |                                    ^~                                    ~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/numbers.c:1393:17: note: ‘sprintf’ output between 1 and 129 bytes into a destination of size 100
+ 1393 |                 sprintf(buf1, "%s%s%s%s", ph_thousands, ph_thousand_and, ph_digits, ph_100);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/numbers.c: In function ‘TranslateNumber_1’:
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/numbers.c:1572:63: warning: ‘sprintf’ may write a terminating nul past the end of the destination [-Wformat-overflow=]
+ 1572 |                                         sprintf(string, "_x#%s", suffix);
+      |                                                               ^
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/numbers.c:1572:41: note: ‘sprintf’ output between 4 and 33 bytes into a destination of size 32
+ 1572 |                                         sprintf(string, "_x#%s", suffix);
+      |                                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 15%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/phonemelist.c.o
+[ 16%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/readclause.c.o
+[ 16%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/setlengths.c.o
+[ 17%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/soundicon.c.o
+[ 18%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/spect.c.o
+[ 18%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/ssml.c.o
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/ssml.c: In function ‘ParseSsmlReference’:
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/ssml.c:1015:50: warning: format ‘%x’ expects argument of type ‘unsigned int *’, but argument 3 has type ‘int *’ [-Wformat=]
+ 1015 |                         return sscanf(&ref[2], "%x", c1);
+      |                                                 ~^   ~~
+      |                                                  |   |
+      |                                                  |   int *
+      |                                                  unsigned int *
+      |                                                 %x
+[ 19%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/synthdata.c.o
+[ 19%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/synthesize.c.o
+[ 20%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/tr_languages.c.o
+[ 21%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/translate.c.o
+[ 21%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/translateword.c.o
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/translateword.c: In function ‘TranslateLetter’:
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/translateword.c:1020:39: warning: ‘%s’ directive writing up to 29 bytes into a region of size between 0 and 79 [-Wformat-overflow=]
+ 1020 |                 sprintf(ph_buf2, "%c%s%s%s", 0xff, ph_alphabet, capital, ph_buf); // the 0xff marker will be removed or replaced in SetSpellingStress()
+      |                                       ^~                        ~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/translateword.c:1020:17: note: ‘sprintf’ output between 2 and 189 bytes into a destination of size 80
+ 1020 |                 sprintf(ph_buf2, "%c%s%s%s", 0xff, ph_alphabet, capital, ph_buf); // the 0xff marker will be removed or replaced in SetSpellingStress()
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/translateword.c:1018:39: warning: ‘%s’ directive writing up to 79 bytes into a region of size between 0 and 79 [-Wformat-overflow=]
+ 1018 |                 sprintf(ph_buf2, "%c%s%s%s", 0xff, ph_alphabet, ph_buf, capital);
+      |                                       ^~                        ~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/translateword.c:1018:17: note: ‘sprintf’ output between 2 and 189 bytes into a destination of size 80
+ 1018 |                 sprintf(ph_buf2, "%c%s%s%s", 0xff, ph_alphabet, ph_buf, capital);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 22%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/voices.c.o
+[ 22%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/wavegen.c.o
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/voices.c: In function ‘LoadVoice’:
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/voices.c:460:33: warning: ‘%s’ directive writing up to 39 bytes into a region of size between 19 and 190 [-Wformat-overflow=]
+  460 |                 sprintf(buf, "%s%s", path_voices, voicename); // look in the main voices directory
+      |                                 ^~                ~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/voices.c:460:17: note: ‘sprintf’ output between 1 and 211 bytes into a destination of size 190
+  460 |                 sprintf(buf, "%s%s", path_voices, voicename); // look in the main voices directory
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/voices.c:464:41: warning: ‘%s’ directive writing up to 39 bytes into a region of size between 19 and 190 [-Wformat-overflow=]
+  464 |                         sprintf(buf, "%s%s", path_voices, voicename); // look in the main languages directory
+      |                                         ^~                ~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/voices.c:464:25: note: ‘sprintf’ output between 1 and 211 bytes into a destination of size 190
+  464 |                         sprintf(buf, "%s%s", path_voices, voicename); // look in the main languages directory
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/voices.c: In function ‘SetVoiceScores’:
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/voices.c:969:41: warning: ‘%s’ directive writing up to 79 bytes into a region of size between 73 and 232 [-Wformat-overflow=]
+  969 |                 sprintf(buf, "%s/voices/%s", path_home, language);
+      |                                         ^~              ~~~~~~~~
+<SNAPSHOT>/.private/r6/espeak-source/espeak-ng-1.52.0/src/libespeak-ng/voices.c:969:17: note: ‘sprintf’ output between 9 and 247 bytes into a destination of size 240
+  969 |                 sprintf(buf, "%s/voices/%s", path_home, language);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 23%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/speech.c.o
+[ 24%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/espeak_api.c.o
+[ 24%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/klatt.c.o
+[ 25%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/sPlayer.c.o
+[ 25%] Linking CXX static library libespeak-ng.a
+[ 25%] Built target espeak-ng
+[ 26%] Building C object src/CMakeFiles/espeak-ng-bin.dir/espeak-ng.c.o
+[ 27%] Linking CXX executable espeak-ng
+[ 27%] Built target espeak-ng-bin
+[ 27%] Link espeak-ng to compat names
+[ 27%] Compile intonations
+Compiled 34 intonation tunes: 0 errors.
+[ 28%] Compile phonemes
+[ 28%] Built target speak-ng
+Compiling phoneme data: <SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/../phsource/phonemes
+
+Refs 4753,  Reused 3776
+Compiled phonemes: 0 errors.
+[ 29%] Generating espeak-ng-data/am_dict
+[ 29%] Generating espeak-ng-data/af_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/am_dict'
+Using phonemetable: 'am'
+Compiling: 'am_list'
+	31 entries
+Compiling: 'am_emoji'
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/af_dict'
+Using phonemetable: 'af'
+Compiling: 'af_list'
+	1639 entries
+Compiling: 'am_rules'
+	345 rules, 7 groups (0)
+
+	1584 entries
+Compiling: 'af_emoji'
+	1639 entries
+Compiling: 'af_rules'
+[ 29%] Generating espeak-ng-data/an_dict
+	5202 rules, 60 groups (0)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/an_dict'
+Using phonemetable: 'an'
+Compiling: 'an_list'
+[ 30%] Generating espeak-ng-data/ar_dict
+	484 entries
+Compiling: 'an_rules'
+	184 rules, 29 groups (0)
+
+[ 30%] Generating espeak-ng-data/as_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/ar_dict'
+Using phonemetable: 'ar'
+Compiling: 'ar_listx'
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/as_dict'
+Using phonemetable: 'as'
+Compiling: 'as_list'
+	209 entries
+Compiling: 'as_rules'
+	146 rules, 66 groups (66)
+
+[ 31%] Generating espeak-ng-data/az_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/az_dict'
+Using phonemetable: 'az'
+Compiling: 'az_list'
+	84 entries
+Compiling: 'az_emoji'
+	1639 entries
+Compiling: 'az_rules'
+	58 rules, 34 groups (0)
+
+[ 32%] Generating espeak-ng-data/ba_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/ba_dict'
+Using phonemetable: 'ba'
+Compiling: 'ba_list'
+	70 entries
+Compiling: 'ba_rules'
+	52 rules, 44 groups (0)
+
+[ 32%] Generating espeak-ng-data/be_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/be_dict'
+Using phonemetable: 'be'
+Compiling: 'be_list'
+	77 entries
+Compiling: 'be_rules'
+	83 rules, 33 groups (32)
+
+[ 33%] Generating espeak-ng-data/bg_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/bg_dict'
+Using phonemetable: 'bg'
+Compiling: 'bg_listx'
+	2790 entries
+Compiling: 'bg_list'
+	231 entries
+Compiling: 'bg_emoji'
+	1639 entries
+Compiling: 'bg_rules'
+	118 rules, 31 groups (30)
+
+[ 33%] Generating espeak-ng-data/bn_dict
+	30089 entries
+Compiling: 'ar_list'
+	252 entries
+Compiling: 'ar_emoji'
+	1639 entries
+Compiling: 'ar_rules'
+	383 rules, 39 groups (37)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/bn_dict'
+Using phonemetable: 'bn'
+Compiling: 'bn_list'
+	380 entries
+Compiling: 'bn_emoji'
+	1639 entries
+Compiling: 'bn_rules'
+	168 rules, 68 groups (67)
+
+[ 34%] Generating espeak-ng-data/bpy_dict
+[ 35%] Generating espeak-ng-data/bs_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/bpy_dict'
+Using phonemetable: 'bpy'
+Compiling: 'bpy_list'
+	179 entries
+Compiling: 'bpy_rules'
+	212 rules, 63 groups (63)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/bs_dict'
+Using phonemetable: 'hr'
+Compiling: 'bs_list'
+	613 entries
+Compiling: 'bs_emoji'
+[ 35%] Generating espeak-ng-data/ca_dict
+	1635 entries
+Compiling: 'bs_rules'
+	112 rules, 34 groups (0)
+
+[ 36%] Generating espeak-ng-data/chr_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/ca_dict'
+Using phonemetable: 'ca'
+Compiling: 'ca_list'
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/chr_dict'
+Using phonemetable: 'chr'
+Compiling: 'chr_list'
+	0 entries
+Compiling: 'chr_rules'
+	198 rules, 27 groups (0)
+
+[ 36%] Generating espeak-ng-data/cmn_dict
+	18455 entries
+Compiling: 'ca_emoji'
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/cmn_dict'
+Using phonemetable: 'cmn'
+Compiling: 'cmn_list'
+	1639 entries
+	3860 entries
+Compiling: 'cmn_listx'
+Compiling: 'ca_rules'
+	965 rules, 32 groups (0)
+
+[ 37%] Generating espeak-ng-data/cs_dict
+	77860 entries
+Compiling: 'cmn_emoji'
+	1639 entries
+Compiling: 'cmn_rules'
+	136 rules, 28 groups (0)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/cs_dict'
+Using phonemetable: 'cs'
+Compiling: 'cs_list'
+	357 entries
+Compiling: 'cs_emoji'
+	1689 entries
+Compiling: 'cs_rules'
+	506 rules, 48 groups (0)
+
+[ 37%] Generating espeak-ng-data/cy_dict
+[ 38%] Generating espeak-ng-data/cv_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/cv_dict'
+Using phonemetable: 'cv'
+Compiling: 'cv_list'
+	0 entries
+Compiling: 'cv_rules'
+	39 rules, 37 groups (0)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/cy_dict'
+Using phonemetable: 'cy'
+Compiling: 'cy_list'
+	166 entries
+Compiling: 'cy_emoji'
+	1636 entries
+Compiling: 'cy_rules'
+	210 rules, 27 groups (0)
+
+[ 39%] Generating espeak-ng-data/da_dict
+[ 39%] Generating espeak-ng-data/de_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/da_dict'
+Using phonemetable: 'da'
+Compiling: 'da_list'
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/de_dict'
+Using phonemetable: 'de'
+Compiling: 'de_list'
+	11152 entries
+Compiling: 'da_emoji'
+	1639 entries
+Compiling: 'da_rules'
+	998 entries
+Compiling: 'de_emoji'
+	1688 entries
+Compiling: 'de_rules'
+	1330 rules, 34 groups (0)
+
+[ 40%] Generating espeak-ng-data/el_dict
+	9269 rules, 56 groups (0)
+
+[ 41%] Generating espeak-ng-data/en_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/el_dict'
+Using phonemetable: 'el'
+Compiling: 'el_list'
+	379 entries
+Compiling: 'el_emoji'
+	1639 entries
+Compiling: 'el_rules'
+	182 rules, 27 groups (26)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/en_dict'
+Using phonemetable: 'en'
+Compiling: 'en_list'
+[ 41%] Generating espeak-ng-data/eo_dict
+	5560 entries
+Compiling: 'en_emoji'
+	1690 entries
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/eo_dict'
+Using phonemetable: 'eo'
+Compiling: 'eo_list'
+Compiling: 'en_rules'
+	242 entries
+Compiling: 'eo_rules'
+	130 rules, 27 groups (0)
+
+[ 42%] Generating espeak-ng-data/es_dict
+	6793 rules, 104 groups (0)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/es_dict'
+Using phonemetable: 'es'
+Compiling: 'es_list'
+	371 entries
+Compiling: 'es_emoji'
+	1639 entries
+[ 42%] Generating espeak-ng-data/et_dict
+Compiling: 'es_rules'
+	192 rules, 29 groups (0)
+
+[ 43%] Generating espeak-ng-data/eu_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/et_dict'
+Using phonemetable: 'et'
+Compiling: 'et_list'
+	303 entries
+Compiling: 'et_emoji'
+	1639 entries
+Compiling: 'et_rules'
+	221 rules, 31 groups (0)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/eu_dict'
+Using phonemetable: 'eu'
+Compiling: 'eu_list'
+[ 44%] Generating espeak-ng-data/fa_dict
+	194 entries
+Compiling: 'eu_emoji'
+	1639 entries
+Compiling: 'eu_rules'
+	159 rules, 27 groups (0)
+
+[ 44%] Generating espeak-ng-data/fi_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/fa_dict'
+Using phonemetable: 'fa'
+Compiling: 'fa_list'
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/fi_dict'
+Using phonemetable: 'fi'
+Compiling: 'fi_list'
+	332 entries
+Compiling: 'fi_emoji'
+	1639 entries
+Compiling: 'fi_rules'
+	144 rules, 29 groups (0)
+
+[ 45%] Generating espeak-ng-data/fr_dict
+	13233 entries
+Compiling: 'fa_emoji'
+	1649 entries
+Compiling: 'fa_rules'
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/fr_dict'
+Using phonemetable: 'fr'
+Compiling: 'fr_list'
+	885 entries
+Compiling: 'fr_emoji'
+	1638 entries
+Compiling: 'fr_rules'
+	1207 rules, 33 groups (0)
+
+	3922 rules, 93 groups (45)
+
+[ 46%] Generating espeak-ng-data/gd_dict
+[ 46%] Generating espeak-ng-data/ga_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/gd_dict'
+Using phonemetable: 'gd'
+Compiling: 'gd_list'
+	104 entries
+Compiling: 'gd_emoji'
+	1636 entries
+Compiling: 'gd_rules'
+	252 rules, 35 groups (0)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/ga_dict'
+Using phonemetable: 'ga'
+Compiling: 'ga_list'
+	250 entries
+Compiling: 'ga_emoji'
+	1636 entries
+Compiling: 'ga_rules'
+	481 rules, 34 groups (0)
+
+[ 47%] Generating espeak-ng-data/gn_dict
+[ 47%] Generating espeak-ng-data/grc_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/gn_dict'
+Using phonemetable: 'gn'
+Compiling: 'gn_list'
+	150 entries
+Compiling: 'gn_rules'
+	58 rules, 48 groups (0)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/grc_dict'
+Using phonemetable: 'grc'
+Compiling: 'grc_list'
+	22 entries
+Compiling: 'grc_rules'
+	136 rules, 55 groups (27)
+
+[ 48%] Generating espeak-ng-data/gu_dict
+[ 48%] Generating espeak-ng-data/hak_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/hak_dict'
+Using phonemetable: 'hak'
+Compiling: 'hak_list'
+	22 entries
+Compiling: 'hak_rules'
+	261 rules, 27 groups (0)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/gu_dict'
+Using phonemetable: 'gu'
+Compiling: 'gu_list'
+	174 entries
+Compiling: 'gu_emoji'
+	1639 entries
+Compiling: 'gu_rules'
+	269 rules, 79 groups (77)
+
+[ 49%] Generating espeak-ng-data/haw_dict
+[ 50%] Generating espeak-ng-data/he_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/haw_dict'
+Using phonemetable: 'haw'
+Compiling: 'haw_list'
+	100 entries
+Compiling: 'haw_rules'
+	40 rules, 30 groups (0)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/he_dict'
+Using phonemetable: 'he'
+Compiling: 'he_listx'
+[ 50%] Generating espeak-ng-data/hi_dict
+	197 entries
+Compiling: 'he_list'
+	93 entries
+Compiling: 'he_rules'
+	723 rules, 65 groups (0)
+
+[ 51%] Generating espeak-ng-data/hr_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/hi_dict'
+Using phonemetable: 'hi'
+Compiling: 'hi_list'
+	316 entries
+Compiling: 'hi_emoji'
+	1639 entries
+Compiling: 'hi_rules'
+	301 rules, 87 groups (86)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/hr_dict'
+Using phonemetable: 'hr'
+Compiling: 'hr_list'
+	613 entries
+Compiling: 'hr_emoji'
+	1639 entries
+Compiling: 'hr_rules'
+	112 rules, 34 groups (0)
+
+[ 51%] Generating espeak-ng-data/ht_dict
+[ 52%] Generating espeak-ng-data/hu_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/ht_dict'
+Using phonemetable: 'ht'
+Compiling: 'ht_list'
+	50 entries
+Compiling: 'ht_rules'
+	36 rules, 32 groups (0)
+
+[ 53%] Generating espeak-ng-data/hy_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/hu_dict'
+Using phonemetable: 'hu'
+Compiling: 'hu_list'
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/hy_dict'
+Using phonemetable: 'hy'
+Compiling: 'hy_list'
+	170 entries
+Compiling: 'hy_emoji'
+	5335 entries
+Compiling: 'hu_emoji'
+	1639 entries
+Compiling: 'hy_rules'
+	96 rules, 38 groups (38)
+
+	1639 entries
+Compiling: 'hu_rules'
+[ 53%] Generating espeak-ng-data/ia_dict
+	5147 rules, 48 groups (0)
+
+[ 54%] Generating espeak-ng-data/id_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/ia_dict'
+Using phonemetable: 'ia'
+Compiling: 'ia_listx'
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/id_dict'
+Using phonemetable: 'id'
+Compiling: 'id_list'
+	132 entries
+Compiling: 'id_emoji'
+	1639 entries
+Compiling: 'id_rules'
+	78 rules, 27 groups (0)
+
+[ 55%] Generating espeak-ng-data/io_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/io_dict'
+Using phonemetable: 'eo'
+Compiling: 'io_list'
+	50 entries
+Compiling: 'io_rules'
+	78 rules, 26 groups (0)
+
+[ 55%] Generating espeak-ng-data/is_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/is_dict'
+Using phonemetable: 'is'
+Compiling: 'is_list'
+	327 entries
+Compiling: 'is_emoji'
+	1639 entries
+Compiling: 'is_rules'
+	205 rules, 37 groups (0)
+
+[ 56%] Generating espeak-ng-data/it_dict
+	15620 entries
+Compiling: 'ia_list'
+	90 entries
+Compiling: 'ia_rules'
+	79 rules, 26 groups (0)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/it_dict'
+Using phonemetable: 'it'
+Compiling: 'it_listx'
+[ 57%] Generating espeak-ng-data/ja_dict
+	4309 entries
+Compiling: 'it_list'
+	5230 entries
+Compiling: 'it_emoji'
+	1639 entries
+Compiling: 'it_rules'
+	714 rules, 30 groups (0)
+
+[ 57%] Generating espeak-ng-data/jbo_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/ja_dict'
+Using phonemetable: 'ja'
+Compiling: 'ja_list'
+	23 entries
+Compiling: 'ja_emoji'
+	1639 entries
+Compiling: 'ja_rules'
+	457 rules, 53 groups (0)
+
+[ 58%] Generating espeak-ng-data/ka_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/jbo_dict'
+Using phonemetable: 'jbo'
+Compiling: 'jbo_list'
+	85 entries
+Compiling: 'jbo_rules'
+	64 rules, 27 groups (0)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/ka_dict'
+Using phonemetable: 'ka'
+Compiling: 'ka_list'
+	148 entries
+Compiling: 'ka_emoji'
+	1639 entries
+Compiling: 'ka_rules'
+	50 rules, 44 groups (43)
+
+[ 58%] Generating espeak-ng-data/kk_dict
+[ 59%] Generating espeak-ng-data/kl_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/kk_dict'
+Using phonemetable: 'kk'
+Compiling: 'kk_list'
+	51 entries
+Compiling: 'kk_emoji'
+	0 entries
+Compiling: 'kk_rules'
+	42 rules, 42 groups (36)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/kl_dict'
+Using phonemetable: 'kl'
+Compiling: 'kl_list'
+	102 entries
+Compiling: 'kl_rules'
+	80 rules, 30 groups (0)
+
+[ 60%] Generating espeak-ng-data/kn_dict
+[ 61%] Generating espeak-ng-data/kok_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/kn_dict'
+Using phonemetable: 'kn'
+Compiling: 'kn_list'
+	262 entries
+Compiling: 'kn_emoji'
+	1639 entries
+Compiling: 'kn_rules'
+	115 rules, 55 groups (50)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/kok_dict'
+Using phonemetable: 'kok'
+Compiling: 'kok_list'
+	189 entries
+Compiling: 'kok_rules'
+[ 61%] Generating espeak-ng-data/ko_dict
+	337 rules, 88 groups (0)
+
+[ 61%] Generating espeak-ng-data/ku_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/ko_dict'
+Using phonemetable: 'ko'
+Compiling: 'ko_list'
+	133 entries
+Compiling: 'ko_emoji'
+	1639 entries
+Compiling: 'ko_rules'
+	128 rules, 68 groups (40)
+
+[ 62%] Generating espeak-ng-data/ky_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/ku_dict'
+Using phonemetable: 'ku'
+Compiling: 'ku_list'
+	106 entries
+Compiling: 'ku_rules'
+	46 rules, 32 groups (0)
+
+[ 63%] Generating espeak-ng-data/la_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/ky_dict'
+Using phonemetable: 'ky'
+Compiling: 'ky_list'
+	131 entries
+Compiling: 'ky_emoji'
+	1636 entries
+Compiling: 'ky_rules'
+	113 rules, 33 groups (0)
+
+[ 63%] Generating espeak-ng-data/lb_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/la_dict'
+Using phonemetable: 'la'
+Compiling: 'la_list'
+	215 entries
+Compiling: 'la_rules'
+	113 rules, 31 groups (0)
+
+[ 64%] Generating espeak-ng-data/lfn_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/lb_dict'
+Using phonemetable: 'lb'
+Compiling: 'lb_list'
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/lfn_dict'
+Using phonemetable: 'base2'
+Compiling: 'lfn_list'
+	127 entries
+Compiling: 'lfn_rules'
+	76 rules, 27 groups (0)
+
+[ 64%] Generating espeak-ng-data/lt_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/lt_dict'
+Using phonemetable: 'lt'
+Compiling: 'lt_list'
+	167 entries
+Compiling: 'lt_emoji'
+	1639 entries
+Compiling: 'lt_rules'
+	210 rules, 38 groups (0)
+
+[ 65%] Generating espeak-ng-data/lv_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/lv_dict'
+Using phonemetable: 'lv'
+Compiling: 'lv_list'
+	887 entries
+Compiling: 'lv_emoji'
+	1639 entries
+Compiling: 'lv_rules'
+	1523 rules, 62 groups (0)
+
+[ 66%] Generating espeak-ng-data/mi_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/mi_dict'
+Using phonemetable: 'mi'
+Compiling: 'mi_list'
+	14 entries
+Compiling: 'mi_rules'
+	27 rules, 18 groups (0)
+
+[ 66%] Generating espeak-ng-data/mk_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/mk_dict'
+Using phonemetable: 'mk'
+Compiling: 'mk_list'
+	188 entries
+Compiling: 'mk_emoji'
+	1636 entries
+Compiling: 'mk_rules'
+	96 rules, 34 groups (31)
+
+[ 67%] Generating espeak-ng-data/ml_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/ml_dict'
+Using phonemetable: 'ml'
+Compiling: 'ml_list'
+	165 entries
+Compiling: 'ml_emoji'
+	1639 entries
+Compiling: 'ml_rules'
+	141 rules, 45 groups (42)
+
+[ 67%] Generating espeak-ng-data/mr_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/mr_dict'
+Using phonemetable: 'mr'
+Compiling: 'mr_list'
+	235 entries
+Compiling: 'mr_emoji'
+	1639 entries
+Compiling: 'mr_rules'
+	298 rules, 87 groups (85)
+
+[ 68%] Generating espeak-ng-data/ms_dict
+	35646 entries
+Compiling: 'lb_emoji'
+	25 entries
+Compiling: 'lb_rules'
+	175 rules, 50 groups (0)
+
+[ 68%] Generating espeak-ng-data/mto_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/ms_dict'
+Using phonemetable: 'id'
+Compiling: 'ms_list'
+	703 entries
+Compiling: 'ms_emoji'
+	1639 entries
+Compiling: 'ms_rules'
+	125 rules, 27 groups (0)
+
+[ 69%] Generating espeak-ng-data/mt_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/mto_dict'
+Using phonemetable: 'mto'
+Compiling: 'mto_list'
+	185 entries
+Compiling: 'mto_rules'
+	56 rules, 23 groups (0)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/mt_dict'
+Using phonemetable: 'mt'
+Compiling: 'mt_list'
+	232 entries
+Compiling: 'mt_rules'
+	99 rules, 31 groups (0)
+
+[ 70%] Generating espeak-ng-data/my_dict
+[ 70%] Generating espeak-ng-data/nci_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/nci_dict'
+Using phonemetable: 'nci'
+Compiling: 'nci_list'
+	16 entries
+Compiling: 'nci_rules'
+	41 rules, 21 groups (0)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/my_dict'
+Using phonemetable: 'my'
+Compiling: 'my_list'
+	11 entries
+Compiling: 'my_emoji'
+	1644 entries
+Compiling: 'my_rules'
+	78 rules, 64 groups (0)
+
+[ 71%] Generating espeak-ng-data/ne_dict
+[ 72%] Generating espeak-ng-data/nl_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/nl_dict'
+Using phonemetable: 'nl'
+Compiling: 'nl_list'
+	1797 entries
+Compiling: 'nl_emoji'
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/ne_dict'
+Using phonemetable: 'ne'
+Compiling: 'ne_list'
+	1690 entries
+Compiling: 'nl_rules'
+	193 entries
+Compiling: 'ne_emoji'
+	1639 entries
+Compiling: 'ne_rules'
+	826 rules, 37 groups (0)
+
+	520 rules, 100 groups (92)
+
+[ 73%] Generating espeak-ng-data/nog_dict
+[ 73%] Generating espeak-ng-data/no_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/nog_dict'
+Using phonemetable: 'nog'
+Compiling: 'nog_list'
+	37 entries
+Compiling: 'nog_rules'
+	180 rules, 33 groups (0)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/no_dict'
+Using phonemetable: 'no'
+Compiling: 'no_list'
+	236 entries
+Compiling: 'no_rules'
+	142 rules, 32 groups (0)
+
+[ 73%] Generating espeak-ng-data/om_dict
+[ 74%] Generating espeak-ng-data/or_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/or_dict'
+Using phonemetable: 'or'
+Compiling: 'or_list'
+	198 entries
+Compiling: 'or_emoji'
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/om_dict'
+Using phonemetable: 'om'
+Compiling: 'om_list'
+	1634 entries
+Compiling: 'or_rules'
+	87 entries
+Compiling: 'om_rules'
+	53 rules, 33 groups (0)
+
+	197 rules, 67 groups (66)
+
+[ 74%] Generating espeak-ng-data/pap_dict
+[ 75%] Generating espeak-ng-data/pa_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/pap_dict'
+Using phonemetable: 'base2'
+Compiling: 'pap_list'
+	86 entries
+Compiling: 'pap_rules'
+	68 rules, 32 groups (0)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/pa_dict'
+Using phonemetable: 'pa'
+Compiling: 'pa_list'
+	196 entries
+Compiling: 'pa_emoji'
+	1636 entries
+Compiling: 'pa_rules'
+[ 75%] Generating espeak-ng-data/piqd_dict
+	283 rules, 68 groups (65)
+
+[ 76%] Generating espeak-ng-data/pl_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/piqd_dict'
+Using phonemetable: 'piqd'
+Compiling: 'piqd_list'
+	36 entries
+Compiling: 'piqd_rules'
+	35 rules, 23 groups (0)
+
+[ 77%] Generating espeak-ng-data/pt_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/pl_dict'
+Using phonemetable: 'pl'
+Compiling: 'pl_list'
+	2956 entries
+Compiling: 'pl_emoji'
+	1639 entries
+Compiling: 'pl_rules'
+	869 rules, 46 groups (0)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/pt_dict'
+Using phonemetable: 'pt-pt'
+Compiling: 'pt_list'
+	2006 entries
+Compiling: 'pt_emoji'
+	1639 entries
+Compiling: 'pt_rules'
+[ 77%] Generating espeak-ng-data/py_dict
+	1105 rules, 39 groups (0)
+
+[ 78%] Generating espeak-ng-data/qdb_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/py_dict'
+Using phonemetable: 'py'
+Compiling: 'py_list'
+	106 entries
+Compiling: 'py_rules'
+	31 rules, 28 groups (0)
+
+[ 79%] Generating espeak-ng-data/quc_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/qdb_dict'
+Using phonemetable: 'qdb'
+Compiling: 'qdb_list'
+	169 entries
+Compiling: 'qdb_rules'
+	38 rules, 25 groups (0)
+
+[ 79%] Generating espeak-ng-data/qu_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/quc_dict'
+Using phonemetable: 'quc'
+Compiling: 'quc_list'
+	10 entries
+Compiling: 'quc_emoji'
+	0 entries
+Compiling: 'quc_rules'
+	35 rules, 27 groups (0)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/qu_dict'
+Using phonemetable: 'qu'
+Compiling: 'qu_list'
+	76 entries
+Compiling: 'qu_rules'
+	39 rules, 28 groups (0)
+
+[ 79%] Generating espeak-ng-data/qya_dict
+[ 80%] Generating espeak-ng-data/ro_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/qya_dict'
+Using phonemetable: 'qya'
+Compiling: 'qya_list'
+	38 entries
+Compiling: 'qya_rules'
+	70 rules, 38 groups (0)
+
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/ro_dict'
+Using phonemetable: 'ro'
+Compiling: 'ro_list'
+	2167 entries
+Compiling: 'ro_emoji'
+	1639 entries
+Compiling: 'ro_rules'
+	349 rules, 32 groups (0)
+
+[ 81%] Generating espeak-ng-data/ru_dict
+[ 81%] Generating espeak-ng-data/sd_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/sd_dict'
+Using phonemetable: 'sd'
+Compiling: 'sd_list'
+	266 entries
+Compiling: 'sd_emoji'
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/ru_dict'
+Using phonemetable: 'ru'
+Compiling: 'ru_listx'
+	1565 entries
+Compiling: 'sd_rules'
+	372 rules, 73 groups (47)
+
+[ 82%] Generating espeak-ng-data/shn_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/shn_dict'
+Using phonemetable: 'shn'
+Compiling: 'shn_list'
+	4175 entries
+Compiling: 'shn_rules'
+	229 rules, 53 groups (0)
+
+[ 82%] Generating espeak-ng-data/si_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/si_dict'
+Using phonemetable: 'si'
+Compiling: 'si_list'
+	152 entries
+Compiling: 'si_emoji'
+	1648 entries
+Compiling: 'si_rules'
+	142 rules, 75 groups (73)
+
+[ 83%] Generating espeak-ng-data/sjn_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/sjn_dict'
+Using phonemetable: 'sjn'
+Compiling: 'sjn_list'
+	21 entries
+Compiling: 'sjn_rules'
+	71 rules, 40 groups (0)
+
+[ 84%] Generating espeak-ng-data/sk_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/sk_dict'
+Using phonemetable: 'sk'
+Compiling: 'sk_list'
+	348 entries
+Compiling: 'sk_emoji'
+	1639 entries
+Compiling: 'sk_rules'
+	535 rules, 46 groups (0)
+
+[ 84%] Generating espeak-ng-data/sl_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/sl_dict'
+Using phonemetable: 'sl'
+Compiling: 'sl_list'
+	196 entries
+Compiling: 'sl_emoji'
+	1639 entries
+Compiling: 'sl_rules'
+	108 rules, 31 groups (0)
+
+[ 85%] Generating espeak-ng-data/smj_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/smj_dict'
+Using phonemetable: 'smj'
+Compiling: 'smj_list'
+	2816 entries
+Compiling: 'smj_rules'
+	136 rules, 34 groups (0)
+
+[ 85%] Generating espeak-ng-data/sq_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/sq_dict'
+Using phonemetable: 'sq'
+Compiling: 'sq_list'
+	132 entries
+Compiling: 'sq_emoji'
+	1636 entries
+Compiling: 'sq_rules'
+	100 rules, 29 groups (0)
+
+[ 86%] Generating espeak-ng-data/sr_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/sr_dict'
+Using phonemetable: 'sr'
+Compiling: 'sr_list'
+	613 entries
+Compiling: 'sr_emoji'
+	1568 entries
+Compiling: 'sr_rules'
+	112 rules, 34 groups (0)
+
+[ 87%] Generating espeak-ng-data/sv_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/sv_dict'
+Using phonemetable: 'sv'
+Compiling: 'sv_list'
+	341 entries
+Compiling: 'sv_emoji'
+	1639 entries
+Compiling: 'sv_rules'
+	697 rules, 30 groups (0)
+
+[ 87%] Generating espeak-ng-data/sw_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/sw_dict'
+Using phonemetable: 'sw'
+Compiling: 'sw_list'
+	170 entries
+Compiling: 'sw_emoji'
+	1638 entries
+Compiling: 'sw_rules'
+	63 rules, 27 groups (0)
+
+[ 88%] Generating espeak-ng-data/ta_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/ta_dict'
+Using phonemetable: 'ta'
+Compiling: 'ta_list'
+	551 entries
+Compiling: 'ta_emoji'
+	1639 entries
+Compiling: 'ta_rules'
+	5040 rules, 33 groups (28)
+
+[ 88%] Generating espeak-ng-data/te_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/te_dict'
+Using phonemetable: 'te'
+Compiling: 'te_list'
+	155 entries
+Compiling: 'te_emoji'
+	1639 entries
+Compiling: 'te_rules'
+	112 rules, 56 groups (53)
+
+[ 89%] Generating espeak-ng-data/ti_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/ti_dict'
+Using phonemetable: 'ti'
+Compiling: 'ti_list'
+	31 entries
+Compiling: 'ti_emoji'
+	1690 entries
+Compiling: 'ti_rules'
+	361 rules, 7 groups (0)
+
+[ 90%] Generating espeak-ng-data/th_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/th_dict'
+Using phonemetable: 'th'
+Compiling: 'th_list'
+	10 entries
+Compiling: 'th_rules'
+	139 rules, 64 groups (0)
+
+[ 90%] Generating espeak-ng-data/tk_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/tk_dict'
+Using phonemetable: 'tk'
+Compiling: 'tk_listx'
+	868 entries
+Compiling: 'tk_list'
+	62 entries
+Compiling: 'tk_rules'
+	318 rules, 30 groups (0)
+
+[ 91%] Generating espeak-ng-data/tn_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/tn_dict'
+Using phonemetable: 'tn'
+Compiling: 'tn_list'
+	110 entries
+Compiling: 'tn_rules'
+	82 rules, 27 groups (0)
+
+[ 91%] Generating espeak-ng-data/tr_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/tr_dict'
+Using phonemetable: 'tr'
+Compiling: 'tr_listx'
+	147 entries
+Compiling: 'tr_list'
+	175 entries
+Compiling: 'tr_emoji'
+	1639 entries
+Compiling: 'tr_rules'
+	215 rules, 37 groups (0)
+
+[ 92%] Generating espeak-ng-data/tt_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/tt_dict'
+Using phonemetable: 'tt'
+Compiling: 'tt_list'
+	74 entries
+Compiling: 'tt_rules'
+	49 rules, 40 groups (34)
+
+[ 93%] Generating espeak-ng-data/ug_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/ug_dict'
+Using phonemetable: 'ug'
+Compiling: 'ug_list'
+	37 entries
+Compiling: 'ug_rules'
+	81 rules, 61 groups (0)
+
+[ 93%] Generating espeak-ng-data/uk_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/uk_dict'
+Using phonemetable: 'uk'
+Compiling: 'uk_list'
+	167 entries
+Compiling: 'uk_rules'
+	47 rules, 34 groups (33)
+
+[ 94%] Generating espeak-ng-data/ur_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/ur_dict'
+Using phonemetable: 'ur'
+Compiling: 'ur_list'
+	3028 entries
+Compiling: 'ur_emoji'
+	1639 entries
+Compiling: 'ur_rules'
+	1488 rules, 62 groups (44)
+
+[ 94%] Generating espeak-ng-data/uz_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/uz_dict'
+Using phonemetable: 'uz'
+Compiling: 'uz_list'
+	122 entries
+Compiling: 'uz_rules'
+	35 rules, 26 groups (0)
+
+[ 95%] Generating espeak-ng-data/vi_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/vi_dict'
+Using phonemetable: 'vi'
+Compiling: 'vi_list'
+	135 entries
+Compiling: 'vi_emoji'
+	1639 entries
+Compiling: 'vi_rules'
+	592 rules, 97 groups (0)
+
+[ 96%] Generating espeak-ng-data/yue_dict
+Can't read dictionary file: '<SNAPSHOT>/.private/r6/espeak-build/espeak-ng-data/yue_dict'
+Using phonemetable: 'yue'
+Compiling: 'yue_list'
+	3822 entries
+Compiling: 'yue_listx'
+	33813 entries
+Compiling: 'yue_emoji'
+	1635 entries
+Compiling: 'yue_rules'
+	79 rules, 27 groups (0)
+
+	805350 entries
+Compiling: 'ru_list'
+	287 entries
+Compiling: 'ru_emoji'
+	1639 entries
+Compiling: 'ru_rules'
+	437 rules, 34 groups (33)
+
+[ 96%] Built target data
+[ 96%] Building C object tests/CMakeFiles/test_encoding.dir/encoding.c.o
+[ 96%] Building C object tests/CMakeFiles/test_api.dir/api.c.o
+[ 97%] Linking CXX executable test_api
+[ 98%] Linking CXX executable test_encoding
+[ 98%] Built target test_api
+[ 99%] Building C object tests/CMakeFiles/test_ieee80.dir/ieee80.c.o
+[ 99%] Built target test_encoding
+[100%] Building C object tests/CMakeFiles/test_readclause.dir/readclause.c.o
+[100%] Linking CXX executable test_ieee80
+[100%] Linking CXX executable test_readclause
+[100%] Built target test_ieee80
+[100%] Built target test_readclause
+-- Install configuration: ""
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/kn_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/hr_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/vi_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/bpy_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/yue_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/fi_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/smj_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lb_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/ti_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/is_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/ia_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/si_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/or_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/mi_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/sk_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/ko_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/ar_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/jbo_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/kl_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/eo_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/nl_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/ms_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/eu_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/qu_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/quc_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/ml_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/mto_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/intonations
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/cs_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/th_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/ka_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/be_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/af_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/sl_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/la_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lt_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/am_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/as_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/id_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/he_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/hu_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/ja_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/no_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/kk_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lv_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/da_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/de_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/et_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/phonindex
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/gn_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/mk_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/es_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/sq_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/io_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/ne_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/ur_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/sv_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/cy_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/mt_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/phondata
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/kok_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/grc_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/pap_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/cmn_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/tr_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/sr_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/shn_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/sjn_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lfn_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/fr_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/sw_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/uz_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/qdb_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/phontab
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/qya_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/ht_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/uk_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/tn_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/ta_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/pl_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/ru_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/az_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/piqd_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/hy_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/gu_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/tt_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/phondata-manifest
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/john
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/m6
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/paul
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/whisperf
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/robert
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/boris
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/victor
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/iven3
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/belinda
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/klatt3
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/m7
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/gustave
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/croak
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/klatt5
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/antonio
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/klatt
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/sandro
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/UniRobot
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/steph2
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/miguel
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Lee
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/ed
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Michael
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/robosoft8
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Jacky
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/klatt6
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/f4
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/anika
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Mr serious
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Reed
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/max
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/robosoft6
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/m8
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Diogo
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/kaukovalta
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/shelby
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/RicishayMax3
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/robosoft
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Denis
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/zac
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/m1
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/benjamin
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/f1
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/marcelo
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/steph
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/robosoft5
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/robosoft7
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Tweaky
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/michel
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/iven
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/m4
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/david
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Hugo
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/grandma
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/RicishayMax
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Nguyen
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Gene
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/m3
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/iven2
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/grandpa
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/announcer
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Storm
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/f3
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/robosoft2
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/mike2
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/klatt2
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Annie
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/iven4
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Mike
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/steph3
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/caleb
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Alicia
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Mario
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/pablo
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/norbert
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/rob
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/adam
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/quincy
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/robosoft4
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/ian
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/m5
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/m2
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/anikaRobot
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/robosoft3
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/travis
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Henrique
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Alex
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/fast
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Marco
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/klatt4
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/pedro
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Andy
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/aunty
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Gene2
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Demonic
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/AnxiousAndy
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/whisper
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/f5
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/RicishayMax2
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/Andrea
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/f2
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/edward2
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/linda
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/voices/!v/edward
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/sd_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/mr_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/bs_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/an_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/hak_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/cv_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/chr_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/te_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/ky_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/pa_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/bn_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/it_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/pt_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/bg_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/ba_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/nci_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/haw_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/ca_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/py_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/om_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/fa_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/ku_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/en_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/tk_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/ug_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/ro_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/my_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/ga_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/nog_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/gd_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/art
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/art/jbo
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/art/qdb
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/art/eo
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/art/ia
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/art/qya
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/art/sjn
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/art/piqd
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/art/io
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/art/py
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/art/xex
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/art/lfn
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/trk
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/trk/tr
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/trk/az
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/trk/tk
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/trk/tt
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/trk/ug
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/trk/ba
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/trk/nog
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/trk/ky
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/trk/kaa
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/trk/kk
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/trk/cv
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/trk/uz
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/azc
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/azc/nci
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/cel
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/cel/ga
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/cel/cy
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/cel/gd
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/sem
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/sem/mt
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/sem/ar
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/sem/he
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/sem/am
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/sem/ti
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/ccs
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/ccs/ka
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/ira
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/ira/ku
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/ira/fa
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/ira/fa-Latn
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/miz
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/miz/mto
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/sai
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/sai/gn
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/sit
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/sit/cmn-Latn-pinyin
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/sit/hak
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/sit/cmn
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/sit/my
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/sit/yue
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/sit/yue-Latn-jyutping
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/tai
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/tai/shn
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/tai/th
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/bat
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/bat/lt
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/bat/lv
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/bat/ltg
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/eu
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/cus
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/cus/om
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/roa
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/roa/pt
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/roa/ca-ba
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/roa/it
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/roa/ca
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/roa/es
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/roa/fr-BE
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/roa/ro
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/roa/fr-CH
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/roa/ca-va
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/roa/an
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/roa/pap
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/roa/es-419
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/roa/ht
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/roa/ca-nw
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/roa/pt-BR
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/roa/fr
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/gmw
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/gmw/nl
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/gmw/en-US-nyc
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/gmw/de
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/gmw/en-Shaw
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/gmw/en-GB-x-gbcwmd
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/gmw/en-US
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/gmw/af
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/gmw/en-GB-scotland
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/gmw/en-GB-x-gbclan
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/gmw/en-GB-x-rp
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/gmw/en-029
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/gmw/lb
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/gmw/en
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/zlw
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/zlw/sk
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/zlw/cs
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/zlw/pl
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/esx
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/esx/kl
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/jpx
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/jpx/ja
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/urj
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/urj/smj
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/urj/hu
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/urj/et
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/urj/fi
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/grk
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/grk/el
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/grk/grc
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/myn
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/myn/quc
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/poz
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/poz/mi
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/poz/ms
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/poz/id
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/aav
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/aav/vi
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/aav/vi-VN-x-central
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/aav/vi-VN-x-south
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/ko
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/dra
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/dra/te
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/dra/ml
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/dra/ta
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/dra/kn
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/qu
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/zls
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/zls/sl
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/zls/hr
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/zls/mk
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/zls/sr
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/zls/bs
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/zls/bg
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/ine
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/ine/hy
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/ine/hyw
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/ine/sq
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/itc
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/itc/la
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/bnt
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/bnt/sw
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/bnt/tn
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/zle
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/zle/ru
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/zle/ru-LV
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/zle/uk
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/zle/ru-cl
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/zle/be
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/inc
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/inc/kok
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/inc/si
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/inc/bpy
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/inc/as
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/inc/hi
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/inc/gu
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/inc/mr
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/inc/sd
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/inc/or
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/inc/bn
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/inc/ne
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/inc/pa
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/inc/ur
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/gmq
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/gmq/nb
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/gmq/da
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/gmq/fo
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/gmq/sv
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/gmq/is
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/iro
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/iro/chr
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/map
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/lang/map/haw
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/hi_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/espeak-ng-data/el_dict
+-- Installing: <SNAPSHOT>/.private/r6/espeak/lib/pkgconfig/espeak-ng.pc
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/vim/vimfiles/ftdetect
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/vim/vimfiles/ftdetect/espeakfiletype.vim
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/vim/vimfiles/syntax
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/vim/vimfiles/syntax/espeaklist.vim
+-- Installing: <SNAPSHOT>/.private/r6/espeak/share/vim/vimfiles/syntax/espeakrules.vim
+-- Installing: <SNAPSHOT>/.private/r6/espeak/bin/espeak-ng
+-- Set runtime path of "<SNAPSHOT>/.private/r6/espeak/bin/espeak-ng" to "<SNAPSHOT>/.private/r6/espeak/lib"
+-- Installing: <SNAPSHOT>/.private/r6/espeak/include/espeak
+-- Installing: <SNAPSHOT>/.private/r6/espeak/include/espeak/speak_lib.h
+-- Installing: <SNAPSHOT>/.private/r6/espeak/include/espeak-ng
+-- Installing: <SNAPSHOT>/.private/r6/espeak/include/espeak-ng/speak_lib.h
+-- Installing: <SNAPSHOT>/.private/r6/espeak/include/espeak-ng/encoding.h
+-- Installing: <SNAPSHOT>/.private/r6/espeak/include/espeak-ng/espeak_ng.h
+-- Installing: <SNAPSHOT>/.private/r6/espeak/lib/libespeak-ng.a
+No broken requirements found.
+FR: Installation locale terminée. ./start_gui.sh doctor puis ./start_gui.sh
+EN: Local setup complete. Run ./start_gui.sh doctor then ./start_gui.sh
