@@ -19,6 +19,7 @@ TRANSFER_TIMEOUT=180
 ATTEMPTS_PER_SOURCE=2
 RETRY_DELAY=1
 CHUNK_SIZE=1024*1024
+ESPEAK_BUILD_REVISION=2
 
 def bilingual(fr,en):
  return 'FR: '+fr+'\nEN: '+en
@@ -124,6 +125,110 @@ def extract(src,dest):
    if member.isdev():raise RuntimeError('Device archive member rejected')
   tf.extractall(dest)
 
+def write_receipt(path,record):
+ """Publish completion only after the entire corresponding operation succeeds."""
+ with tempfile.NamedTemporaryFile(mode='w',encoding='utf-8',dir=path.parent,
+                                  prefix=path.name+'.',suffix='.tmp',delete=False) as f:
+  tmp=Path(f.name)
+  try:json.dump(record,f,indent=2,ensure_ascii=False)
+  except BaseException:
+   tmp.unlink(missing_ok=True)
+   raise
+ try:tmp.replace(path)
+ finally:tmp.unlink(missing_ok=True)
+
+def receipt_valid(path,root,identity):
+ try:
+  record=json.loads(path.read_text())
+  if record.get('identity')!=identity or not record.get('files'):return False
+  for name,expected in record['files'].items():
+   p=root/name
+   if Path(name).is_absolute() or not p.resolve().is_relative_to(root.resolve()):return False
+   if not p.is_file() or digest(p)!=expected:return False
+  return True
+ except (OSError,ValueError,TypeError,AttributeError):return False
+
+def patch_espeak_source(source):
+ """Build-system-only fixes for the SHA-256-pinned eSpeak NG 1.52.0 archive.
+
+ CMake's VERBATIM escapes each argument for the generated shell commands,
+ including parentheses in paths. The synthesis C/C++ sources are untouched.
+ """
+ patches=[
+  ('cmake/deps.cmake','  set(HAVE_LIBSONIC ON)\nelse()\n  FetchContent_Declare',
+   '  set(HAVE_LIBSONIC ON)\nelseif (USE_LIBSONIC)\n  FetchContent_Declare',1),
+  ('src/CMakeLists.txt','    speak-ng ALL\n','    speak-ng ALL\n    VERBATIM\n',1),
+  ('cmake/data.cmake','add_custom_command(\n','add_custom_command(\n  VERBATIM\n',4),
+  ('cmake/docs.cmake','add_custom_command(\n','add_custom_command(\n  VERBATIM\n',2),
+ ]
+ for name,old,new,count in patches:
+  path=source/name;text=path.read_text()
+  if text.count(new)==count:continue
+  if new in text or text.count(old)!=count:
+   raise RuntimeError(bilingual('Règle CMake eSpeak inattendue : '+name+'. Correctif refusé.',
+                                'Unexpected eSpeak CMake rule: '+name+'. Patch refused.'))
+  path.write_text(text.replace(old,new))
+
+def prepare_espeak_source(local,offline):
+ name='espeak-ng-1.52.0-source.tar.gz'
+ identity={'archive_sha256':DOWNLOADS[name][1],'build_revision':ESPEAK_BUILD_REVISION}
+ sources=local/'espeak-source';source=sources/'espeak-ng-1.52.0';stamp=local/'espeak-source-ready.json'
+ # Always verify the archive, including when resuming a previously prepared tree.
+ src=archive(name,offline)
+ if receipt_valid(stamp,source,identity):return source,identity
+ stamp.unlink(missing_ok=True)
+ extract(src,sources)
+ patch_espeak_source(source)
+ # Track archive inputs only: eSpeak writes compile_prog_log into phsource.
+ # Generated files must not invalidate an otherwise reusable source tree.
+ with tarfile.open(src) as tf:
+  inputs=[Path(m.name).relative_to(source.name) for m in tf if m.isfile()]
+ files={str(name):digest(source/name) for name in sorted(inputs)}
+ write_receipt(stamp,{'identity':identity,'files':files})
+ return source,identity
+
+def check_espeak_runtime(prefix):
+ binary=prefix/'bin/espeak-ng'
+ env=dict(os.environ,ESPEAK_DATA_PATH=str(prefix/'share'))
+ version=subprocess.run([str(binary),'--version'],env=env,check=True,capture_output=True,text=True,timeout=30)
+ if '1.52.0' not in version.stdout:raise RuntimeError(bilingual('Version eSpeak incorrecte.','Incorrect eSpeak version.'))
+ for language,text in [('fr','Essai de synthèse locale.'),('en','Local synthesis test.')]:
+  speech=subprocess.run([str(binary),'--stdout','-v',language,text],env=env,check=True,capture_output=True,timeout=30).stdout
+  if not (speech.startswith(b'RIFF') and speech[8:12]==b'WAVE' and len(speech)>44):
+   raise RuntimeError(bilingual('Synthèse eSpeak invalide : '+language,'Invalid eSpeak synthesis: '+language))
+
+def install_espeak(local,offline):
+ espeak=local/'espeak';build=local/'espeak-build';stamp=local/'espeak-installed.json'
+ identity={'archive_sha256':DOWNLOADS['espeak-ng-1.52.0-source.tar.gz'][1],
+           'build_revision':ESPEAK_BUILD_REVISION,'prefix':str(espeak.resolve())}
+ if receipt_valid(stamp,espeak,identity):
+  check_espeak_runtime(espeak)
+  return
+ # An executable alone is not evidence of a completed data installation.
+ stamp.unlink(missing_ok=True)
+ source,_=prepare_espeak_source(local,offline)
+ print(bilingual('Configuration ou reprise de la compilation eSpeak NG 1.52.0.',
+                 'Configuring or resuming the eSpeak NG 1.52.0 build.'),flush=True)
+ try:
+  subprocess.run(['cmake','-S',str(source),'-B',str(build),'-DCMAKE_INSTALL_PREFIX='+str(espeak),'-DBUILD_SHARED_LIBS=OFF','-DUSE_ASYNC=OFF','-DUSE_MBROLA=OFF','-DUSE_LIBSONIC=OFF','-DUSE_LIBPCAUDIO=OFF'],check=True)
+  subprocess.run(['cmake','--build',str(build),'-j','2'],check=True)
+  subprocess.run(['cmake','--install',str(build)],check=True)
+  check_espeak_runtime(espeak)
+ except (subprocess.SubprocessError,OSError) as error:
+  raise RuntimeError(bilingual('Compilation ou vérification eSpeak incomplète. Relancer ./start_gui.sh setup pour reprendre ; sources et objets conservés.',
+                               'eSpeak build or verification incomplete. Rerun ./start_gui.sh setup to resume; sources and objects retained.')) from error
+ # CMake lists every installed dictionary, voice and executable. Hash all of them
+ # so a missing file after an interrupted installation cannot be silently skipped.
+ files={}
+ for name in (build/'install_manifest.txt').read_text().splitlines():
+  path=Path(name)
+  if not path.resolve().is_relative_to(espeak.resolve()):
+   raise RuntimeError(bilingual('Chemin installé eSpeak inattendu.','Unexpected eSpeak install path.'))
+  files[str(path.relative_to(espeak))]=digest(path)
+ write_receipt(stamp,{'identity':identity,'files':files})
+ print(bilingual('eSpeak installé et vérifié (données vocales, synthèse FR/EN).',
+                 'eSpeak installed and verified (voice data, FR/EN synthesis).'),flush=True)
+
 def main():
  a=argparse.ArgumentParser();a.add_argument('--offline',action='store_true');args=a.parse_args()
  if platform.system()!='Linux' or platform.machine() not in ('x86_64','amd64'):raise SystemExit('Linux x86-64 required / requis; Windows uses WSL2.')
@@ -137,14 +242,7 @@ def main():
  if list((ROOT/'vendor/wheels').glob('*.whl')):cmd+=['--no-index','--find-links',str(ROOT/'vendor/wheels')]
  elif args.offline:raise SystemExit('Offline wheels missing / Paquets hors ligne absents')
  subprocess.run(cmd,check=True,cwd=ROOT)
- espeak=local/'espeak'
- if not (espeak/'bin/espeak-ng').exists():
-  sources=local/'espeak-source';extract(archive('espeak-ng-1.52.0-source.tar.gz',args.offline),sources);source=sources/'espeak-ng-1.52.0';build=local/'espeak-build'
-  deps=source/'cmake/deps.cmake';text=deps.read_text();old='  set(HAVE_LIBSONIC ON)\nelse()\n  FetchContent_Declare'
-  if old in text:deps.write_text(text.replace(old,'  set(HAVE_LIBSONIC ON)\nelseif (USE_LIBSONIC)\n  FetchContent_Declare',1))
-  # Build-only patch: do not fetch a dependency explicitly disabled by this build.
-  subprocess.run(['cmake','-S',str(source),'-B',str(build),'-DCMAKE_INSTALL_PREFIX='+str(espeak),'-DBUILD_SHARED_LIBS=OFF','-DUSE_ASYNC=OFF','-DUSE_MBROLA=OFF','-DUSE_LIBSONIC=OFF','-DUSE_LIBPCAUDIO=OFF'],check=True)
-  subprocess.run(['cmake','--build',str(build),'-j','2'],check=True);subprocess.run(['cmake','--install',str(build)],check=True)
+ install_espeak(local,args.offline)
  browsers=ROOT/'vendor/chromium-1255.tar.gz'
  if browsers.exists() and not (local/'browsers/chromium_headless_shell-1255').exists():
   if digest(browsers)!='632cc29847da9d5f2e6a309cce98aae61002a0ce8cce56444ff04bd9bee3f01a':raise RuntimeError('Browser archive digest mismatch')

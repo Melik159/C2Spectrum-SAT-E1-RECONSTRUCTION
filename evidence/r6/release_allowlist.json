@@ -1,5 +1,5 @@
 {
-  "scope": "R6 reviewed distribution with installer hotfix and read-only Discovery tour; earlier allowlists preserved in evidence",
+  "scope": "R6 distribution with eSpeak path and resume installer fix; earlier allowlists preserved in evidence",
   "files": [
     ".gitignore",
     "ARTICLE_EN.odt",
@@ -426,6 +426,9 @@
     "evidence/r6_editorial/review.json",
     "evidence/r6_editorial/visual_review.json",
     "evidence/r6_editorial/voice_array_comparison.json",
+    "evidence/r6_path_setup/PREVIOUS_MANIFEST_SHA256.txt",
+    "evidence/r6_path_setup/PREVIOUS_release_allowlist.json",
+    "evidence/r6_path_setup/scope.json",
     "evidence/r6_setup_hotfix/PREVIOUS_MANIFEST_SHA256.txt",
     "evidence/r6_setup_hotfix/PREVIOUS_release_allowlist.json",
     "evidence/r6_setup_hotfix/doctor.txt",
@@ -842,6 +845,7 @@
     "tests_gui/test_distribution.py",
     "tests_gui/test_jobs.py",
     "tests_gui/test_setup_downloads.py",
+    "tests_gui/test_setup_paths.py",
     "tests_gui/test_unit.py",
     "tools/editorial/figures_fr.py",
     "tools/editorial/labels_fr.tsv",
@@ -861,6 +865,7 @@
     "tools/release/build_guides.py",
     "tools/release/package.py",
     "tools/release/qualify_lifecycle.py",
+    "tools/release/qualify_setup_paths.py",
     "tools/release/server.py",
     "tools/release/setup.py",
     "vendor/ESPEAK_BUILD_CHANGE.txt",

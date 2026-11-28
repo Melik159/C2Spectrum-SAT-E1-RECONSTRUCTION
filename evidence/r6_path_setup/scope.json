@@ -1,0 +1,21 @@
+{
+  "baseline": "3ddddeb56ad5e14aa602ad8a3ba3d8d24e054d36",
+  "scope_fr": "Correction exclusive de l’installation eSpeak NG : échappement des commandes CMake, vérification des données installées et reprise des compilations. Aucun changement du moteur, de l’interface, des versions verrouillées ou de Bubblewrap.",
+  "scope_en": "eSpeak NG installer-only fix: CMake command escaping, installed-data verification and compilation resume. No engine, GUI, locked-version or Bubblewrap changes.",
+  "upstream_version": "1.52.0",
+  "build_changes": [
+    "src/CMakeLists.txt: speak-ng VERBATIM",
+    "cmake/data.cmake: four custom commands VERBATIM",
+    "cmake/docs.cmake: two custom commands VERBATIM",
+    "cmake/deps.cmake: existing USE_LIBSONIC build fix retained"
+  ],
+  "qualification": "PENDING clean source-ZIP installation matrix; final receipts added separately",
+  "documentation_traceability": {
+    "resolved_brand_release": "v1.1-20261014",
+    "directive_sha256": "0700d0f794b52dd68f7d0bf21c9d87a8a6c1e7e2e8ed071e85c20760df383e2c",
+    "artifact_type": "machine-readable execution evidence; no new publication edition",
+    "fonts": "not applicable"
+  },
+  "scientific_qualification": "PARTIAL (unchanged)",
+  "windows_wsl2_qualification": "NOT_TESTED (unchanged)"
+}
