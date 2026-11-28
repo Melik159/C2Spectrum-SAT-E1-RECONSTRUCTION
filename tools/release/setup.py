@@ -19,7 +19,11 @@ TRANSFER_TIMEOUT=180
 ATTEMPTS_PER_SOURCE=2
 RETRY_DELAY=1
 CHUNK_SIZE=1024*1024
-ESPEAK_BUILD_REVISION=2
+ESPEAK_BUILD_REVISION=3
+# Upstream speech.h explicitly permits overriding N_PATH_HOME. Its default of
+# 160 bytes truncates phoneme filenames in nested GitHub download directories.
+# Use Linux PATH_MAX for every compilation unit; synthesis sources stay intact.
+ESPEAK_PATH_CAPACITY=4096
 
 def bilingual(fr,en):
  return 'FR: '+fr+'\nEN: '+en
@@ -210,7 +214,8 @@ def install_espeak(local,offline):
  print(bilingual('Configuration ou reprise de la compilation eSpeak NG 1.52.0.',
                  'Configuring or resuming the eSpeak NG 1.52.0 build.'),flush=True)
  try:
-  subprocess.run(['cmake','-S',str(source),'-B',str(build),'-DCMAKE_INSTALL_PREFIX='+str(espeak),'-DBUILD_SHARED_LIBS=OFF','-DUSE_ASYNC=OFF','-DUSE_MBROLA=OFF','-DUSE_LIBSONIC=OFF','-DUSE_LIBPCAUDIO=OFF'],check=True)
+  path_flag='-DN_PATH_HOME='+str(ESPEAK_PATH_CAPACITY)
+  subprocess.run(['cmake','-S',str(source),'-B',str(build),'-DCMAKE_INSTALL_PREFIX='+str(espeak),'-DBUILD_SHARED_LIBS=OFF','-DUSE_ASYNC=OFF','-DUSE_MBROLA=OFF','-DUSE_LIBSONIC=OFF','-DUSE_LIBPCAUDIO=OFF','-DCMAKE_C_FLAGS='+path_flag,'-DCMAKE_CXX_FLAGS='+path_flag],check=True)
   subprocess.run(['cmake','--build',str(build),'-j','2'],check=True)
   subprocess.run(['cmake','--install',str(build)],check=True)
   check_espeak_runtime(espeak)
