@@ -1,0 +1,69 @@
+RUN chromium FR dark
+Traceback (most recent call last):
+  File "<QUALIFICATION_ROOT>/candidate/tools/release/browser_themes.py", line 195, in <module>
+    if __name__=='__main__':raise SystemExit(main())
+                                             ~~~~^^
+  File "<QUALIFICATION_ROOT>/candidate/tools/release/browser_themes.py", line 131, in main
+    top(page);measure(page,meta.copy(),'normal',True,True)
+              ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<QUALIFICATION_ROOT>/candidate/tools/release/browser_themes.py", line 74, in measure
+    chart.screenshot(path=str(out/'screenshots'/name))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<QUALIFIED_ENVIRONMENT>/.venv-gui/lib/python3.14/site-packages/playwright/sync_api/_generated.py", line 13083, in screenshot
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.screenshot(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+        )
+        ^
+    )
+    ^
+  File "<QUALIFIED_ENVIRONMENT>/.venv-gui/lib/python3.14/site-packages/playwright/_impl/_sync_base.py", line 124, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "<QUALIFIED_ENVIRONMENT>/.venv-gui/lib/python3.14/site-packages/playwright/_impl/channel_owner.py", line 387, in finish
+    raise e from None
+  File "<QUALIFIED_ENVIRONMENT>/.venv-gui/lib/python3.14/site-packages/playwright/_impl/channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<QUALIFIED_ENVIRONMENT>/.venv-gui/lib/python3.14/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+  File "<QUALIFIED_ENVIRONMENT>/.venv-gui/lib/python3.14/site-packages/playwright/_impl/locator.py", line 726, in screenshot
+    return await self._with_element(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<14 lines>...
+    )
+    ^
+  File "<QUALIFIED_ENVIRONMENT>/.venv-gui/lib/python3.14/site-packages/playwright/_impl/locator.py", line 173, in _with_element
+    return await task(handle, deadline - monotonic_time() if deadline else 0)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<QUALIFIED_ENVIRONMENT>/.venv-gui/lib/python3.14/site-packages/playwright/_impl/element_handle.py", line 454, in screenshot
+    result = await self._element_channel.screenshot(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<10 lines>...
+    )
+    ^
+  File "<QUALIFIED_ENVIRONMENT>/.venv-gui/lib/python3.14/site-packages/playwright/_impl/channel_owner.py", line 398, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Locator.screenshot: Timeout 29992.771999835968ms exceeded.
+Call log:
+  - taking element screenshot
+  - waiting for fonts to load...
+  - fonts loaded
+  - attempting scroll into view action
+    2 × waiting for element to be stable
+      - element is not visible
+    - retrying scroll into view action
+    - waiting 20ms
+    2 × waiting for element to be stable
+      - element is not visible
+    - retrying scroll into view action
+      - waiting 100ms
+    58 × waiting for element to be stable
+       - element is not visible
+     - retrying scroll into view action
+       - waiting 500ms
+

@@ -8,6 +8,7 @@ import streamlit as st
 from .common import ROOT, Translator, read_json
 from .data import arrays, e1_window, experiment, records, stereo_wav
 from . import plots
+from . import theme as appearance
 
 TITLES = (
     ('Du signal au message', 'From signal to message'),
@@ -86,6 +87,7 @@ def chart(fig, name, T):
     if name in ('rs','rs_separate','fold256','fold259'):
         # These recorded maps contain binary indicators, including all-zero maps.
         fig.update_traces(zmin=0,zmax=1,colorbar_tickvals=[0,1])
+    appearance.plot(fig)
     st.plotly_chart(fig, width='stretch', theme=None, key='discovery_'+name,
                     config={'displaylogo':False, 'locale':'fr' if T.language=='FR' else 'en'})
 

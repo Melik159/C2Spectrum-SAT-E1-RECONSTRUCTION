@@ -1,0 +1,654 @@
+{
+  "measurements": [
+    {
+      "tag": "A",
+      "component": "stSkipToContent",
+      "foreground": [
+        208,
+        31,
+        38
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 16,
+      "font_weight": 400,
+      "ratio": 5.376396296150792,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "Skip to main content",
+      "count": 1
+    },
+    {
+      "tag": "P",
+      "component": "stMarkdownContainer",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        232,
+        232,
+        229
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 16.005268939080807,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "Sombre",
+      "count": 21
+    },
+    {
+      "tag": "P",
+      "component": "stCaptionContainer",
+      "foreground": [
+        97.60000000000001,
+        100.00000000000001,
+        99.4
+      ],
+      "background": [
+        232,
+        232,
+        229
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 4.860176314300125,
+      "required": 4.5,
+      "opacity": 0.6,
+      "disabled": false,
+      "example": "SAT-E1-RECONSTRUCTION \u00b7 R6",
+      "count": 3
+    },
+    {
+      "tag": "P",
+      "component": "stCaptionContainer",
+      "foreground": [
+        106.8,
+        109.2,
+        109.8
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 5.1942002544809025,
+      "required": 4.5,
+      "opacity": 0.6,
+      "disabled": false,
+      "example": "C2SPECTRUM / LABORATOIRE DE T\u00c9L\u00c9COMMUNICATIONS SATELLITAIRES",
+      "count": 5
+    },
+    {
+      "tag": "SPAN",
+      "component": "stHeadingWithActionElements",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 33.6,
+      "font_weight": 700,
+      "ratio": 19.649578290947908,
+      "required": 3,
+      "opacity": 1,
+      "disabled": false,
+      "example": "01 \u00b7 Vue g\u00e9n\u00e9rale",
+      "count": 1
+    },
+    {
+      "tag": "P",
+      "component": "stMarkdownContainer",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 16,
+      "font_weight": 400,
+      "ratio": 19.649578290947908,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "Du signal IQ synth\u00e9tique aux services reconstruits. Les vues conservent les p\u00e9rim\u00e8tres de qualification propres \u00e0 chaque exp\u00e9rienc",
+      "count": 1
+    },
+    {
+      "tag": "P",
+      "component": "stMarkdownContainer",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 19.649578290947908,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "Qualification technique globale",
+      "count": 7
+    },
+    {
+      "tag": "P",
+      "component": "stMarkdownContainer",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 36,
+      "font_weight": 400,
+      "ratio": 19.649578290947908,
+      "required": 3,
+      "opacity": 1,
+      "disabled": false,
+      "example": "PARTIAL",
+      "count": 6
+    },
+    {
+      "tag": "TH",
+      "component": "data-grid-canvas",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 16,
+      "font_weight": 700,
+      "ratio": 19.649578290947908,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "Sens",
+      "count": 10
+    },
+    {
+      "tag": "TD",
+      "component": "glide-cell-0-0",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 16,
+      "font_weight": 400,
+      "ratio": 19.649578290947908,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "AB",
+      "count": 2
+    },
+    {
+      "tag": "TD",
+      "component": "glide-cell-1-0",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 16,
+      "font_weight": 400,
+      "ratio": 19.649578290947908,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "2048000",
+      "count": 2
+    },
+    {
+      "tag": "TD",
+      "component": "glide-cell-2-0",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 16,
+      "font_weight": 400,
+      "ratio": 19.649578290947908,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "0",
+      "count": 2
+    },
+    {
+      "tag": "TD",
+      "component": "glide-cell-3-0",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 16,
+      "font_weight": 400,
+      "ratio": 19.649578290947908,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "0",
+      "count": 1
+    },
+    {
+      "tag": "TD",
+      "component": "glide-cell-0-1",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 16,
+      "font_weight": 400,
+      "ratio": 19.649578290947908,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "BA",
+      "count": 1
+    },
+    {
+      "tag": "TD",
+      "component": "glide-cell-1-1",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 16,
+      "font_weight": 400,
+      "ratio": 19.649578290947908,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "2048000",
+      "count": 1
+    },
+    {
+      "tag": "TD",
+      "component": "glide-cell-2-1",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 16,
+      "font_weight": 400,
+      "ratio": 19.649578290947908,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "0",
+      "count": 1
+    },
+    {
+      "tag": "TD",
+      "component": "glide-cell-3-1",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 16,
+      "font_weight": 400,
+      "ratio": 19.649578290947908,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "0",
+      "count": 1
+    },
+    {
+      "tag": "text",
+      "component": "stPlotlyChart",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        232,
+        232,
+        229
+      ],
+      "font_size_px": 13,
+      "font_weight": 400,
+      "ratio": 16.005268939080807,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "Services",
+      "count": 12
+    },
+    {
+      "tag": "P",
+      "component": "stMarkdownContainer",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        232,
+        232,
+        229
+      ],
+      "font_size_px": 16,
+      "font_weight": 400,
+      "ratio": 16.005268939080807,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "Profil B exp\u00e9rimental. Les campagnes Monte-Carlo et d\u2019ablation sont r\u00e9alis\u00e9es au domaine symbole : elles ne valident pas \u00e0 elles s",
+      "count": 1
+    },
+    {
+      "tag": "P",
+      "component": "stMarkdownContainer",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        241.35,
+        243.6,
+        244.2
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 17.734612970684626,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "Configuration, version et int\u00e9grit\u00e9",
+      "count": 1
+    },
+    {
+      "tag": "SPAN",
+      "component": "stCode",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        19,
+        23,
+        24
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 1.0886216881024482,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "ID: historical_1",
+      "count": 1
+    },
+    {
+      "tag": "CODE",
+      "component": "stCode",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        19,
+        23,
+        24
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 1.0886216881024482,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "Engine: 5a67745bd71ccd04387ae97268f82cfd9fc8f55f",
+      "count": 3
+    },
+    {
+      "tag": "SPAN",
+      "component": "stJson",
+      "foreground": [
+        249,
+        248,
+        245
+      ],
+      "background": [
+        8,
+        12,
+        13
+      ],
+      "font_size_px": 14,
+      "font_weight": 700,
+      "ratio": 18.50187683981054,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "{",
+      "count": 4
+    },
+    {
+      "tag": "SPAN",
+      "component": "stJson",
+      "foreground": [
+        212.85,
+        212.6,
+        210.2
+      ],
+      "background": [
+        8,
+        12,
+        13
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 13.31948468290981,
+      "required": 4.5,
+      "opacity": 0.85,
+      "disabled": false,
+      "example": "\"",
+      "count": 27
+    },
+    {
+      "tag": "SPAN",
+      "component": "stJson",
+      "foreground": [
+        249,
+        248,
+        245
+      ],
+      "background": [
+        8,
+        12,
+        13
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 18.50187683981054,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": ":",
+      "count": 9
+    },
+    {
+      "tag": "SPAN",
+      "component": "stJson",
+      "foreground": [
+        253,
+        151,
+        31
+      ],
+      "background": [
+        8,
+        12,
+        13
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 9.004146609173214,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "\"",
+      "count": 21
+    },
+    {
+      "tag": "DIV",
+      "component": "stJson",
+      "foreground": [
+        204,
+        102,
+        51
+      ],
+      "background": [
+        8,
+        12,
+        13
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 5.161126045315232,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "1",
+      "count": 2
+    }
+  ],
+  "failures": [
+    {
+      "tag": "SPAN",
+      "component": "stCode",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        19,
+        23,
+        24
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 1.0886216881024482,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "ID: historical_1",
+      "count": 1
+    },
+    {
+      "tag": "CODE",
+      "component": "stCode",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        19,
+        23,
+        24
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 1.0886216881024482,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "Engine: 5a67745bd71ccd04387ae97268f82cfd9fc8f55f",
+      "count": 3
+    }
+  ],
+  "unresolved": [
+    "native dataframe canvas text; requires a pixel/manual check",
+    "native dataframe canvas text; requires a pixel/manual check",
+    "native dataframe canvas text; requires a pixel/manual check",
+    "native dataframe canvas text; requires a pixel/manual check"
+  ],
+  "text_nodes": 147,
+  "images": 1,
+  "frames": 0,
+  "semantic_tables": 0
+}

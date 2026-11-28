@@ -1,0 +1,9 @@
+RUN chromium FR dark
+RUN chromium FR light
+RUN chromium EN dark
+RUN chromium EN light
+RUN firefox FR dark
+RUN firefox FR light
+RUN firefox EN dark
+RUN firefox EN light
+{"verdict": "PASS", "route_count": 168, "state_count": 264, "minimum_text_ratio": 4.688715283658925}

@@ -1,0 +1,46 @@
+{
+  "baseline_light_defect": {
+    "code_text_ratio": 1.0886216881024482,
+    "evidence": [
+      "baseline-chromium-probe.json",
+      "baseline-firefox-probe.json",
+      "baseline-chromium-probe.png",
+      "baseline-firefox-probe.png"
+    ]
+  },
+  "exploratory_runs": [
+    {
+      "run": "candidate-chromium-probe / candidate-firefox-probe",
+      "finding": "First candidate still inherited native caption opacity; minimum ratio 3.1258988280541318. Explicit opacity 1 added before final qualification."
+    },
+    {
+      "run": "components-pass1",
+      "finding": "Native caption opacity and small slider value on red failed contrast; corrected explicit opacity and neutral slider value surface."
+    },
+    {
+      "run": "components-pass2",
+      "finding": "Plotly extra hover name ignored hover font and remained red on off-white (4.379:1); moved name into main hover label. Firefox headless WebGL unavailable; retained failure and qualified using a private display without disabling sandbox."
+    },
+    {
+      "run": "matrix-pass1",
+      "finding": "Harness used changing nth locators while expanding panels; stopped early. Fixed by repeatedly selecting first collapsed panel."
+    },
+    {
+      "run": "matrix-pass2",
+      "finding": "Completed 168 routes with failures: faded stale Streamlit elements measured before rerun ended; input helper retained pale text on light background. Added explicit stale-element wait and styled input helper. Exploratory run, not final qualification."
+    },
+    {
+      "run": "matrix-final",
+      "finding": "Chart screenshot included a hidden Plotly element; early timeout. Fixed visible chart selector; partial result retained."
+    },
+    {
+      "run": "browser/browser_matrix.json",
+      "finding": "Initial full matrix met its text assertions but visual review found the first IQ chart still loading in four Firefox route screenshots. Empty Plotly DOM made every([]) true. Harness now waits for the expected number of visible charts. Four route and four expanded-state records are superseded by browser_firefox_iq; original report and PNGs retained intact. No application code change."
+    },
+    {
+      "run": "self_verification_write.json",
+      "finding": "Packaging verification initially redirected stdout into a file covered by the manifest, truncating it before verification. Verification now writes outside the payload and receipts are incorporated before a final independent check. No scientific payload mismatch."
+    }
+  ],
+  "retention": "All original runs and screenshots remain in the private qualification workspace. Distributed negative evidence contains raw measurement reports, logs and baseline screenshots. Final qualification includes every PNG referenced in its report."
+}

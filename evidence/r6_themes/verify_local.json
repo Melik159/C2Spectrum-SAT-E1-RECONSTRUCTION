@@ -1,0 +1,8 @@
+{
+  "verdict": "PASS",
+  "checked": 1915,
+  "failures": [],
+  "git_required": false,
+  "payload_mode": "OFFLINE_BUNDLE",
+  "omitted_upstream_payload_files": 0
+}

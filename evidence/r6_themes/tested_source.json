@@ -1,0 +1,23 @@
+{
+  "source_has_git": false,
+  "platform": "Ubuntu 22.04.5 LTS x86-64",
+  "python": "3.14.4",
+  "streamlit": "1.67.0",
+  "playwright": "1.65.2",
+  "source_files": {
+    "src/sate1_gui/app.py": "8c7414cd00c55cf1a69a5964f2634055268dc77ca1cd6e805c5ce2f8e52b84aa",
+    "src/sate1_gui/discovery.py": "3f556912f2c33cfc6d67b1e901913545a46e10bfb0a20638d6d815ff1fcbc838",
+    "src/sate1_gui/theme.py": "ba55a0131573d86774005c828cb4cea70f6d58a973ca2878e331991e2608d889",
+    "src/sate1_gui/theme.css": "825a2a037f02baea4ab569b0867008bc3f46dfec3078ddee6226d89b19a17473",
+    "src/sate1_gui/table.js": "8f9182c598095b914b9ed137ff5e2318db767d75ad6f871d83bd83b3e14b008b",
+    "tools/release/browser_themes.py": "98ea1c1b2a43ff467446d12f3145047b5c6b985f64497cfd559469e07792ff4c",
+    "tools/release/contrast_audit.js": "f2e4822a242910afb9b23aa317d35b0a53c4cb60f8c7f28fba5c0b6c1923f509",
+    "tools/release/theme_components.py": "c805f6f52ee231699da6612d4ac5be59d12a8c16485ee41239cec284048b1b3b",
+    "tests_gui/test_themes.py": "7d150cc3d9f1b2a175d93ec2ae129dd7eeba27ba697ef8a8e4e182262a6294b5",
+    "tests_gui/test_distribution.py": "082fb423da5edbebdb8ead2627be8b5320e0b8fab4441dc895a346e9a6157ac0",
+    "tools/release/check_theme_csv.py": "adb91f752d5070de8ee3aef66dec0e460be2f2c7f42de18e88f0dd2a38c8eeeb"
+  },
+  "receiver_isolation_unchanged": true,
+  "initial_matrix_harness_sha256": "aad6e039fc6ddbc46d1f030578235e178ea2d84b599d160da5223ec2ec425c3d",
+  "harness_revision": "Required chart count and targeted recheck added after visual review; application source unchanged."
+}

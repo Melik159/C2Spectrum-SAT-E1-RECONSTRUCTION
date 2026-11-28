@@ -12,7 +12,9 @@ def test_all_historical_test_sources_preserved():
 
 def test_official_light_surface_and_no_private_source_requirement():
  text=(ROOT/'src/sate1_gui/app.py').read_text()
- assert "panel='#1E2124' if dark else '#E8E8E5'" in text
+ from sate1_gui.theme import tokens
+ assert tokens(True).surface == '#1E2124' and tokens(False).surface == '#E8E8E5'
+ assert 'appearance.apply(dark)' in text
  assert '#F3F3F1' not in text
  assert 'c2spectrum-internal' not in text
 

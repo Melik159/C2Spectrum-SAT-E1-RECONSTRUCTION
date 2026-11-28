@@ -1,0 +1,107 @@
+/* Every state is derived from the six semantic tokens in theme.py. */
+:root { --primary-color:var(--c2-accent); --background-color:var(--c2-background);
+  --secondary-background-color:var(--c2-surface); --text-color:var(--c2-foreground); }
+html,body,.stApp,[data-testid="stHeader"],[data-testid="stAppViewContainer"] {
+  background:var(--c2-background);color:var(--c2-foreground); }
+[data-testid="stSidebar"] {background:var(--c2-surface);color:var(--c2-foreground);}
+.stApp h1,.stApp h2,.stApp h3,.stApp h4,.stApp p,.stApp label,.stApp li,
+[data-testid="stWidgetLabel"],[data-testid="stMetricValue"],[data-testid="stMetricLabel"] {
+  color:var(--c2-foreground);font-family:Inter,"Noto Sans",Arial,sans-serif; }
+h1 {font-size:2.1rem!important;letter-spacing:-.04em;}
+[data-testid="stCaptionContainer"],[data-testid="stCaptionContainer"] p {
+  color:var(--c2-muted)!important;opacity:1!important; }
+[data-testid="InputInstructions"],[data-testid="InputInstructions"] * {
+  color:var(--c2-muted)!important;opacity:1!important; }
+::selection {color:var(--c2-background);background:var(--c2-foreground);}
+[data-testid="stMetric"] {border-left:3px solid var(--c2-accent);padding-left:16px;}
+[data-testid="stMainBlockContainer"] {max-width:1600px;padding-top:4.5rem;}
+[data-testid="stSidebar"] [role="radiogroup"] {gap:.35rem;}
+.stApp a {color:var(--c2-foreground)!important;text-decoration:underline;
+  text-decoration-color:var(--c2-accent);text-underline-offset:.18em;}
+.stApp a:hover {text-decoration-thickness:3px;}
+button,[data-testid="stDownloadButton"] a,.c2-table-controls button {
+  background:var(--c2-surface)!important;color:var(--c2-foreground)!important;
+  border:1px solid var(--c2-border)!important; }
+button p,button span,[data-testid="stDownloadButton"] a p {color:inherit!important;}
+button[kind="primary"],button[kind="primaryFormSubmit"] {
+  border:2px solid var(--c2-accent)!important;font-weight:600; }
+button:hover:not(:disabled),[data-testid="stDownloadButton"] a:hover {
+  background:var(--c2-background)!important;border-color:var(--c2-accent)!important; }
+button:active:not(:disabled),button[aria-pressed="true"] {
+  background:var(--c2-foreground)!important;color:var(--c2-background)!important; }
+:is(button,input,textarea,select,a,[tabindex]):focus-visible {
+  outline:3px solid var(--c2-foreground)!important;outline-offset:3px; }
+button:disabled,input:disabled,textarea:disabled,[aria-disabled="true"] {
+  opacity:1!important;background:var(--c2-surface)!important;color:var(--c2-muted)!important;
+  -webkit-text-fill-color:var(--c2-muted)!important;border-style:dashed!important;cursor:not-allowed; }
+[data-testid="stExpander"],details,details>summary {
+  background:var(--c2-surface)!important;color:var(--c2-foreground)!important;
+  border-color:var(--c2-border)!important; }
+details>summary:hover {background:var(--c2-background)!important;}
+details>summary span,details>summary p {color:var(--c2-foreground)!important;}
+[data-testid="stCode"],.stApp pre,.stApp code,[data-testid="stCode"] pre {
+  background:var(--c2-surface)!important;color:var(--c2-foreground)!important;
+  font-family:"IBM Plex Mono","DejaVu Sans Mono","Liberation Mono",monospace; }
+[data-testid="stCode"] pre *,[data-testid="stJson"] * {
+  color:var(--c2-foreground)!important;background-color:transparent!important; }
+[data-testid="stJson"] {background:var(--c2-surface)!important;color:var(--c2-foreground)!important;}
+input,textarea,select,[data-baseweb="input"],[data-baseweb="base-input"],
+[data-baseweb="select"]>div,[data-baseweb="select"] input,
+[data-testid="stNumberInputContainer"],.c2-table-controls input {
+  background:var(--c2-surface)!important;color:var(--c2-foreground)!important;
+  -webkit-text-fill-color:var(--c2-foreground)!important;border-color:var(--c2-border)!important; }
+input::placeholder,textarea::placeholder {
+  color:var(--c2-muted)!important;-webkit-text-fill-color:var(--c2-muted)!important;opacity:1!important; }
+[data-baseweb="select"] span,[data-baseweb="select"] svg,[data-baseweb="select"] div {
+  color:var(--c2-foreground)!important; }
+[data-baseweb="popover"],[data-baseweb="popover"]>div,[role="listbox"],[role="menu"],
+[role="option"],[role="menuitem"],[data-baseweb="menu"] {
+  background:var(--c2-surface)!important;color:var(--c2-foreground)!important; }
+[role="option"] *,[role="menuitem"] * {color:inherit!important;}
+[role="option"]:hover,[role="menuitem"]:hover {
+  background:var(--c2-background)!important;box-shadow:inset 3px 0 var(--c2-accent); }
+[role="option"][aria-selected="true"],[role="menuitem"][aria-selected="true"] {
+  background:var(--c2-foreground)!important;color:var(--c2-background)!important; }
+[role="tooltip"],[data-testid="stTooltipContent"],[data-baseweb="tooltip"] {
+  background:var(--c2-surface)!important;color:var(--c2-foreground)!important;
+  border:1px solid var(--c2-border)!important; }
+[role="tooltip"] *,[data-testid="stTooltipContent"] * {color:var(--c2-foreground)!important;}
+[data-testid="stTooltipIcon"] svg {color:var(--c2-foreground)!important;}
+[data-testid="stAlertContainer"] {
+  background:var(--c2-surface)!important;color:var(--c2-foreground)!important;
+  border-left:3px solid var(--c2-accent); }
+[data-testid="stAlertContainer"] svg {color:var(--c2-foreground)!important;}
+[data-baseweb="slider"] [role="slider"] {background:var(--c2-accent)!important;border:1px solid var(--c2-foreground)!important;}
+[data-baseweb="slider"] div,[data-testid="stSliderTickBar"] {color:var(--c2-foreground)!important;}
+div:has(>[data-testid="stSliderThumbValue"]) {
+  background:var(--c2-surface)!important;border:1px solid var(--c2-accent); }
+[data-testid="stSliderThumbValue"] * {color:var(--c2-foreground)!important;}
+[data-testid="stCheckbox"] label,[data-testid="stToggle"] label,[data-testid="stRadio"] label {
+  opacity:1!important;color:var(--c2-foreground)!important; }
+[data-testid="stRadio"] label:has(input:checked) p {font-weight:700;text-decoration:underline;text-decoration-color:var(--c2-accent);}
+[data-testid="stRadio"] label:hover {outline:1px solid var(--c2-border);outline-offset:2px;}
+[data-testid="stForm"],hr {border-color:var(--c2-border)!important;}
+.c2-table-panel {color:var(--c2-foreground);background:var(--c2-background);font-family:Inter,"Noto Sans",Arial,sans-serif;}
+.c2-table-controls {display:flex;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:.5rem;}
+.c2-table-controls label {display:grid;gap:.25rem;color:var(--c2-muted);font-size:.875rem;}
+.c2-table-controls input,.c2-table-controls button {padding:.5rem;border:1px solid var(--c2-border);border-radius:.25rem;font:inherit;}
+.c2-table-scroll {overflow:auto;max-height:420px;border:1px solid var(--c2-border);border-radius:.25rem;}
+.c2-table {border-collapse:separate;border-spacing:0;width:100%;font-size:.875rem;color:var(--c2-foreground);}
+.c2-table th {position:sticky;top:0;background:var(--c2-surface);text-align:left;z-index:1;}
+.c2-table th button {font:inherit;font-weight:700;display:block;width:100%;text-align:left;padding:.55rem;border:0!important;white-space:nowrap;}
+.c2-table th[aria-sort="ascending"] button::after {content:' ▲';}
+.c2-table th[aria-sort="descending"] button::after {content:' ▼';}
+.c2-table td {padding:.55rem;border-top:1px solid var(--c2-border);white-space:pre-wrap;min-width:4em;}
+.c2-table tbody tr {background:var(--c2-background);}
+.c2-table tbody tr:nth-child(even),.c2-table tbody tr:hover {background:var(--c2-surface);}
+.c2-table tbody tr:hover {outline:2px solid var(--c2-border);outline-offset:-2px;}
+.c2-table-panel:fullscreen {padding:1.5rem;overflow:auto;}
+.c2-table-panel:fullscreen .c2-table-scroll {max-height:85vh;}
+.c2-table-panel output {font-size:.875rem;color:var(--c2-muted);}
+.js-plotly-plot .modebar {background:transparent!important;}
+.js-plotly-plot:hover .modebar {background:var(--c2-surface)!important;}
+.js-plotly-plot .modebar-btn path {fill:var(--c2-foreground)!important;}
+.js-plotly-plot .modebar-btn:hover {outline:1px solid var(--c2-accent);}
+.js-plotly-plot [data-title]::before,.js-plotly-plot [data-title]::after {
+  background:var(--c2-surface)!important;color:var(--c2-foreground)!important; }
+footer {display:none;}

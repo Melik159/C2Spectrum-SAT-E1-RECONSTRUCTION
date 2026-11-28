@@ -1,0 +1,99 @@
+{
+  "baseline": "76d180e3377451f7699d16962e98b73316be8746",
+  "scope_fr": "Correction de présentation uniquement : thèmes clair/sombre C2Spectrum, composants Streamlit, tableaux accessibles et habillage Plotly. Aucun résultat scientifique modifié.",
+  "scope_en": "Presentation-only correction: C2Spectrum light/dark themes, Streamlit components, accessible tables and Plotly styling. No scientific result modified.",
+  "documentation_traceability": {
+    "resolved_brand_release": "v1.1-20261014",
+    "directive_sha256": "0700d0f794b52dd68f7d0bf21c9d87a8a6c1e7e2e8ed071e85c20760df383e2c",
+    "artifact_type": "Machine-readable execution evidence and authentic GUI screenshots; no new publication edition.",
+    "official_sources_read": [
+      "07_Documentation_Standard/governance/AI_READ_FIRST.md",
+      "07_Documentation_Standard/governance/BRAND_CONTRACT.json",
+      "07_Documentation_Standard/latex/c2s-document.sty",
+      "01_Brand_Foundation color tokens and logo guidance",
+      "07_Documentation_Standard/documents FR/EN guides and templates"
+    ],
+    "fonts": {
+      "ui": [
+        "Inter",
+        "Noto Sans",
+        "Arial",
+        "sans-serif"
+      ],
+      "code": [
+        "IBM Plex Mono",
+        "DejaVu Sans Mono",
+        "Liberation Mono",
+        "monospace"
+      ],
+      "bundled_font_files_added": false,
+      "platform_fontconfig_resolution": "font_fallbacks.json"
+    },
+    "official_logos": "Unchanged; covered by preserved historical SHA-256 manifest"
+  },
+  "semantic_tokens": [
+    "background",
+    "surface",
+    "foreground",
+    "muted",
+    "border",
+    "accent"
+  ],
+  "official_palette": {
+    "graphite": "#080C0D",
+    "anthracite": "#1E2124",
+    "red": "#D01F26",
+    "off_white": "#E8E8E5",
+    "technical_gray": "#3A3F44",
+    "gray": "#858B8F",
+    "white": "#FFFFFF"
+  },
+  "contrast_method": {
+    "rules": [
+      "WCAG 2.2 SC 1.4.3: 4.5 for ordinary text; 3 for text >=24px or >=18.6666666667px at weight >=700",
+      "Ratios use unrounded sRGB relative luminance",
+      "CSS/SVG computed foreground, background and opacity are composited; input values/placeholders inspected separately",
+      "Visible surface samples are checked against original PNG pixels with maximum channel error 2/255",
+      "Plotly SVG text, hover shapes and actual rendered WebGL axis styles checked separately",
+      "Semantic border/accent pairs tested against the 3:1 non-text threshold"
+    ],
+    "sources": [
+      "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html"
+    ],
+    "exclusions": [
+      "Frozen PDF/raster figure text and official logo artwork",
+      "Native browser PDF/audio controls and browser chrome",
+      "Antialiased glyph-edge pixels are not used as the WCAG foreground color",
+      "This is contrast qualification, not a full WCAG accessibility certification"
+    ]
+  },
+  "browser_environment": {
+    "platform": "Ubuntu 22.04.5 x86-64",
+    "python": "3.14.4",
+    "streamlit": "1.67.0",
+    "playwright": "1.65.2",
+    "chromium": "159.0.8154.6",
+    "firefox": "159.0",
+    "source_snapshot_without_git": true,
+    "chromium_sandbox_enabled": true,
+    "firefox_sandbox_disabled": false,
+    "firefox_rendering": "Headful on private authenticated Xvfb display; Mesa llvmpipe software WebGL",
+    "system_packages_changed": false,
+    "production_services_changed": false,
+    "external_app_requests": "Blocked and counted by the test harness"
+  },
+  "reproduce": [
+    "./start_gui.sh setup",
+    "./start_gui.sh test",
+    "Use the installed locked Python and PYTHONPATH=src; install both matching Playwright browsers in a project-local cache.",
+    "Start gui/app.py on localhost:8506 and tools/release/theme_components.py on localhost:8507 with the same Streamlit theme/server flags used by sate1_gui.cli start.",
+    "python tools/release/browser_themes.py --url http://127.0.0.1:8506 --components-url http://127.0.0.1:8507 --output PRIVATE_OUTPUT --headed-firefox",
+    "For headed Firefox, use a normal local display or a private authenticated Xvfb display. Keep browser sandboxes enabled; no simulation is submitted by this harness."
+  ],
+  "historical_verdicts": {
+    "SCIENTIFIC_QUALIFICATION": "PARTIAL (unchanged)",
+    "WINDOWS_WSL2_QUALIFICATION": "NOT_TESTED (unchanged)"
+  },
+  "privacy": "Personal filesystem prefixes and JUnit hostnames generalized only in distributed text receipts. PNGs are unmodified browser captures; raw local logs retained privately."
+}

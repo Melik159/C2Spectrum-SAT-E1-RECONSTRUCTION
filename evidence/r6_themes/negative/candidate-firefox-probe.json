@@ -1,0 +1,561 @@
+{
+  "measurements": [
+    {
+      "tag": "A",
+      "component": "stSkipToContent",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 16,
+      "font_weight": 400,
+      "ratio": 19.649578290947908,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "Skip to main content",
+      "count": 1
+    },
+    {
+      "tag": "P",
+      "component": "stMarkdownContainer",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        232,
+        232,
+        229
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 16.005268939080807,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "Sombre",
+      "count": 21
+    },
+    {
+      "tag": "P",
+      "component": "stMarkdownContainer",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        232,
+        232,
+        229
+      ],
+      "font_size_px": 14,
+      "font_weight": 700,
+      "ratio": 16.005268939080807,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "Clair",
+      "count": 3
+    },
+    {
+      "tag": "P",
+      "component": "stCaptionContainer",
+      "foreground": [
+        127.60000000000001,
+        130.60000000000002,
+        132.4
+      ],
+      "background": [
+        232,
+        232,
+        229
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 3.1258988280541318,
+      "required": 4.5,
+      "opacity": 0.6,
+      "disabled": false,
+      "example": "SAT-E1-RECONSTRUCTION \u00b7 R6",
+      "count": 4
+    },
+    {
+      "tag": "P",
+      "component": "stCaptionContainer",
+      "foreground": [
+        136.8,
+        139.8,
+        142.8
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 3.3896817062325906,
+      "required": 4.5,
+      "opacity": 0.6,
+      "disabled": false,
+      "example": "C2SPECTRUM / LABORATOIRE DE T\u00c9L\u00c9COMMUNICATIONS SATELLITAIRES",
+      "count": 4
+    },
+    {
+      "tag": "SPAN",
+      "component": "stHeadingWithActionElements",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 33.6,
+      "font_weight": 700,
+      "ratio": 19.649578290947908,
+      "required": 3,
+      "opacity": 1,
+      "disabled": false,
+      "example": "01 \u00b7 Vue g\u00e9n\u00e9rale",
+      "count": 1
+    },
+    {
+      "tag": "P",
+      "component": "stMarkdownContainer",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 16,
+      "font_weight": 400,
+      "ratio": 19.649578290947908,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "Du signal IQ synth\u00e9tique aux services reconstruits. Les vues conservent les p\u00e9rim\u00e8tres de qualification propres \u00e0 chaque exp\u00e9rienc",
+      "count": 1
+    },
+    {
+      "tag": "P",
+      "component": "stMarkdownContainer",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 19.649578290947908,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "Qualification technique globale",
+      "count": 7
+    },
+    {
+      "tag": "P",
+      "component": "stMarkdownContainer",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 36,
+      "font_weight": 400,
+      "ratio": 19.649578290947908,
+      "required": 3,
+      "opacity": 1,
+      "disabled": false,
+      "example": "PARTIAL",
+      "count": 6
+    },
+    {
+      "tag": "LABEL",
+      "component": "stHtml",
+      "foreground": [
+        58,
+        63,
+        68
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 10.636240244828214,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "Filtrer le tableau",
+      "count": 2
+    },
+    {
+      "tag": "BUTTON",
+      "component": "stHtml",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        232,
+        232,
+        229
+      ],
+      "font_size_px": 16,
+      "font_weight": 400,
+      "ratio": 16.005268939080807,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "Plein \u00e9cran",
+      "count": 2
+    },
+    {
+      "tag": "BUTTON",
+      "component": "stHtml",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        232,
+        232,
+        229
+      ],
+      "font_size_px": 14,
+      "font_weight": 700,
+      "ratio": 16.005268939080807,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "Sens",
+      "count": 10
+    },
+    {
+      "tag": "TD",
+      "component": "stHtml",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 19.649578290947908,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "AB",
+      "count": 10
+    },
+    {
+      "tag": "TD",
+      "component": "stHtml",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        232,
+        232,
+        229
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 16.005268939080807,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "BA",
+      "count": 7
+    },
+    {
+      "tag": "OUTPUT",
+      "component": "stHtml",
+      "foreground": [
+        58,
+        63,
+        68
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 10.636240244828214,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "2 / 2",
+      "count": 2
+    },
+    {
+      "tag": "text",
+      "component": "stPlotlyChart",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        232,
+        232,
+        229
+      ],
+      "font_size_px": 13,
+      "font_weight": 400,
+      "ratio": 16.005268939080807,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "Services",
+      "count": 12
+    },
+    {
+      "tag": "P",
+      "component": "stMarkdownContainer",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        232,
+        232,
+        229
+      ],
+      "font_size_px": 16,
+      "font_weight": 400,
+      "ratio": 16.005268939080807,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "Profil B exp\u00e9rimental. Les campagnes Monte-Carlo et d\u2019ablation sont r\u00e9alis\u00e9es au domaine symbole : elles ne valident pas \u00e0 elles s",
+      "count": 1
+    },
+    {
+      "tag": "SPAN",
+      "component": "stCode",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        232,
+        232,
+        229
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 16.005268939080807,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "ID: historical_1",
+      "count": 1
+    },
+    {
+      "tag": "CODE",
+      "component": "stCode",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        232,
+        232,
+        229
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 16.005268939080807,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "Engine: 5a67745bd71ccd04387ae97268f82cfd9fc8f55f",
+      "count": 3
+    },
+    {
+      "tag": "SPAN",
+      "component": "stJson",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        232,
+        232,
+        229
+      ],
+      "font_size_px": 14,
+      "font_weight": 700,
+      "ratio": 16.005268939080807,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "{",
+      "count": 4
+    },
+    {
+      "tag": "SPAN",
+      "component": "stJson",
+      "foreground": [
+        41.6,
+        45,
+        45.400000000000006
+      ],
+      "background": [
+        232,
+        232,
+        229
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 11.323203826121254,
+      "required": 4.5,
+      "opacity": 0.85,
+      "disabled": false,
+      "example": "\"",
+      "count": 27
+    },
+    {
+      "tag": "SPAN",
+      "component": "stJson",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        232,
+        232,
+        229
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 16.005268939080807,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": ":",
+      "count": 30
+    },
+    {
+      "tag": "DIV",
+      "component": "stJson",
+      "foreground": [
+        8,
+        12,
+        13
+      ],
+      "background": [
+        232,
+        232,
+        229
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 16.005268939080807,
+      "required": 4.5,
+      "opacity": 1,
+      "disabled": false,
+      "example": "1",
+      "count": 2
+    }
+  ],
+  "failures": [
+    {
+      "tag": "P",
+      "component": "stCaptionContainer",
+      "foreground": [
+        127.60000000000001,
+        130.60000000000002,
+        132.4
+      ],
+      "background": [
+        232,
+        232,
+        229
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 3.1258988280541318,
+      "required": 4.5,
+      "opacity": 0.6,
+      "disabled": false,
+      "example": "SAT-E1-RECONSTRUCTION \u00b7 R6",
+      "count": 4
+    },
+    {
+      "tag": "P",
+      "component": "stCaptionContainer",
+      "foreground": [
+        136.8,
+        139.8,
+        142.8
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "font_size_px": 14,
+      "font_weight": 400,
+      "ratio": 3.3896817062325906,
+      "required": 4.5,
+      "opacity": 0.6,
+      "disabled": false,
+      "example": "C2SPECTRUM / LABORATOIRE DE T\u00c9L\u00c9COMMUNICATIONS SATELLITAIRES",
+      "count": 4
+    }
+  ],
+  "unresolved": [],
+  "text_nodes": 161,
+  "images": 1,
+  "frames": 0,
+  "semantic_tables": 2
+}

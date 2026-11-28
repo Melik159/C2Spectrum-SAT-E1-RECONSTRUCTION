@@ -1,0 +1,31 @@
+{
+  "verdict": "PASS",
+  "reviewed_utc": "2026-11-28T10:53:06.043964+00:00",
+  "reviewer": "Codex visual inspection using actual PNG files",
+  "method": "All initial route/chart/state screenshots inspected on labeled contact sheets, then all targeted Firefox IQ recaptures. Representative code, controls, plots and hover labels additionally inspected at native image resolution. Contact sheets are derived review aids, not screenshots or scientific figures. Original PNGs remain unchanged.",
+  "viewport_css_px": [
+    1440,
+    1100
+  ],
+  "qualified_screenshots": 448,
+  "initial_run_pngs": 444,
+  "targeted_recheck_pngs": 12,
+  "superseded_initial_pngs": 8,
+  "checked": [
+    "Expander content and headers",
+    "Monochrome readable code and JSON",
+    "Selected and hovered menus",
+    "Normal/active/focused/disabled buttons and input fields",
+    "Secondary captions and input helpers",
+    "Tables, filtering, sorting and fullscreen",
+    "Plotly axes, legends, annotations, 3D axis text and hover labels",
+    "Both languages and both themes in both browsers"
+  ],
+  "visual_issue_found": "Four initial Firefox IQ route screenshots showed a loading skeleton. Required chart counts added to harness; complete recheck passed.",
+  "qualified_screenshot_inventory": "SCREENSHOTS_SHA256.txt",
+  "limits": [
+    "Frozen PDF content and native browser controls are excluded from DOM contrast qualification.",
+    "3D geometry retains its historical projection and framing; this fix changes colors, not camera geometry.",
+    "Manual contact-sheet review detects missing plots and broad styling errors; exact contrast relies on rendered-style measurements and pixel probes."
+  ]
+}

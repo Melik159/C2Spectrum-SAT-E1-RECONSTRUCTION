@@ -1,0 +1,18 @@
+RUN chromium FR dark
+CONTRAST {'browser': 'chromium', 'language': 'FR', 'theme': 'dark', 'view': 'expert_07'} normal [('stCaptionContainer', 'TS16 porte la signalisation commune CCS, et n', 1.604)]
+RUN chromium FR light
+CONTRAST {'browser': 'chromium', 'language': 'FR', 'theme': 'light', 'view': 'expert_07'} normal [('stCaptionContainer', 'TS16 porte la signalisation commune CCS, et n', 1.831)]
+CONTRAST {'browser': 'chromium', 'language': 'FR', 'theme': 'light', 'view': 'components'} input_focus [('InputInstructions', 'Press Enter to apply', 1.152)]
+CONTRAST {'browser': 'chromium', 'language': 'FR', 'theme': 'light', 'view': 'components'} button_hover [('InputInstructions', 'Press Enter to apply', 1.152)]
+RUN chromium EN dark
+CONTRAST {'browser': 'chromium', 'language': 'EN', 'theme': 'dark', 'view': 'expert_07'} normal [('stCaptionContainer', 'TS16 carries common-channel CCS signaling, no', 1.604)]
+RUN chromium EN light
+CONTRAST {'browser': 'chromium', 'language': 'EN', 'theme': 'light', 'view': 'expert_07'} normal [('stCaptionContainer', 'TS16 carries common-channel CCS signaling, no', 1.831)]
+RUN firefox FR dark
+CONTRAST {'browser': 'firefox', 'language': 'FR', 'theme': 'dark', 'view': 'expert_07'} normal [('stCaptionContainer', 'TS16 porte la signalisation commune CCS, et n', 1.604)]
+RUN firefox FR light
+RUN firefox EN dark
+CONTRAST {'browser': 'firefox', 'language': 'EN', 'theme': 'dark', 'view': 'expert_07'} normal [('stCaptionContainer', 'TS16 carries common-channel CCS signaling, no', 1.604)]
+RUN firefox EN light
+CONTRAST {'browser': 'firefox', 'language': 'EN', 'theme': 'light', 'view': 'expert_07'} normal [('stCaptionContainer', 'TS16 carries common-channel CCS signaling, no', 1.831)]
+{"verdict": "FAIL", "route_count": 168, "state_count": 264, "minimum_text_ratio": 1.1524464313647624}

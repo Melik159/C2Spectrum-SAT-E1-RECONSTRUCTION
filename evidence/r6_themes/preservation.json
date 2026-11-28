@@ -1,0 +1,20 @@
+{
+  "baseline": "76d180e3377451f7699d16962e98b73316be8746",
+  "historical_files_checked": 996,
+  "unexpected_changes": [],
+  "protected_scientific_hashes_checked": 406,
+  "science_failures": [],
+  "tested_source_matches_checkout": true,
+  "unchanged_scopes": [
+    "scientific engine",
+    "scientific plot factory",
+    "experimental results",
+    "recorded corpus and figures",
+    "Python and dependency locks",
+    "Bubblewrap isolation",
+    "installer",
+    "official SVG logos"
+  ],
+  "retained_test_ids": "tests/retained_test_ids.json",
+  "verdict": "PASS"
+}

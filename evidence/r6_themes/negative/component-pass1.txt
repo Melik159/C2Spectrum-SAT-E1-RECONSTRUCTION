@@ -1,0 +1,18 @@
+RUN chromium FR dark
+CONTRAST {'browser': 'chromium', 'language': 'FR', 'theme': 'dark', 'view': 'components'} normal [('stMarkdownContainer', '5', 4.379)]
+CONTRAST {'browser': 'chromium', 'language': 'FR', 'theme': 'dark', 'view': 'components'} input_focus [('stMarkdownContainer', '5', 4.379)]
+CONTRAST {'browser': 'chromium', 'language': 'FR', 'theme': 'dark', 'view': 'components'} button_hover [('stMarkdownContainer', '5', 4.379)]
+CONTRAST {'browser': 'chromium', 'language': 'FR', 'theme': 'dark', 'view': 'components'} button_focus [('stMarkdownContainer', '5', 4.379)]
+CONTRAST {'browser': 'chromium', 'language': 'FR', 'theme': 'dark', 'view': 'components'} button_active [('stMarkdownContainer', '5', 4.379)]
+CONTRAST {'browser': 'chromium', 'language': 'FR', 'theme': 'dark', 'view': 'components'} tooltip [('stMarkdownContainer', '5', 4.379)]
+CONTRAST {'browser': 'chromium', 'language': 'FR', 'theme': 'dark', 'view': 'components'} table_filter [('stMarkdownContainer', '5', 4.379)]
+CONTRAST {'browser': 'chromium', 'language': 'FR', 'theme': 'dark', 'view': 'components'} table_hover [('stMarkdownContainer', '5', 4.379)]
+CONTRAST {'browser': 'chromium', 'language': 'FR', 'theme': 'dark', 'view': 'components'} table_fullscreen [('stMarkdownContainer', '5', 4.379)]
+Traceback (most recent call last):
+  File "<QUALIFICATION_ROOT>/candidate/tools/release/browser_themes.py", line 152, in <module>
+    if __name__=='__main__':raise SystemExit(main())
+                                             ~~~~^^
+  File "<QUALIFICATION_ROOT>/candidate/tools/release/browser_themes.py", line 140, in main
+    assert page.locator('.hovertext').count(),'Expected a real Plotly hover label'
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+AssertionError: Expected a real Plotly hover label

@@ -1,0 +1,3382 @@
+{
+  "browsers": {
+    "firefox": "159.0"
+  },
+  "routes": [
+    {
+      "measurements": [
+        {
+          "tag": "A",
+          "component": "stSkipToContent",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Skip to main content",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Sombre",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Clair",
+          "count": 6
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.688715283658925,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "SAT-E1-RECONSTRUCTION · R6",
+          "count": 4
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "C2SPECTRUM / LABORATOIRE DE TÉLÉCOMMUNICATIONS SATELLITAIRES",
+          "count": 6
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 33.6,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Découverte",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Étape 2 / 9",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 28,
+          "font_weight": 600,
+          "ratio": 16.005268939080807,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Voir le signal IQ",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Le récepteur commence par deux listes de nombres : I et Q. Ensemble, elles décrivent l’amplitude et la phase du signal. Le bruit r",
+          "count": 1
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 13,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "0",
+          "count": 18
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Temps (ms)",
+          "count": 2
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "results/r4/diagnostic_arrays.npz · noisy_iq",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Référence originale utilisée pour cette vue : non",
+          "count": 1
+        },
+        {
+          "tag": "INPUT",
+          "component": "input-value",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "FR",
+          "count": 1
+        },
+        {
+          "tag": "INPUT",
+          "component": "input-value",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "15 s",
+          "count": 1
+        }
+      ],
+      "failures": [],
+      "unresolved": [],
+      "surfaces": [
+        {
+          "component": "stSidebar",
+          "x": 5,
+          "y": 100,
+          "expected": [
+            30,
+            33,
+            36
+          ],
+          "actual": [
+            30,
+            33,
+            36
+          ],
+          "max_channel_error": 0
+        },
+        {
+          "component": "INPUT",
+          "x": 26,
+          "y": 124,
+          "expected": [
+            30,
+            33,
+            36
+          ],
+          "actual": [
+            30,
+            33,
+            36
+          ],
+          "max_channel_error": 0
+        },
+        {
+          "component": "INPUT",
+          "x": 1051,
+          "y": 273,
+          "expected": [
+            30,
+            33,
+            36
+          ],
+          "actual": [
+            30,
+            33,
+            36
+          ],
+          "max_channel_error": 0
+        }
+      ],
+      "device_pixel_ratio": 1,
+      "text_nodes": 46,
+      "images": 1,
+      "frames": 0,
+      "semantic_tables": 0,
+      "browser": "firefox",
+      "language": "FR",
+      "theme": "dark",
+      "view": "discovery_02",
+      "state": "normal",
+      "screenshot": "screenshots/firefox_FR_dark_discovery_02_normal.png",
+      "screenshot_sha256": "c000a54d329f63c61a9318e3712d9bdbb49910898a35d381b0d1045a15256294",
+      "pixel_failures": [],
+      "plots": [
+        {
+          "background": "#080C0D",
+          "foreground": "#E8E8E5",
+          "hover_background": "#1E2124",
+          "hover_foreground": "#E8E8E5",
+          "scene": null,
+          "trace_types": [
+            "scattergl",
+            "scattergl",
+            "scattergl"
+          ],
+          "screenshot": "screenshots/firefox_FR_dark_discovery_02_plot01.png",
+          "screenshot_sha256": "01e0527151ce2925f922de4f1fc7427c93376d4e7119006b47215c512763a6aa"
+        }
+      ]
+    },
+    {
+      "measurements": [
+        {
+          "tag": "A",
+          "component": "stSkipToContent",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Skip to main content",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Sombre",
+          "count": 6
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Clair",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            58,
+            63,
+            68
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 8.663589777780313,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "SAT-E1-RECONSTRUCTION · R6",
+          "count": 4
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            58,
+            63,
+            68
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 10.636240244828214,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "C2SPECTRUM / LABORATOIRE DE TÉLÉCOMMUNICATIONS SATELLITAIRES",
+          "count": 6
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 33.6,
+          "font_weight": 700,
+          "ratio": 19.649578290947908,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Découverte",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Étape 2 / 9",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 28,
+          "font_weight": 600,
+          "ratio": 19.649578290947908,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Voir le signal IQ",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Le récepteur commence par deux listes de nombres : I et Q. Ensemble, elles décrivent l’amplitude et la phase du signal. Le bruit r",
+          "count": 1
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 13,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "0",
+          "count": 18
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Temps (ms)",
+          "count": 2
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "results/r4/diagnostic_arrays.npz · noisy_iq",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Référence originale utilisée pour cette vue : non",
+          "count": 1
+        },
+        {
+          "tag": "INPUT",
+          "component": "input-value",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "FR",
+          "count": 1
+        },
+        {
+          "tag": "INPUT",
+          "component": "input-value",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "15 s",
+          "count": 1
+        }
+      ],
+      "failures": [],
+      "unresolved": [],
+      "surfaces": [
+        {
+          "component": "stSidebar",
+          "x": 5,
+          "y": 100,
+          "expected": [
+            232,
+            232,
+            229
+          ],
+          "actual": [
+            232,
+            232,
+            229
+          ],
+          "max_channel_error": 0
+        },
+        {
+          "component": "INPUT",
+          "x": 26,
+          "y": 124,
+          "expected": [
+            232,
+            232,
+            229
+          ],
+          "actual": [
+            232,
+            232,
+            229
+          ],
+          "max_channel_error": 0
+        },
+        {
+          "component": "INPUT",
+          "x": 1051,
+          "y": 273,
+          "expected": [
+            232,
+            232,
+            229
+          ],
+          "actual": [
+            232,
+            232,
+            229
+          ],
+          "max_channel_error": 0
+        }
+      ],
+      "device_pixel_ratio": 1,
+      "text_nodes": 46,
+      "images": 1,
+      "frames": 0,
+      "semantic_tables": 0,
+      "browser": "firefox",
+      "language": "FR",
+      "theme": "light",
+      "view": "discovery_02",
+      "state": "normal",
+      "screenshot": "screenshots/firefox_FR_light_discovery_02_normal.png",
+      "screenshot_sha256": "f2e39380618eaa5706c87f9b16905a144aa2de6f7474be8dd0fc19e9cb68976d",
+      "pixel_failures": [],
+      "plots": [
+        {
+          "background": "#FFFFFF",
+          "foreground": "#080C0D",
+          "hover_background": "#E8E8E5",
+          "hover_foreground": "#080C0D",
+          "scene": null,
+          "trace_types": [
+            "scattergl",
+            "scattergl",
+            "scattergl"
+          ],
+          "screenshot": "screenshots/firefox_FR_light_discovery_02_plot01.png",
+          "screenshot_sha256": "bdb9c93b43650763019b432d8445178fb8f9b96cbd201796d5b768e7a0c9e51f"
+        }
+      ]
+    },
+    {
+      "measurements": [
+        {
+          "tag": "DIV",
+          "component": "log",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "2 options available.",
+          "count": 1
+        },
+        {
+          "tag": "A",
+          "component": "stSkipToContent",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Skip to main content",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Dark",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Light",
+          "count": 6
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.688715283658925,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "SAT-E1-RECONSTRUCTION · R6",
+          "count": 4
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "C2SPECTRUM / SATELLITE COMMUNICATIONS LABORATORY",
+          "count": 6
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 33.6,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Discovery",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Step 2 / 9",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 28,
+          "font_weight": 600,
+          "ratio": 16.005268939080807,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "See the IQ signal",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "The receiver starts with two lists of numbers: I and Q. Together they describe the signal amplitude and phase. Noise makes their c",
+          "count": 1
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 13,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "0",
+          "count": 18
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Time (ms)",
+          "count": 2
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "results/r4/diagnostic_arrays.npz · noisy_iq",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Original reference used for this view: no",
+          "count": 1
+        },
+        {
+          "tag": "INPUT",
+          "component": "input-value",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "EN",
+          "count": 1
+        },
+        {
+          "tag": "INPUT",
+          "component": "input-value",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "15 s",
+          "count": 1
+        }
+      ],
+      "failures": [],
+      "unresolved": [],
+      "surfaces": [
+        {
+          "component": "stSidebar",
+          "x": 5,
+          "y": 100,
+          "expected": [
+            30,
+            33,
+            36
+          ],
+          "actual": [
+            30,
+            33,
+            36
+          ],
+          "max_channel_error": 0
+        },
+        {
+          "component": "INPUT",
+          "x": 26,
+          "y": 124,
+          "expected": [
+            30,
+            33,
+            36
+          ],
+          "actual": [
+            30,
+            33,
+            36
+          ],
+          "max_channel_error": 0
+        },
+        {
+          "component": "INPUT",
+          "x": 1051,
+          "y": 273,
+          "expected": [
+            30,
+            33,
+            36
+          ],
+          "actual": [
+            30,
+            33,
+            36
+          ],
+          "max_channel_error": 0
+        }
+      ],
+      "device_pixel_ratio": 1,
+      "text_nodes": 47,
+      "images": 1,
+      "frames": 0,
+      "semantic_tables": 0,
+      "browser": "firefox",
+      "language": "EN",
+      "theme": "dark",
+      "view": "discovery_02",
+      "state": "normal",
+      "screenshot": "screenshots/firefox_EN_dark_discovery_02_normal.png",
+      "screenshot_sha256": "4581bfdb7cf02cc7ac96bab94d54f18ddb95483cb121fd0c2dba952f31e58b58",
+      "pixel_failures": [],
+      "plots": [
+        {
+          "background": "#080C0D",
+          "foreground": "#E8E8E5",
+          "hover_background": "#1E2124",
+          "hover_foreground": "#E8E8E5",
+          "scene": null,
+          "trace_types": [
+            "scattergl",
+            "scattergl",
+            "scattergl"
+          ],
+          "screenshot": "screenshots/firefox_EN_dark_discovery_02_plot01.png",
+          "screenshot_sha256": "0ea876a8664bb40f74329704205ca8c0ce6d59058efce6028e2ab0d5a995b09e"
+        }
+      ]
+    },
+    {
+      "measurements": [
+        {
+          "tag": "DIV",
+          "component": "log",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "2 options available.",
+          "count": 1
+        },
+        {
+          "tag": "A",
+          "component": "stSkipToContent",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Skip to main content",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Dark",
+          "count": 6
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Light",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            58,
+            63,
+            68
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 8.663589777780313,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "SAT-E1-RECONSTRUCTION · R6",
+          "count": 4
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            58,
+            63,
+            68
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 10.636240244828214,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "C2SPECTRUM / SATELLITE COMMUNICATIONS LABORATORY",
+          "count": 6
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 33.6,
+          "font_weight": 700,
+          "ratio": 19.649578290947908,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Discovery",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Step 2 / 9",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 28,
+          "font_weight": 600,
+          "ratio": 19.649578290947908,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "See the IQ signal",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "The receiver starts with two lists of numbers: I and Q. Together they describe the signal amplitude and phase. Noise makes their c",
+          "count": 1
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 13,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "0",
+          "count": 18
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Time (ms)",
+          "count": 2
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "results/r4/diagnostic_arrays.npz · noisy_iq",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Original reference used for this view: no",
+          "count": 1
+        },
+        {
+          "tag": "INPUT",
+          "component": "input-value",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "EN",
+          "count": 1
+        },
+        {
+          "tag": "INPUT",
+          "component": "input-value",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "15 s",
+          "count": 1
+        }
+      ],
+      "failures": [],
+      "unresolved": [],
+      "surfaces": [
+        {
+          "component": "stSidebar",
+          "x": 5,
+          "y": 100,
+          "expected": [
+            232,
+            232,
+            229
+          ],
+          "actual": [
+            232,
+            232,
+            229
+          ],
+          "max_channel_error": 0
+        },
+        {
+          "component": "INPUT",
+          "x": 26,
+          "y": 124,
+          "expected": [
+            232,
+            232,
+            229
+          ],
+          "actual": [
+            232,
+            232,
+            229
+          ],
+          "max_channel_error": 0
+        },
+        {
+          "component": "INPUT",
+          "x": 1051,
+          "y": 273,
+          "expected": [
+            232,
+            232,
+            229
+          ],
+          "actual": [
+            232,
+            232,
+            229
+          ],
+          "max_channel_error": 0
+        }
+      ],
+      "device_pixel_ratio": 1,
+      "text_nodes": 47,
+      "images": 1,
+      "frames": 0,
+      "semantic_tables": 0,
+      "browser": "firefox",
+      "language": "EN",
+      "theme": "light",
+      "view": "discovery_02",
+      "state": "normal",
+      "screenshot": "screenshots/firefox_EN_light_discovery_02_normal.png",
+      "screenshot_sha256": "8a211bfac18c4885fafce919cac40c8b9f604cf905ccb009a4173f7552d702e1",
+      "pixel_failures": [],
+      "plots": [
+        {
+          "background": "#FFFFFF",
+          "foreground": "#080C0D",
+          "hover_background": "#E8E8E5",
+          "hover_foreground": "#080C0D",
+          "scene": null,
+          "trace_types": [
+            "scattergl",
+            "scattergl",
+            "scattergl"
+          ],
+          "screenshot": "screenshots/firefox_EN_light_discovery_02_plot01.png",
+          "screenshot_sha256": "66523f24637c195d1f29ca48bc0cd5ba0dd576500ad10afd6137aa4c927db7f8"
+        }
+      ]
+    }
+  ],
+  "states": [
+    {
+      "measurements": [
+        {
+          "tag": "A",
+          "component": "stSkipToContent",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Skip to main content",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Sombre",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Clair",
+          "count": 5
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.688715283658925,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "SAT-E1-RECONSTRUCTION · R6",
+          "count": 4
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "C2SPECTRUM / LABORATOIRE DE TÉLÉCOMMUNICATIONS SATELLITAIRES",
+          "count": 6
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 33.6,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Découverte",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Étape 2 / 9",
+          "count": 2
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 28,
+          "font_weight": 600,
+          "ratio": 16.005268939080807,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Voir le signal IQ",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Le récepteur commence par deux listes de nombres : I et Q. Ensemble, elles décrivent l’amplitude et la phase du signal. Le bruit r",
+          "count": 1
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 13,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "0",
+          "count": 18
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Temps (ms)",
+          "count": 2
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "results/r4/diagnostic_arrays.npz · noisy_iq",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Référence originale utilisée pour cette vue : non",
+          "count": 1
+        },
+        {
+          "tag": "INPUT",
+          "component": "input-value",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "FR",
+          "count": 1
+        },
+        {
+          "tag": "INPUT",
+          "component": "input-value",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "15 s",
+          "count": 1
+        }
+      ],
+      "failures": [],
+      "unresolved": [],
+      "surfaces": [
+        {
+          "component": "stSidebar",
+          "x": 5,
+          "y": 100,
+          "expected": [
+            30,
+            33,
+            36
+          ],
+          "actual": [
+            30,
+            33,
+            36
+          ],
+          "max_channel_error": 0
+        },
+        {
+          "component": "INPUT",
+          "x": 26,
+          "y": 124,
+          "expected": [
+            30,
+            33,
+            36
+          ],
+          "actual": [
+            30,
+            33,
+            36
+          ],
+          "max_channel_error": 0
+        },
+        {
+          "component": "INPUT",
+          "x": 1051,
+          "y": 273,
+          "expected": [
+            30,
+            33,
+            36
+          ],
+          "actual": [
+            30,
+            33,
+            36
+          ],
+          "max_channel_error": 0
+        }
+      ],
+      "device_pixel_ratio": 1,
+      "text_nodes": 46,
+      "images": 1,
+      "frames": 0,
+      "semantic_tables": 0,
+      "browser": "firefox",
+      "language": "FR",
+      "theme": "dark",
+      "view": "discovery_02",
+      "state": "expanded",
+      "screenshot": "screenshots/firefox_FR_dark_discovery_02_expanded.png",
+      "screenshot_sha256": "9b8c735a62e7290961ec63bdabc6ee9ff7fb6f0576b6416491d88e457cd7c8cd",
+      "pixel_failures": []
+    },
+    {
+      "measurements": [
+        {
+          "tag": "A",
+          "component": "stSkipToContent",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Skip to main content",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Sombre",
+          "count": 5
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Clair",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            58,
+            63,
+            68
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 8.663589777780313,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "SAT-E1-RECONSTRUCTION · R6",
+          "count": 4
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            58,
+            63,
+            68
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 10.636240244828214,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "C2SPECTRUM / LABORATOIRE DE TÉLÉCOMMUNICATIONS SATELLITAIRES",
+          "count": 6
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 33.6,
+          "font_weight": 700,
+          "ratio": 19.649578290947908,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Découverte",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Étape 2 / 9",
+          "count": 2
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 28,
+          "font_weight": 600,
+          "ratio": 19.649578290947908,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Voir le signal IQ",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Le récepteur commence par deux listes de nombres : I et Q. Ensemble, elles décrivent l’amplitude et la phase du signal. Le bruit r",
+          "count": 1
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 13,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "0",
+          "count": 18
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Temps (ms)",
+          "count": 2
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "results/r4/diagnostic_arrays.npz · noisy_iq",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Référence originale utilisée pour cette vue : non",
+          "count": 1
+        },
+        {
+          "tag": "INPUT",
+          "component": "input-value",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "FR",
+          "count": 1
+        },
+        {
+          "tag": "INPUT",
+          "component": "input-value",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "15 s",
+          "count": 1
+        }
+      ],
+      "failures": [],
+      "unresolved": [],
+      "surfaces": [
+        {
+          "component": "stSidebar",
+          "x": 5,
+          "y": 100,
+          "expected": [
+            232,
+            232,
+            229
+          ],
+          "actual": [
+            232,
+            232,
+            229
+          ],
+          "max_channel_error": 0
+        },
+        {
+          "component": "INPUT",
+          "x": 26,
+          "y": 124,
+          "expected": [
+            232,
+            232,
+            229
+          ],
+          "actual": [
+            232,
+            232,
+            229
+          ],
+          "max_channel_error": 0
+        },
+        {
+          "component": "INPUT",
+          "x": 1051,
+          "y": 273,
+          "expected": [
+            232,
+            232,
+            229
+          ],
+          "actual": [
+            232,
+            232,
+            229
+          ],
+          "max_channel_error": 0
+        }
+      ],
+      "device_pixel_ratio": 1,
+      "text_nodes": 46,
+      "images": 1,
+      "frames": 0,
+      "semantic_tables": 0,
+      "browser": "firefox",
+      "language": "FR",
+      "theme": "light",
+      "view": "discovery_02",
+      "state": "expanded",
+      "screenshot": "screenshots/firefox_FR_light_discovery_02_expanded.png",
+      "screenshot_sha256": "54c4862bb13a551d638d8fa9de254de56988482219c5e4e28390dd642fc8758e",
+      "pixel_failures": []
+    },
+    {
+      "measurements": [
+        {
+          "tag": "DIV",
+          "component": "log",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "2 options available.",
+          "count": 1
+        },
+        {
+          "tag": "A",
+          "component": "stSkipToContent",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Skip to main content",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Dark",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Light",
+          "count": 5
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.688715283658925,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "SAT-E1-RECONSTRUCTION · R6",
+          "count": 4
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "C2SPECTRUM / SATELLITE COMMUNICATIONS LABORATORY",
+          "count": 6
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 33.6,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Discovery",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Step 2 / 9",
+          "count": 2
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 28,
+          "font_weight": 600,
+          "ratio": 16.005268939080807,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "See the IQ signal",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "The receiver starts with two lists of numbers: I and Q. Together they describe the signal amplitude and phase. Noise makes their c",
+          "count": 1
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 13,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "0",
+          "count": 18
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Time (ms)",
+          "count": 2
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "results/r4/diagnostic_arrays.npz · noisy_iq",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Original reference used for this view: no",
+          "count": 1
+        },
+        {
+          "tag": "INPUT",
+          "component": "input-value",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "EN",
+          "count": 1
+        },
+        {
+          "tag": "INPUT",
+          "component": "input-value",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "15 s",
+          "count": 1
+        }
+      ],
+      "failures": [],
+      "unresolved": [],
+      "surfaces": [
+        {
+          "component": "stSidebar",
+          "x": 5,
+          "y": 100,
+          "expected": [
+            30,
+            33,
+            36
+          ],
+          "actual": [
+            30,
+            33,
+            36
+          ],
+          "max_channel_error": 0
+        },
+        {
+          "component": "INPUT",
+          "x": 26,
+          "y": 124,
+          "expected": [
+            30,
+            33,
+            36
+          ],
+          "actual": [
+            30,
+            33,
+            36
+          ],
+          "max_channel_error": 0
+        },
+        {
+          "component": "INPUT",
+          "x": 1051,
+          "y": 273,
+          "expected": [
+            30,
+            33,
+            36
+          ],
+          "actual": [
+            30,
+            33,
+            36
+          ],
+          "max_channel_error": 0
+        }
+      ],
+      "device_pixel_ratio": 1,
+      "text_nodes": 47,
+      "images": 1,
+      "frames": 0,
+      "semantic_tables": 0,
+      "browser": "firefox",
+      "language": "EN",
+      "theme": "dark",
+      "view": "discovery_02",
+      "state": "expanded",
+      "screenshot": "screenshots/firefox_EN_dark_discovery_02_expanded.png",
+      "screenshot_sha256": "b25e0abd7c2ead9621e329d53f2aebd9268aa7e3bca39b585c6b72c5c5dda595",
+      "pixel_failures": []
+    },
+    {
+      "measurements": [
+        {
+          "tag": "DIV",
+          "component": "log",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "2 options available.",
+          "count": 1
+        },
+        {
+          "tag": "A",
+          "component": "stSkipToContent",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Skip to main content",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Dark",
+          "count": 5
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Light",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            58,
+            63,
+            68
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 8.663589777780313,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "SAT-E1-RECONSTRUCTION · R6",
+          "count": 4
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            58,
+            63,
+            68
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 10.636240244828214,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "C2SPECTRUM / SATELLITE COMMUNICATIONS LABORATORY",
+          "count": 6
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 33.6,
+          "font_weight": 700,
+          "ratio": 19.649578290947908,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Discovery",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Step 2 / 9",
+          "count": 2
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 28,
+          "font_weight": 600,
+          "ratio": 19.649578290947908,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "See the IQ signal",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "The receiver starts with two lists of numbers: I and Q. Together they describe the signal amplitude and phase. Noise makes their c",
+          "count": 1
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 13,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "0",
+          "count": 18
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 19.649578290947908,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Time (ms)",
+          "count": 2
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "results/r4/diagnostic_arrays.npz · noisy_iq",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Original reference used for this view: no",
+          "count": 1
+        },
+        {
+          "tag": "INPUT",
+          "component": "input-value",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "EN",
+          "count": 1
+        },
+        {
+          "tag": "INPUT",
+          "component": "input-value",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "15 s",
+          "count": 1
+        }
+      ],
+      "failures": [],
+      "unresolved": [],
+      "surfaces": [
+        {
+          "component": "stSidebar",
+          "x": 5,
+          "y": 100,
+          "expected": [
+            232,
+            232,
+            229
+          ],
+          "actual": [
+            232,
+            232,
+            229
+          ],
+          "max_channel_error": 0
+        },
+        {
+          "component": "INPUT",
+          "x": 26,
+          "y": 124,
+          "expected": [
+            232,
+            232,
+            229
+          ],
+          "actual": [
+            232,
+            232,
+            229
+          ],
+          "max_channel_error": 0
+        },
+        {
+          "component": "INPUT",
+          "x": 1051,
+          "y": 273,
+          "expected": [
+            232,
+            232,
+            229
+          ],
+          "actual": [
+            232,
+            232,
+            229
+          ],
+          "max_channel_error": 0
+        }
+      ],
+      "device_pixel_ratio": 1,
+      "text_nodes": 47,
+      "images": 1,
+      "frames": 0,
+      "semantic_tables": 0,
+      "browser": "firefox",
+      "language": "EN",
+      "theme": "light",
+      "view": "discovery_02",
+      "state": "expanded",
+      "screenshot": "screenshots/firefox_EN_light_discovery_02_expanded.png",
+      "screenshot_sha256": "958fe96795376015328a505df161c6da8b5ef80059726f9c58471a524e8fd15d",
+      "pixel_failures": []
+    }
+  ],
+  "page_errors": [],
+  "external_requests": [],
+  "requested_matrix": {
+    "browsers": [
+      "firefox"
+    ],
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "themes": [
+      "dark",
+      "light"
+    ],
+    "components_only": false,
+    "only_discovery_step": 2
+  },
+  "scope": "Rendered UI text and Plotly text; frozen PDF/image text and native browser chrome excluded",
+  "wcag_sources": [
+    "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+    "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html"
+  ],
+  "rendering": {
+    "firefox": "isolated display"
+  },
+  "verdict": "PASS",
+  "route_count": 4,
+  "state_count": 4,
+  "minimum_text_ratio": 4.688715283658925
+}

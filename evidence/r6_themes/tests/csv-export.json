@@ -1,0 +1,41 @@
+{
+  "verdict": "PASS",
+  "cases": [
+    {
+      "language": "FR",
+      "theme": "dark",
+      "visible_rows": 1,
+      "exported_rows": 2,
+      "original_order_preserved": true,
+      "sha256": "61d002bc93df6c43531c2adccb83048bfa24bf993298788164f5429a033627b4",
+      "verdict": "PASS"
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "visible_rows": 1,
+      "exported_rows": 2,
+      "original_order_preserved": true,
+      "sha256": "61d002bc93df6c43531c2adccb83048bfa24bf993298788164f5429a033627b4",
+      "verdict": "PASS"
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "visible_rows": 1,
+      "exported_rows": 2,
+      "original_order_preserved": true,
+      "sha256": "ac6452a43bb071ba40b68af3ae63f7deddfc8b19da915daea814995718853f62",
+      "verdict": "PASS"
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "visible_rows": 1,
+      "exported_rows": 2,
+      "original_order_preserved": true,
+      "sha256": "ac6452a43bb071ba40b68af3ae63f7deddfc8b19da915daea814995718853f62",
+      "verdict": "PASS"
+    }
+  ]
+}

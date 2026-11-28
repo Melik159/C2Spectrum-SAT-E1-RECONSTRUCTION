@@ -1,0 +1,67 @@
+{
+  "THEME_CONTRAST_QUALIFICATION": "PASS",
+  "BROWSER_NAVIGATION_QUALIFICATION": "PASS",
+  "SCIENTIFIC_QUALIFICATION": "PARTIAL (unchanged)",
+  "WINDOWS_WSL2_QUALIFICATION": "NOT_TESTED (unchanged)",
+  "qualified_utc": "2026-11-28T10:52:08.891197+00:00",
+  "baseline": "76d180e3377451f7699d16962e98b73316be8746",
+  "tested_source": "tested_source.json",
+  "summary_fr": "Thèmes C2Spectrum corrigés et vérifiés sur Ubuntu 22.04.5 : 9 étapes Découverte et 12 rubriques Expert, français/anglais, clair/sombre, Chromium/Firefox. Contraste mesuré des textes, contrôles et graphiques interactifs ; moteur et preuves scientifiques inchangés.",
+  "summary_en": "C2Spectrum themes corrected and checked on Ubuntu 22.04.5: 9 Discovery steps and 12 Expert sections, French/English, light/dark, Chromium/Firefox. Measured contrast of text, controls and interactive plots; scientific engine and evidence unchanged.",
+  "tests": {
+    "passed": 170,
+    "failed": 0,
+    "skipped": 0,
+    "historical_original": 141,
+    "previous_installer_additions": 12,
+    "theme_additions": 17,
+    "all_previous_test_ids_retained": true,
+    "junit": "tests/final-tests.xml"
+  },
+  "browser": {
+    "versions": {
+      "chromium": "159.0.8154.6",
+      "firefox": "159.0"
+    },
+    "navigation_routes": 168,
+    "additional_states": 264,
+    "rendered_text_node_observations": 176677,
+    "distinct_style_observations": 9036,
+    "minimum_text_ratio": 4.688715283658925,
+    "text_failures": 0,
+    "unresolved_text_surfaces": 0,
+    "surface_pixel_probes": 1844,
+    "surface_pixel_failures": 0,
+    "plot_screenshots": 144,
+    "screenshots": 448,
+    "page_errors": [],
+    "external_requests": [],
+    "consolidated_report": "consolidated_browser_matrix.json",
+    "aggregation": "168 unique routes and 264 states: initial full run plus four targeted Firefox IQ rechecks after a screenshot timing defect; originals preserved."
+  },
+  "preservation": "preservation.json",
+  "contrast_method_and_limits": "scope.json",
+  "negative_results": "negative/interpretation.json",
+  "visual_review": "visual_review.json",
+  "limitations_fr": [
+    "Qualification du contraste, pas certification complète d’accessibilité WCAG.",
+    "Les PDF, figures matricielles et logos historiques restent intacts ; leur texte incorporé est hors mesure DOM.",
+    "Les contrôles natifs du navigateur (PDF/audio) sont hors mesure DOM.",
+    "Le rendu WebGL Firefox utilise Mesa llvmpipe sur affichage isolé ; aucune qualification GPU matérielle."
+  ],
+  "limitations_en": [
+    "Contrast qualification, not full WCAG accessibility certification.",
+    "Historical PDFs, raster figures and logos remain intact; embedded text is outside DOM measurement.",
+    "Native browser PDF/audio controls are outside DOM measurement.",
+    "Firefox WebGL uses Mesa llvmpipe on an isolated display; no hardware GPU qualification."
+  ],
+  "csv_export_qualification": "tests/csv-export.json (4 real Chromium downloads after sorting/filtering, bytes unchanged)",
+  "integrity": {
+    "offline_bundle_hashes_checked": 1915,
+    "source_snapshot_hashes_checked": 1826,
+    "source_snapshot_without_git": true,
+    "source_omitted_vendor_payloads": 89,
+    "offline_report": "verify_local.json",
+    "source_report": "verify_source_snapshot.json"
+  }
+}

@@ -1,0 +1,6085 @@
+{
+  "browsers": {
+    "chromium": "159.0.8154.6"
+  },
+  "routes": [],
+  "states": [
+    {
+      "measurements": [
+        {
+          "tag": "A",
+          "component": "stSkipToContent",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Skip to main content",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stBaseButton-header",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Deploy",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Sombre",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Clair",
+          "count": 3
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 33.6,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Contrôle des composants",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Données de test de l’interface uniquement.",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "En-tête dépliable",
+          "count": 4
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Texte ordinaire dans un panneau.",
+          "count": 4
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "def",
+          "count": 13
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "example",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "{",
+          "count": 2
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            201.7,
+            202.14999999999998,
+            200.05
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 9.85944342334789,
+          "required": 4.5,
+          "opacity": 0.85,
+          "disabled": false,
+          "example": "\"",
+          "count": 12
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": ":",
+          "count": 7
+        },
+        {
+          "tag": "DIV",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "1",
+          "count": 2
+        },
+        {
+          "tag": "DIV",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 11,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "NULL",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stMultiSelectTagsContainer",
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.376396296150792,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Alpha",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.688715283658925,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": true,
+          "example": "Bouton désactivé",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.37926287113311,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "5",
+          "count": 1
+        },
+        {
+          "tag": "A",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Lien local",
+          "count": 1
+        },
+        {
+          "tag": "LABEL",
+          "component": "stHtml",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Filtrer le tableau",
+          "count": 1
+        },
+        {
+          "tag": "BUTTON",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Plein écran",
+          "count": 1
+        },
+        {
+          "tag": "BUTTON",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Exemple",
+          "count": 2
+        },
+        {
+          "tag": "TD",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Alpha",
+          "count": 2
+        },
+        {
+          "tag": "TD",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Beta",
+          "count": 2
+        },
+        {
+          "tag": "OUTPUT",
+          "component": "stHtml",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "2 / 2",
+          "count": 1
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 13,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "0",
+          "count": 13
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "X",
+          "count": 2
+        }
+      ],
+      "failures": [
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.37926287113311,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "5",
+          "count": 1
+        }
+      ],
+      "unresolved": [],
+      "text_nodes": 82,
+      "images": 0,
+      "frames": 0,
+      "semantic_tables": 1,
+      "browser": "chromium",
+      "language": "FR",
+      "theme": "dark",
+      "view": "components",
+      "state": "normal",
+      "screenshot": "screenshots/chromium_FR_dark_components_normal.png",
+      "screenshot_sha256": "d9335a9ae5a6fca45aca42659c3f1d96152aa2041ba79615f439c1f78477e3b2"
+    },
+    {
+      "measurements": [
+        {
+          "tag": "DIV",
+          "component": "log",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "3 options available.",
+          "count": 1
+        },
+        {
+          "tag": "DIV",
+          "component": "stSelectboxVirtualDropdown",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            221.79999999999998,
+            224.04999999999998,
+            222.1
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 14.805585307789539,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Alpha",
+          "count": 1
+        },
+        {
+          "tag": "DIV",
+          "component": "stSelectboxVirtualDropdown",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Beta",
+          "count": 2
+        }
+      ],
+      "failures": [],
+      "unresolved": [],
+      "text_nodes": 4,
+      "images": 0,
+      "frames": 0,
+      "semantic_tables": 1,
+      "browser": "chromium",
+      "language": "FR",
+      "theme": "dark",
+      "view": "components",
+      "state": "menu_selected",
+      "screenshot": "screenshots/chromium_FR_dark_components_menu_selected.png",
+      "screenshot_sha256": "ef87a5d65b5c1e1cdf1945e0286af444de1a4e7f5aa851b4f474a767f030defe"
+    },
+    {
+      "measurements": [
+        {
+          "tag": "DIV",
+          "component": "log",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "3 options available.",
+          "count": 1
+        },
+        {
+          "tag": "DIV",
+          "component": "stSelectboxVirtualDropdown",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Alpha",
+          "count": 1
+        },
+        {
+          "tag": "DIV",
+          "component": "stSelectboxVirtualDropdown",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            31.4,
+            37.05,
+            38.5
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 12.638721037207018,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Beta",
+          "count": 1
+        },
+        {
+          "tag": "DIV",
+          "component": "stSelectboxVirtualDropdown",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Gamma",
+          "count": 1
+        }
+      ],
+      "failures": [],
+      "unresolved": [],
+      "text_nodes": 4,
+      "images": 0,
+      "frames": 0,
+      "semantic_tables": 1,
+      "browser": "chromium",
+      "language": "FR",
+      "theme": "dark",
+      "view": "components",
+      "state": "menu_hover",
+      "screenshot": "screenshots/chromium_FR_dark_components_menu_hover.png",
+      "screenshot_sha256": "1a078c8cadecf3212fa5ec55bebcca8e3417cd22fc4343a407f4cbd46bb7879e"
+    },
+    {
+      "measurements": [
+        {
+          "tag": "DIV",
+          "component": "log",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "3 options available.",
+          "count": 1
+        },
+        {
+          "tag": "A",
+          "component": "stSkipToContent",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Skip to main content",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stBaseButton-header",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Deploy",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Sombre",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Clair",
+          "count": 3
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 33.6,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Contrôle des composants",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Données de test de l’interface uniquement.",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "En-tête dépliable",
+          "count": 4
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Texte ordinaire dans un panneau.",
+          "count": 4
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "def",
+          "count": 13
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "example",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "{",
+          "count": 2
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            201.7,
+            202.14999999999998,
+            200.05
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 9.85944342334789,
+          "required": 4.5,
+          "opacity": 0.85,
+          "disabled": false,
+          "example": "\"",
+          "count": 12
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": ":",
+          "count": 7
+        },
+        {
+          "tag": "DIV",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "1",
+          "count": 2
+        },
+        {
+          "tag": "DIV",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 11,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "NULL",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stMultiSelectTagsContainer",
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.376396296150792,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Alpha",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "InputInstructions",
+          "foreground": [
+            164.79999999999998,
+            165.99999999999997,
+            164.2
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 12,
+          "font_weight": 400,
+          "ratio": 8.035350090520664,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Press Enter to apply",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.688715283658925,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": true,
+          "example": "Bouton désactivé",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.37926287113311,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "5",
+          "count": 1
+        },
+        {
+          "tag": "A",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Lien local",
+          "count": 1
+        },
+        {
+          "tag": "LABEL",
+          "component": "stHtml",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Filtrer le tableau",
+          "count": 1
+        },
+        {
+          "tag": "BUTTON",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Plein écran",
+          "count": 1
+        },
+        {
+          "tag": "BUTTON",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Exemple",
+          "count": 2
+        },
+        {
+          "tag": "TD",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Alpha",
+          "count": 2
+        },
+        {
+          "tag": "TD",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Beta",
+          "count": 2
+        },
+        {
+          "tag": "OUTPUT",
+          "component": "stHtml",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "2 / 2",
+          "count": 1
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 13,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "0",
+          "count": 13
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "X",
+          "count": 2
+        }
+      ],
+      "failures": [
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.37926287113311,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "5",
+          "count": 1
+        }
+      ],
+      "unresolved": [],
+      "text_nodes": 84,
+      "images": 0,
+      "frames": 0,
+      "semantic_tables": 1,
+      "browser": "chromium",
+      "language": "FR",
+      "theme": "dark",
+      "view": "components",
+      "state": "input_focus",
+      "screenshot": "screenshots/chromium_FR_dark_components_input_focus.png",
+      "screenshot_sha256": "513e79ae80d1b38bf25aec6a15a09d244be2d563ac062750936c372cc791db41"
+    },
+    {
+      "measurements": [
+        {
+          "tag": "DIV",
+          "component": "log",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "3 options available.",
+          "count": 1
+        },
+        {
+          "tag": "A",
+          "component": "stSkipToContent",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Skip to main content",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stBaseButton-header",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Deploy",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Sombre",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Clair",
+          "count": 4
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 33.6,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Contrôle des composants",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Données de test de l’interface uniquement.",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "En-tête dépliable",
+          "count": 3
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Texte ordinaire dans un panneau.",
+          "count": 4
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "def",
+          "count": 13
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "example",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "{",
+          "count": 2
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            201.7,
+            202.14999999999998,
+            200.05
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 9.85944342334789,
+          "required": 4.5,
+          "opacity": 0.85,
+          "disabled": false,
+          "example": "\"",
+          "count": 12
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": ":",
+          "count": 7
+        },
+        {
+          "tag": "DIV",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "1",
+          "count": 2
+        },
+        {
+          "tag": "DIV",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 11,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "NULL",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stMultiSelectTagsContainer",
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.376396296150792,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Alpha",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "InputInstructions",
+          "foreground": [
+            164.79999999999998,
+            165.99999999999997,
+            164.2
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 12,
+          "font_weight": 400,
+          "ratio": 8.035350090520664,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Press Enter to apply",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.688715283658925,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": true,
+          "example": "Bouton désactivé",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.37926287113311,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "5",
+          "count": 1
+        },
+        {
+          "tag": "A",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Lien local",
+          "count": 1
+        },
+        {
+          "tag": "LABEL",
+          "component": "stHtml",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Filtrer le tableau",
+          "count": 1
+        },
+        {
+          "tag": "BUTTON",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Plein écran",
+          "count": 1
+        },
+        {
+          "tag": "BUTTON",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Exemple",
+          "count": 2
+        },
+        {
+          "tag": "TD",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Alpha",
+          "count": 2
+        },
+        {
+          "tag": "TD",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Beta",
+          "count": 2
+        },
+        {
+          "tag": "OUTPUT",
+          "component": "stHtml",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "2 / 2",
+          "count": 1
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 13,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "0",
+          "count": 13
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "X",
+          "count": 2
+        }
+      ],
+      "failures": [
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.37926287113311,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "5",
+          "count": 1
+        }
+      ],
+      "unresolved": [],
+      "text_nodes": 84,
+      "images": 0,
+      "frames": 0,
+      "semantic_tables": 1,
+      "browser": "chromium",
+      "language": "FR",
+      "theme": "dark",
+      "view": "components",
+      "state": "button_hover",
+      "screenshot": "screenshots/chromium_FR_dark_components_button_hover.png",
+      "screenshot_sha256": "bb334e0b0bac71415271753773f95c7213b6891d308361dd8ea1dc96584319e1"
+    },
+    {
+      "measurements": [
+        {
+          "tag": "DIV",
+          "component": "log",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "3 options available.",
+          "count": 1
+        },
+        {
+          "tag": "A",
+          "component": "stSkipToContent",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Skip to main content",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stBaseButton-header",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Deploy",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Sombre",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Clair",
+          "count": 4
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 33.6,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Contrôle des composants",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Données de test de l’interface uniquement.",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "En-tête dépliable",
+          "count": 3
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Texte ordinaire dans un panneau.",
+          "count": 4
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "def",
+          "count": 13
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "example",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "{",
+          "count": 2
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            201.7,
+            202.14999999999998,
+            200.05
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 9.85944342334789,
+          "required": 4.5,
+          "opacity": 0.85,
+          "disabled": false,
+          "example": "\"",
+          "count": 12
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": ":",
+          "count": 7
+        },
+        {
+          "tag": "DIV",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "1",
+          "count": 2
+        },
+        {
+          "tag": "DIV",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 11,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "NULL",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stMultiSelectTagsContainer",
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.376396296150792,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Alpha",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.688715283658925,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": true,
+          "example": "Bouton désactivé",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.37926287113311,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "5",
+          "count": 1
+        },
+        {
+          "tag": "A",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Lien local",
+          "count": 1
+        },
+        {
+          "tag": "LABEL",
+          "component": "stHtml",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Filtrer le tableau",
+          "count": 1
+        },
+        {
+          "tag": "BUTTON",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Plein écran",
+          "count": 1
+        },
+        {
+          "tag": "BUTTON",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Exemple",
+          "count": 2
+        },
+        {
+          "tag": "TD",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Alpha",
+          "count": 2
+        },
+        {
+          "tag": "TD",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Beta",
+          "count": 2
+        },
+        {
+          "tag": "OUTPUT",
+          "component": "stHtml",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "2 / 2",
+          "count": 1
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 13,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "0",
+          "count": 13
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "X",
+          "count": 2
+        }
+      ],
+      "failures": [
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.37926287113311,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "5",
+          "count": 1
+        }
+      ],
+      "unresolved": [],
+      "text_nodes": 83,
+      "images": 0,
+      "frames": 0,
+      "semantic_tables": 1,
+      "browser": "chromium",
+      "language": "FR",
+      "theme": "dark",
+      "view": "components",
+      "state": "button_focus",
+      "screenshot": "screenshots/chromium_FR_dark_components_button_focus.png",
+      "screenshot_sha256": "834e4b9023472efb6829ddde1b27ba605c0474424db2b22d603114cbdc5d1934"
+    },
+    {
+      "measurements": [
+        {
+          "tag": "DIV",
+          "component": "log",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "3 options available.",
+          "count": 1
+        },
+        {
+          "tag": "A",
+          "component": "stSkipToContent",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Skip to main content",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stBaseButton-header",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Deploy",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Sombre",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Clair",
+          "count": 3
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 33.6,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Contrôle des composants",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Données de test de l’interface uniquement.",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "En-tête dépliable",
+          "count": 3
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Texte ordinaire dans un panneau.",
+          "count": 4
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "def",
+          "count": 13
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "example",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "{",
+          "count": 2
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            201.7,
+            202.14999999999998,
+            200.05
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 9.85944342334789,
+          "required": 4.5,
+          "opacity": 0.85,
+          "disabled": false,
+          "example": "\"",
+          "count": 12
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": ":",
+          "count": 7
+        },
+        {
+          "tag": "DIV",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "1",
+          "count": 2
+        },
+        {
+          "tag": "DIV",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 11,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "NULL",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stMultiSelectTagsContainer",
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.376396296150792,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Alpha",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            8,
+            12,
+            13
+          ],
+          "background": [
+            232,
+            232,
+            229
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Bouton principal",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.688715283658925,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": true,
+          "example": "Bouton désactivé",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.37926287113311,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "5",
+          "count": 1
+        },
+        {
+          "tag": "A",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Lien local",
+          "count": 1
+        },
+        {
+          "tag": "LABEL",
+          "component": "stHtml",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Filtrer le tableau",
+          "count": 1
+        },
+        {
+          "tag": "BUTTON",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Plein écran",
+          "count": 1
+        },
+        {
+          "tag": "BUTTON",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Exemple",
+          "count": 2
+        },
+        {
+          "tag": "TD",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Alpha",
+          "count": 2
+        },
+        {
+          "tag": "TD",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Beta",
+          "count": 2
+        },
+        {
+          "tag": "OUTPUT",
+          "component": "stHtml",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "2 / 2",
+          "count": 1
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 13,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "0",
+          "count": 13
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "X",
+          "count": 2
+        }
+      ],
+      "failures": [
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.37926287113311,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "5",
+          "count": 1
+        }
+      ],
+      "unresolved": [],
+      "text_nodes": 83,
+      "images": 0,
+      "frames": 0,
+      "semantic_tables": 1,
+      "browser": "chromium",
+      "language": "FR",
+      "theme": "dark",
+      "view": "components",
+      "state": "button_active",
+      "screenshot": "screenshots/chromium_FR_dark_components_button_active.png",
+      "screenshot_sha256": "0eb97657f81411095a8c7f21cf4091ed2cb3a7280bc2cd2dfe8e2369cbddbffc"
+    },
+    {
+      "measurements": [
+        {
+          "tag": "DIV",
+          "component": "log",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "3 options available.",
+          "count": 1
+        },
+        {
+          "tag": "A",
+          "component": "stSkipToContent",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Skip to main content",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stBaseButton-header",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Deploy",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Sombre",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Clair",
+          "count": 3
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 33.6,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Contrôle des composants",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Données de test de l’interface uniquement.",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "En-tête dépliable",
+          "count": 5
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Texte ordinaire dans un panneau.",
+          "count": 4
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "def",
+          "count": 13
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "example",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "{",
+          "count": 2
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            201.7,
+            202.14999999999998,
+            200.05
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 9.85944342334789,
+          "required": 4.5,
+          "opacity": 0.85,
+          "disabled": false,
+          "example": "\"",
+          "count": 12
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": ":",
+          "count": 7
+        },
+        {
+          "tag": "DIV",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "1",
+          "count": 2
+        },
+        {
+          "tag": "DIV",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 11,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "NULL",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stMultiSelectTagsContainer",
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.376396296150792,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Alpha",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.688715283658925,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": true,
+          "example": "Bouton désactivé",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.37926287113311,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "5",
+          "count": 1
+        },
+        {
+          "tag": "A",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Lien local",
+          "count": 1
+        },
+        {
+          "tag": "LABEL",
+          "component": "stHtml",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Filtrer le tableau",
+          "count": 1
+        },
+        {
+          "tag": "BUTTON",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Plein écran",
+          "count": 1
+        },
+        {
+          "tag": "BUTTON",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Exemple",
+          "count": 2
+        },
+        {
+          "tag": "TD",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Alpha",
+          "count": 2
+        },
+        {
+          "tag": "TD",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Beta",
+          "count": 2
+        },
+        {
+          "tag": "OUTPUT",
+          "component": "stHtml",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "2 / 2",
+          "count": 1
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 13,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "0",
+          "count": 13
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "X",
+          "count": 2
+        }
+      ],
+      "failures": [
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.37926287113311,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "5",
+          "count": 1
+        }
+      ],
+      "unresolved": [],
+      "text_nodes": 84,
+      "images": 0,
+      "frames": 0,
+      "semantic_tables": 1,
+      "browser": "chromium",
+      "language": "FR",
+      "theme": "dark",
+      "view": "components",
+      "state": "tooltip",
+      "screenshot": "screenshots/chromium_FR_dark_components_tooltip.png",
+      "screenshot_sha256": "f6ff252bf3da0eee0c61eef543a2ae50c82b1e9ded4a7c8f30a2881df1c5a73c"
+    },
+    {
+      "measurements": [
+        {
+          "tag": "DIV",
+          "component": "log",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "3 options available.",
+          "count": 1
+        },
+        {
+          "tag": "A",
+          "component": "stSkipToContent",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Skip to main content",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stBaseButton-header",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Deploy",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Sombre",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Clair",
+          "count": 3
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 33.6,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Contrôle des composants",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Données de test de l’interface uniquement.",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "En-tête dépliable",
+          "count": 4
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Texte ordinaire dans un panneau.",
+          "count": 4
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "def",
+          "count": 13
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "example",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "{",
+          "count": 2
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            201.7,
+            202.14999999999998,
+            200.05
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 9.85944342334789,
+          "required": 4.5,
+          "opacity": 0.85,
+          "disabled": false,
+          "example": "\"",
+          "count": 12
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": ":",
+          "count": 7
+        },
+        {
+          "tag": "DIV",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "1",
+          "count": 2
+        },
+        {
+          "tag": "DIV",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 11,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "NULL",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stMultiSelectTagsContainer",
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.376396296150792,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Alpha",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.688715283658925,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": true,
+          "example": "Bouton désactivé",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.37926287113311,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "5",
+          "count": 1
+        },
+        {
+          "tag": "A",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Lien local",
+          "count": 1
+        },
+        {
+          "tag": "LABEL",
+          "component": "stHtml",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Filtrer le tableau",
+          "count": 1
+        },
+        {
+          "tag": "BUTTON",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Plein écran",
+          "count": 1
+        },
+        {
+          "tag": "BUTTON",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Exemple",
+          "count": 1
+        },
+        {
+          "tag": "BUTTON",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Valeur",
+          "count": 1
+        },
+        {
+          "tag": "TD",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Alpha",
+          "count": 2
+        },
+        {
+          "tag": "OUTPUT",
+          "component": "stHtml",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "1 / 2",
+          "count": 1
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 13,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "0",
+          "count": 13
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "X",
+          "count": 2
+        }
+      ],
+      "failures": [
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.37926287113311,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "5",
+          "count": 1
+        }
+      ],
+      "unresolved": [],
+      "text_nodes": 81,
+      "images": 0,
+      "frames": 0,
+      "semantic_tables": 1,
+      "browser": "chromium",
+      "language": "FR",
+      "theme": "dark",
+      "view": "components",
+      "state": "table_filter",
+      "screenshot": "screenshots/chromium_FR_dark_components_table_filter.png",
+      "screenshot_sha256": "6cc25d9942c21f929e6fe5070d6436e4b4b800a2f4ead0f55950437ab0308e3e"
+    },
+    {
+      "measurements": [
+        {
+          "tag": "A",
+          "component": "stSkipToContent",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Skip to main content",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stBaseButton-header",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Deploy",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Sombre",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Clair",
+          "count": 3
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 33.6,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Contrôle des composants",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Données de test de l’interface uniquement.",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "En-tête dépliable",
+          "count": 4
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Texte ordinaire dans un panneau.",
+          "count": 4
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "def",
+          "count": 13
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "example",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "{",
+          "count": 2
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            201.7,
+            202.14999999999998,
+            200.05
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 9.85944342334789,
+          "required": 4.5,
+          "opacity": 0.85,
+          "disabled": false,
+          "example": "\"",
+          "count": 12
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": ":",
+          "count": 7
+        },
+        {
+          "tag": "DIV",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "1",
+          "count": 2
+        },
+        {
+          "tag": "DIV",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 11,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "NULL",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stMultiSelectTagsContainer",
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.376396296150792,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Alpha",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.688715283658925,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": true,
+          "example": "Bouton désactivé",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.37926287113311,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "5",
+          "count": 1
+        },
+        {
+          "tag": "A",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Lien local",
+          "count": 1
+        },
+        {
+          "tag": "LABEL",
+          "component": "stHtml",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Filtrer le tableau",
+          "count": 1
+        },
+        {
+          "tag": "BUTTON",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Plein écran",
+          "count": 1
+        },
+        {
+          "tag": "BUTTON",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Exemple",
+          "count": 2
+        },
+        {
+          "tag": "TD",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Beta",
+          "count": 4
+        },
+        {
+          "tag": "OUTPUT",
+          "component": "stHtml",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "2 / 2",
+          "count": 1
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 13,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "0",
+          "count": 13
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "X",
+          "count": 2
+        }
+      ],
+      "failures": [
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.37926287113311,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "5",
+          "count": 1
+        }
+      ],
+      "unresolved": [],
+      "text_nodes": 82,
+      "images": 0,
+      "frames": 0,
+      "semantic_tables": 1,
+      "browser": "chromium",
+      "language": "FR",
+      "theme": "dark",
+      "view": "components",
+      "state": "table_hover",
+      "screenshot": "screenshots/chromium_FR_dark_components_table_hover.png",
+      "screenshot_sha256": "fadc7048c1c767a7a639615a750a08ba846bdfb06e5a65a0e72d65db67b3924f"
+    },
+    {
+      "measurements": [
+        {
+          "tag": "A",
+          "component": "stSkipToContent",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Skip to main content",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stBaseButton-header",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Deploy",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Sombre",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Clair",
+          "count": 3
+        },
+        {
+          "tag": "SPAN",
+          "component": "stHeadingWithActionElements",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 33.6,
+          "font_weight": 700,
+          "ratio": 16.005268939080807,
+          "required": 3,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Contrôle des composants",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stCaptionContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Données de test de l’interface uniquement.",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "En-tête dépliable",
+          "count": 4
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Texte ordinaire dans un panneau.",
+          "count": 4
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "def",
+          "count": 13
+        },
+        {
+          "tag": "SPAN",
+          "component": "stCode",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "example",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "{",
+          "count": 2
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            201.7,
+            202.14999999999998,
+            200.05
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 9.85944342334789,
+          "required": 4.5,
+          "opacity": 0.85,
+          "disabled": false,
+          "example": "\"",
+          "count": 12
+        },
+        {
+          "tag": "SPAN",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": ":",
+          "count": 7
+        },
+        {
+          "tag": "DIV",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "1",
+          "count": 2
+        },
+        {
+          "tag": "DIV",
+          "component": "stJson",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 11,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "NULL",
+          "count": 1
+        },
+        {
+          "tag": "SPAN",
+          "component": "stMultiSelectTagsContainer",
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.376396296150792,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Alpha",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.688715283658925,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": true,
+          "example": "Bouton désactivé",
+          "count": 1
+        },
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.37926287113311,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "5",
+          "count": 1
+        },
+        {
+          "tag": "A",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Lien local",
+          "count": 1
+        },
+        {
+          "tag": "LABEL",
+          "component": "stHtml",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Filtrer le tableau",
+          "count": 1
+        },
+        {
+          "tag": "BUTTON",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Plein écran",
+          "count": 1
+        },
+        {
+          "tag": "BUTTON",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 700,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Exemple",
+          "count": 2
+        },
+        {
+          "tag": "TD",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Beta",
+          "count": 2
+        },
+        {
+          "tag": "TD",
+          "component": "stHtml",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            30,
+            33,
+            36
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 13.175899211267934,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "Alpha",
+          "count": 2
+        },
+        {
+          "tag": "OUTPUT",
+          "component": "stHtml",
+          "foreground": [
+            133,
+            139,
+            143
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 5.695561865679909,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "2 / 2",
+          "count": 1
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 13,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "0",
+          "count": 13
+        },
+        {
+          "tag": "text",
+          "component": "stPlotlyChart",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            8,
+            12,
+            13
+          ],
+          "font_size_px": 16,
+          "font_weight": 400,
+          "ratio": 16.005268939080807,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "X",
+          "count": 2
+        }
+      ],
+      "failures": [
+        {
+          "tag": "P",
+          "component": "stMarkdownContainer",
+          "foreground": [
+            232,
+            232,
+            229
+          ],
+          "background": [
+            208,
+            31,
+            38
+          ],
+          "font_size_px": 14,
+          "font_weight": 400,
+          "ratio": 4.37926287113311,
+          "required": 4.5,
+          "opacity": 1,
+          "disabled": false,
+          "example": "5",
+          "count": 1
+        }
+      ],
+      "unresolved": [],
+      "text_nodes": 82,
+      "images": 0,
+      "frames": 0,
+      "semantic_tables": 1,
+      "browser": "chromium",
+      "language": "FR",
+      "theme": "dark",
+      "view": "components",
+      "state": "table_fullscreen",
+      "screenshot": "screenshots/chromium_FR_dark_components_table_fullscreen.png",
+      "screenshot_sha256": "4881a2fc0be04846390625ad65c4c9680aa08290e0e446787a889b0c0ea93064"
+    }
+  ],
+  "page_errors": [],
+  "external_requests": [],
+  "scope": "Rendered UI text and Plotly text; frozen PDF/image text and native browser chrome excluded",
+  "wcag_sources": [
+    "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+    "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html"
+  ]
+}

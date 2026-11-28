@@ -10,10 +10,12 @@ from .common import ROOT,DATA,STATE,Translator,read_json,version,sha256
 from .data import catalog,experiment,records,arrays,e1_window,wav_data,stereo_wav,allowed_capture,classifier_matrix
 from .replay import Playback
 from . import plots,jobs,discovery
+from . import theme as appearance
 from .reports import execution_report
 SECTIONS=[('Vue générale','Overview'),('Satellite','Satellite'),('Signal IQ','IQ Signal'),('Codage canal','Channel Coding'),('Hellschreiber','Binary Stream'),('Multiplex E1','E1 Multiplexer'),('Phonie','Voice'),('Signalisation','SS7 Signaling'),('SMS','Short Messages'),('Internet','Internet Services'),('Résultats scientifiques','Scientific Results'),('Documentation','Documentation')]
 
 def chart(fig,key,T):
+    appearance.plot(fig)
     st.plotly_chart(fig,width='stretch',theme=None,key=key,config={'displaylogo':False,'scrollZoom':True,'toImageButtonOptions':{'format':'svg','filename':'SAT-E1-'+key},'locale':'fr' if T.language=='FR' else 'en'})
     with st.expander(T('Exporter le graphique et ses données','Export this chart and its data')):
         c=st.columns(2)
@@ -25,7 +27,7 @@ def table(rows,T,mapping=None):
     frame=pd.DataFrame(rows)
     if frame.empty:st.caption(T('Aucune donnée dans cette sélection.','No data for this selection.'));return
     if mapping:frame=frame.rename(columns=mapping)
-    st.dataframe(frame,width='stretch',hide_index=True)
+    appearance.table(frame,T)
 
 def source(path,T,truth=False,note=''):
     st.caption(T('Provenance : ','Provenance: ')+str(path)+(' · '+note if note else '')+' · '+T('Vérité terrain nécessaire : ','Ground truth required: ')+T('oui' if truth else 'non','yes' if truth else 'no'))
@@ -60,7 +62,7 @@ def overview(e,T,dark):
     stages=[T('Services','Services'),'E1',T('Encapsulation','Framing'),'Scrambling','RS(204,188)',T('Entrelacement','Interleaving'),T('Code convolutionnel','Convolutional code'),'QPSK / IQ',T('Canal','Channel'),T('Synchronisation','Synchronization'),'Viterbi / RS','E1 / '+T('services','services')]
     f=go.Figure()
     for i,s in enumerate(stages):
-        x=i%4;y=2-i//4;f.add_annotation(x=x,y=y,text=s,showarrow=False,bgcolor='#1E2124' if dark else '#E8E8E5',font=dict(size=13),borderpad=15,bordercolor='#D01F26')
+        x=i%4;y=2-i//4;f.add_annotation(x=x,y=y,text=s,showarrow=False,bgcolor=appearance.tokens(dark).surface,font=dict(size=13),borderpad=15,bordercolor=appearance.tokens(dark).accent)
     plots.finish(f,T,dark=dark);f.update_xaxes(visible=False,range=[-.6,3.6]);f.update_yaxes(visible=False,range=[-.6,2.6]);chart(f,'architecture',T)
     st.info(T('Profil B expérimental. Les campagnes Monte-Carlo et d’ablation sont réalisées au domaine symbole : elles ne valident pas à elles seules toute la chaîne IQ.','Experimental profile B. Monte-Carlo and ablation campaigns operate in the symbol domain: they do not independently validate the complete IQ chain.'))
     provenance(e,T)
@@ -69,7 +71,7 @@ def satellite(e,T,dark):
     st.info(T('Eutelsat 10B est une référence géométrique publique à 10° E. Aucun multiplex, service ou transpondeur réel n’est attribué à cette simulation.','Eutelsat 10B is a public geometric reference at 10° E. This simulation makes no claim about a real multiplex, service or transponder.'))
     p=read_json(ROOT/'results/link_budget.json')
     table([{T('Quantité','Quantity'):label,T('Valeur calculée','Calculated value'):round(p[k],4),T('Unité','Unit'):u} for k,label,u in [('slant_range_km',T('Distance oblique','Slant range'),'km'),('azimuth_deg',T('Azimut','Azimuth'),'°'),('elevation_deg',T('Élévation','Elevation'),'°'),('antenna_gain_dbi',T('Gain d’antenne','Antenna gain'),'dBi'),('gt_db_k','G/T','dB/K'),('fspl_db',T('Perte en espace libre','Free-space loss'),'dB'),('cn0_db_hz','C/N0','dB Hz'),('cn_2p7mhz_db','C/N (2.7 MHz)','dB'),('esn0_2msym_db','Es/N0 (2 Msym/s)','dB')]],T)
-    budget=go.Figure(go.Waterfall(x=['EIRP','G/T',T('Espace libre','Free space'),T('Autres pertes','Other losses'),T('Constante de Boltzmann','Boltzmann constant'),'C/N0'],y=[p['eirp_dbw_ASSUMPTION'],p['gt_db_k'],-p['fspl_db'],-p['loss_db_ASSUMPTION'],228.6,0],measure=['relative']*5+['total'],increasing=dict(marker_color='#858B8F'),decreasing=dict(marker_color='#D01F26'),totals=dict(marker_color='#3A3F44')))
+    budget=go.Figure(go.Waterfall(x=['EIRP','G/T',T('Espace libre','Free space'),T('Autres pertes','Other losses'),T('Constante de Boltzmann','Boltzmann constant'),'C/N0'],y=[p['eirp_dbw_ASSUMPTION'],p['gt_db_k'],-p['fspl_db'],-p['loss_db_ASSUMPTION'],228.6,0],measure=['relative']*5+['total'],increasing=dict(marker_color=appearance.tokens(dark).muted),decreasing=dict(marker_color=appearance.tokens(dark).accent),totals=dict(marker_color=appearance.tokens(dark).foreground)))
     chart(plots.finish(budget,T,T('Terme du bilan','Budget term'),T('Somme logarithmique (dB)','Logarithmic sum (dB)'),dark=dark),'link_budget',T)
     with st.expander(T('Paramètres numériques conservés','Retained numerical parameters')):st.json(p)
     z=arrays('figures/r4/geometry.npz');site=z['site_xyz_km'];sat=z['satellite_xyz_km'];f=go.Figure(go.Scatter3d(x=[0,site[0],sat[0]],y=[0,site[1],sat[1]],z=[0,site[2],sat[2]],mode='lines+markers',name=T('Terre–site–GEO','Earth–site–GEO')))
@@ -278,7 +280,7 @@ def replay_panel(e,language):
         columns=st.columns(2);direction=columns[0].selectbox(T('Sens du rejeu E1','E1 replay direction'),['ab','ba'],key='replay_direction');ts=columns[1].selectbox(T('Voie du rejeu E1','E1 replay timeslot'),range(32),index=1,key='replay_ts')
         begin=min(p.position,max(0.,p.duration-.04));frames=e1_window(e['id'],direction,begin,.04)
         fig=plots.line(T,[(f'TS{ts}',begin+np.arange(len(frames))/8000,frames[:,ts])],T('Temps enregistré (s)','Recorded time (s)'),T('Octet E1 reconstruit','Reconstructed E1 byte'),dark=st.session_state.get('theme') in ('Sombre','Dark'))
-        st.plotly_chart(fig,key='replay_e1_plot',theme=None,config={'displaylogo':False})
+        st.plotly_chart(appearance.plot(fig),key='replay_e1_plot',theme=None,config={'displaylogo':False})
         st.caption(T('Fenêtre reconstruite de 40 ms suivant le curseur ; les lecteurs audio de la rubrique Phonie gardent leurs commandes propres.','Reconstructed 40 ms window following the cursor; audio players in Voice retain their own controls.'))
 
 @st.fragment(run_every=1.)
@@ -307,7 +309,7 @@ def job_panel(language):
         if st.checkbox(T('Afficher les IQ de cette nouvelle exécution','Show IQ from this new execution'),key='job_show_iq'):
             direction=st.radio(T('Sens IQ de la tâche','Job IQ direction'),['ab','ba'],horizontal=True,key='job_iq_direction')
             with np.load(p/f'first_{direction}.npz',allow_pickle=False) as saved:iq_data=saved['noisy_iq'][:80000]
-            st.plotly_chart(plots.iq_series(T,iq_data,8e6,st.session_state.get('theme') in ('Sombre','Dark')),key='new_job_iq',theme=None)
+            st.plotly_chart(appearance.plot(plots.iq_series(T,iq_data,8e6,appearance.current_dark())),key='new_job_iq',theme=None)
             st.caption(T('Premier bloc réellement perturbé de cette tâche, fenêtre de 10 ms ; aucun remplacement par les IQ historiques R4.','Actual first impaired burst of this job, 10 ms window; historical R4 IQ are not substituted.'))
     with st.expander(T('Configuration et journal technique','Configuration and technical log')):
         st.json(s['config']);st.code((p/'worker.log').read_text(errors='replace')[-12000:] if (p/'worker.log').exists() else '',language='text');st.caption(T('Diagnostic technique natif conservé sans altération.','Native technical diagnostic retained unchanged.'))
@@ -330,7 +332,7 @@ def simulation(T):
 def main():
     st.set_page_config(page_title='C2Spectrum · SAT-E1 Laboratory',page_icon='◉',layout='wide',initial_sidebar_state='expanded')
     with st.sidebar:
-        language=st.selectbox('FR / EN',['FR','EN'],key='language');T=Translator(language)
+        language=st.selectbox('FR / EN',['FR','EN'],key='language',on_change=appearance.language_changed);T=Translator(language)
         theme=st.radio(T('Apparence','Appearance'),[T('Sombre','Dark'),T('Clair','Light')],horizontal=True,key='theme');dark=theme==T('Sombre','Dark')
         logo=ROOT/'gui/assets'/('logo-white.svg' if dark else 'logo-black.svg')
         if logo.exists():st.image(str(logo),width=205)
@@ -344,9 +346,7 @@ def main():
             e=experiment(st.selectbox(T('Expérience historique','Historical experiment'),[v['id'] for v in catalog()],format_func=lambda k:experiment(k)['label'],key='experiment'))
             section=st.radio(T('Navigation','Navigation'),list(range(12)),format_func=lambda i:f'{i+1:02d} · '+T(*SECTIONS[i]),key='navigation')
         st.caption(T('Local · hors ligne · synthétique uniquement','Local · offline · synthetic only'))
-    bg='#080C0D' if dark else '#FFFFFF';panel='#1E2124' if dark else '#E8E8E5';fg='#E8E8E5' if dark else '#080C0D'
-    st.markdown(f'''<style>:root{{--primary-color:#D01F26;--background-color:{bg};--secondary-background-color:{panel};--text-color:{fg};color-scheme:{'dark' if dark else 'light'};}} .stApp, [data-testid="stHeader"]{{background:{bg};color:{fg};}}[data-testid="stSidebar"]{{background:{panel};color:{fg};}} h1,h2,h3,p,label,[data-testid="stMetricValue"],[data-testid="stMetricLabel"]{{color:{fg};font-family:Inter,"Noto Sans",Arial,sans-serif;}}h1{{font-size:2.1rem!important;letter-spacing:-.04em;}}[data-testid="stMetric"]{{border-left:3px solid #D01F26;padding-left:16px;}} .stButton button,.stDownloadButton button{{background:{panel};color:{fg};border:1px solid #858B8F;}} code{{font-family:"IBM Plex Mono","DejaVu Sans Mono",monospace;}} a{{color:#D01F26;}} [data-testid="stSidebar"] [role="radiogroup"]{{gap:.35rem;}}[data-testid="stMainBlockContainer"]{{max-width:1600px;padding-top:2rem;}} footer{{display:none;}}</style>''',unsafe_allow_html=True)
-    st.markdown(f'''<style>[data-testid="stMainBlockContainer"]{{padding-top:4.5rem;}} [data-testid="stAlertContainer"]{{background:{panel}!important;color:{fg}!important;border-left:3px solid #D01F26;}} [data-testid="stAlertContainer"] svg{{color:#858B8F!important;}} [data-baseweb="select"]>div, [data-testid="stNumberInput"] input{{background:{panel}!important;color:{fg}!important;}} [data-testid="stCode"]{{background:{panel}!important;}} [data-testid="stCode"] code{{color:{fg}!important;}} </style>''',unsafe_allow_html=True)
+    appearance.apply(dark)
     st.caption(T('C2SPECTRUM / LABORATOIRE DE TÉLÉCOMMUNICATIONS SATELLITAIRES','C2SPECTRUM / SATELLITE COMMUNICATIONS LABORATORY'))
     if not expert:
         discovery.render(T,dark)

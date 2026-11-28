@@ -1,0 +1,29 @@
+RUN chromium FR dark
+CONTRAST {'browser': 'chromium', 'language': 'FR', 'theme': 'dark', 'view': 'components'} plotly_hover [('stPlotlyChart', 'Alpha', 3.009)]
+RUN chromium FR light
+CONTRAST {'browser': 'chromium', 'language': 'FR', 'theme': 'light', 'view': 'components'} input_focus [('InputInstructions', 'Press Enter to apply', 1.152)]
+CONTRAST {'browser': 'chromium', 'language': 'FR', 'theme': 'light', 'view': 'components'} button_hover [('InputInstructions', 'Press Enter to apply', 1.152)]
+CONTRAST {'browser': 'chromium', 'language': 'FR', 'theme': 'light', 'view': 'components'} plotly_hover [('stPlotlyChart', 'Alpha', 4.379)]
+RUN chromium EN dark
+CONTRAST {'browser': 'chromium', 'language': 'EN', 'theme': 'dark', 'view': 'components'} plotly_hover [('stPlotlyChart', 'Alpha', 3.009)]
+RUN chromium EN light
+CONTRAST {'browser': 'chromium', 'language': 'EN', 'theme': 'light', 'view': 'components'} input_focus [('InputInstructions', 'Press Enter to apply', 1.152)]
+CONTRAST {'browser': 'chromium', 'language': 'EN', 'theme': 'light', 'view': 'components'} button_hover [('InputInstructions', 'Press Enter to apply', 1.152)]
+CONTRAST {'browser': 'chromium', 'language': 'EN', 'theme': 'light', 'view': 'components'} plotly_hover [('stPlotlyChart', 'Alpha', 4.379)]
+RUN firefox FR dark
+CONTRAST {'browser': 'firefox', 'language': 'FR', 'theme': 'dark', 'view': 'components'} normal [('stPlotlyChart', 'WebGL is not supported by your browser - visi', 1.058)]
+CONTRAST {'browser': 'firefox', 'language': 'FR', 'theme': 'dark', 'view': 'components'} input_focus [('stPlotlyChart', 'WebGL is not supported by your browser - visi', 1.058)]
+CONTRAST {'browser': 'firefox', 'language': 'FR', 'theme': 'dark', 'view': 'components'} button_hover [('stPlotlyChart', 'WebGL is not supported by your browser - visi', 1.058)]
+CONTRAST {'browser': 'firefox', 'language': 'FR', 'theme': 'dark', 'view': 'components'} button_focus [('stPlotlyChart', 'WebGL is not supported by your browser - visi', 1.058)]
+CONTRAST {'browser': 'firefox', 'language': 'FR', 'theme': 'dark', 'view': 'components'} button_active [('stPlotlyChart', 'WebGL is not supported by your browser - visi', 1.058)]
+CONTRAST {'browser': 'firefox', 'language': 'FR', 'theme': 'dark', 'view': 'components'} tooltip [('stPlotlyChart', 'WebGL is not supported by your browser - visi', 1.058)]
+CONTRAST {'browser': 'firefox', 'language': 'FR', 'theme': 'dark', 'view': 'components'} table_filter [('stPlotlyChart', 'WebGL is not supported by your browser - visi', 1.058)]
+CONTRAST {'browser': 'firefox', 'language': 'FR', 'theme': 'dark', 'view': 'components'} table_hover [('stPlotlyChart', 'WebGL is not supported by your browser - visi', 1.058)]
+Traceback (most recent call last):
+  File "<QUALIFICATION_ROOT>/candidate/tools/release/browser_themes.py", line 153, in <module>
+    if __name__=='__main__':raise SystemExit(main())
+                                             ~~~~^^
+  File "<QUALIFICATION_ROOT>/candidate/tools/release/browser_themes.py", line 141, in main
+    assert page.locator('.hovertext').count(),'Expected a real Plotly hover label'
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+AssertionError: Expected a real Plotly hover label
