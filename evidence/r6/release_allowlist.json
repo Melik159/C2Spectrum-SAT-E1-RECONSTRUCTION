@@ -1,5 +1,5 @@
 {
-  "scope": "R6 editorial derivative: previous explicit public membership plus reviewed editorial additions; no private Git history",
+  "scope": "R6 reviewed distribution plus source installer hotfix; previous membership retained in evidence/r6_setup_hotfix",
   "files": [
     ".gitignore",
     "ARTICLE_EN.odt",
@@ -411,6 +411,9 @@
     "evidence/r6_editorial/review.json",
     "evidence/r6_editorial/visual_review.json",
     "evidence/r6_editorial/voice_array_comparison.json",
+    "evidence/r6_setup_hotfix/PREVIOUS_MANIFEST_SHA256.txt",
+    "evidence/r6_setup_hotfix/PREVIOUS_release_allowlist.json",
+    "evidence/r6_setup_hotfix/scope.json",
     "figures/r4/ablation.npz",
     "figures/r4/ablation.pdf",
     "figures/r4/ablation.svg",
@@ -791,6 +794,7 @@
     "tests/test_validation.py",
     "tests_gui/test_distribution.py",
     "tests_gui/test_jobs.py",
+    "tests_gui/test_setup_downloads.py",
     "tests_gui/test_unit.py",
     "tools/editorial/figures_fr.py",
     "tools/editorial/labels_fr.tsv",
