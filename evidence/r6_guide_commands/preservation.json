@@ -1,0 +1,27 @@
+{
+  "verdict": "PASS",
+  "scientific_manifest_entries_verified": 406,
+  "protected_paths_unchanged_against_baseline": [
+    "src",
+    "tests",
+    "tests_gui",
+    "configs",
+    "gui",
+    "figures",
+    "results",
+    "artifacts",
+    "article",
+    "ARTICLE_EN.tex",
+    "ARTICLE_FR.tex",
+    "ARTICLE_EN.odt",
+    "ARTICLE_FR.odt",
+    "ARTICLE_EN.pdf",
+    "ARTICLE_FR.pdf",
+    "start_gui.sh",
+    "Start-C2Spectrum.ps1",
+    "tools/release/setup.py"
+  ],
+  "scientific_campaigns_rerun": false,
+  "historical_tests_rerun": false,
+  "reason": "Editorial revision; engine, GUI and all test sources are unchanged. Earlier executed qualification evidence is retained."
+}

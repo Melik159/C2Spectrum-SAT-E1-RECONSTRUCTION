@@ -1,0 +1,41 @@
+{
+  "verdict": "PASS",
+  "scope_fr": "Qualification documentaire uniquement ; aucune nouvelle qualification scientifique ou Windows.",
+  "scope_en": "Document qualification only; no new scientific or Windows qualification.",
+  "compiled_pdf_pages": {
+    "FR": 8,
+    "EN": 7
+  },
+  "odt_rendered_pages": {
+    "FR": 9,
+    "EN": 8
+  },
+  "all_32_pages_visually_reviewed": true,
+  "visual_method": "Every page rendered at 1400 pixels on its long edge, inspected in labelled contact sheets; individual command and final pages also inspected.",
+  "document_commands_identical_across_languages": 25,
+  "bash_examples_syntax_checked": true,
+  "command_validation": "All launcher commands/options compared with current Bash, Python and PowerShell dispatchers; help, doctor, background startup/health/stop and foreground startup/health/Ctrl+C executed. System installation, voice and multiservice campaigns not rerun.",
+  "new_scientific_campaigns": 0,
+  "windows": "NOT_TESTED",
+  "preflight_findings_resolved": [
+    "ODT monospaced-code mapping and red heading numbers corrected for Pandoc automatic styles and bookmarks.",
+    "ODT command groups and table rows kept together across page boundaries.",
+    "Orphan heading and near-empty last TeX page removed without changing scientific claims.",
+    "Literal localhost URLs encoded as links to preserve copy/paste in French PDF."
+  ],
+  "limitations": [
+    "ODT pagination differs from XeLaTeX.",
+    "Prose parity check compares normalized word counts; visual review and bilingual editorial review remain necessary.",
+    "No installation or full scientific test rerun was warranted by this documentation-only change. Earlier test evidence remains unchanged."
+  ],
+  "artifact_sha256": {
+    "USER_GUIDE_FR.md": "17859ac53339851ea33ef473b22df89145e6e0f4c9757a7284a89496c3712f3a",
+    "USER_GUIDE_FR.tex": "b224d159c31434be0f19b5cf9384ea4cf54585f5973042f86c947dc08a6dd7d6",
+    "USER_GUIDE_FR.odt": "2f98d41613bf7a879d64e6a9fc8a468e9d0756a878b8979be418dbd9d7f197ac",
+    "USER_GUIDE_FR.pdf": "fb8c6f18666b4e75cbce1147ae16f8d043b3c4ee4cf1803e32ebb89c810d10ed",
+    "USER_GUIDE_EN.md": "932eb8f465929b4d02c2591b48a2a94d7e6d3ede6115761391f1fa7806e8fa2a",
+    "USER_GUIDE_EN.tex": "30be02dc503d53ca1a31fcfa3117f6a9f8671ef6947e3104ed1b49c79b0a4802",
+    "USER_GUIDE_EN.odt": "c0ceb0957efc1f29b2b6f3de19501076221ab068906864ed486abde81503fdd8",
+    "USER_GUIDE_EN.pdf": "509f9cfd4d9ba1240c8a26e7c2ac9746aea31998ee01d18024032a9d75d90680"
+  }
+}

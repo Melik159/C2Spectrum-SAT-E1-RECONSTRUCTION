@@ -1,70 +1,274 @@
 \documentclass[10pt,a4paper]{article}
-\usepackage{c2s-document,array,longtable,booktabs,microtype,xurl,fancyvrb,calc}
+\usepackage{c2s-document,array,longtable,booktabs,microtype,xurl,fancyvrb,calc,needspace}
 \usepackage[french]{babel}
 \setlength{\headheight}{44pt}
 \setlength{\emergencystretch}{3em}
+\setlength{\parskip}{4pt}
 \providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
-\renewcommand{\cstwodocid}{SAT--E1 / R6 / FR}
-\renewcommand{\cstwodoctype}{R6 CANDIDATE / FR}
-\fancyfoot[L]{{\scriptsize\color{cmuted}\cstwodocid\enspace /\enspace 27.11.2026}}
-\hypersetup{pdfauthor={},pdftitle={C2Spectrum SAT-E1 R6 user guide},pdflang={FR}}
+\DefineVerbatimEnvironment{verbatim}{Verbatim}{fontsize=\small}
+\renewcommand{\cstwodocid}{SAT--E1 / R6 / GUIDE / FR}
+\renewcommand{\cstwodoctype}{GUIDE UTILISATEUR / FR}
+\fancyfoot[L]{{\scriptsize\color{cmuted}\cstwodocid\enspace /\enspace 28.11.2026}}
+\hypersetup{pdfauthor={MELIK LEMARIEY},pdftitle={C2Spectrum SAT-E1 Guide utilisateur},pdflang={FR}}
 \begin{document}
-\section{Laboratoire interactif SAT-E1 ---
-R6}\label{laboratoire-interactif-sat-e1-r6}
+\section{C2Spectrum SAT-E1 --- Guide
+utilisateur}\label{c2spectrum-sat-e1-guide-utilisateur}
 
-Candidat de distribution C2Spectrum · 27 novembre 2026 · référence
-scientifique \texttt{9b68a9e}.
+\textbf{Commandes et procédures · Français · 28 novembre 2026}\\
+MELIK LEMARIEY · Distribution R6 · Référence scientifique
+\texttt{9b68a9e}.
 
-\subsection{\textcolor{csignal}{1.} Installation}\label{installation}
+Ce laboratoire local présente le trajet d'un signal satellite
+\textbf{entièrement synthétique} jusqu'à des appels, SMS et fichiers
+reconstruits. Les résultats enregistrés sont disponibles dès
+l'installation. Aucun satellite, réseau téléphonique réel ou équipement
+radio n'est utilisé. La qualification scientifique globale demeure
+\textbf{PARTIAL}.
 
-Voir \href{INSTALL_LINUX.md}{Linux} et \href{INSTALL_WINDOWS.md}{Windows
-WSL2 --- NOT\_TESTED}. Après installation : \texttt{./start\_gui.sh}.
-Aucun calcul long ne démarre automatiquement.
+\Needspace{7\baselineskip}
+\subsection{\textcolor{csignal}{1.} Commencer après
+l'installation}\label{commencer-apruxe8s-linstallation}
 
-\subsection{\textcolor{csignal}{2.} Choisir un mode et un
-corpus}\label{choisir-un-mode-et-un-corpus}
+Dans le gestionnaire de fichiers Ubuntu, ouvrez le dossier extrait
+contenant \textbf{start\_gui.sh}, puis choisissez \textbf{Ouvrir dans un
+terminal}. Un ZIP peut contenir un second dossier : entrez dans celui où
+se trouve le lanceur.
 
-La langue FR/EN et l'apparence sombre/claire restent accessibles dans la
-barre latérale. Le sélecteur d'expérience distingue la référence
-historique de 1 seconde, les campagnes R3 de 10, 60 et 300 secondes, le
-corpus vocal de 38 secondes, les 576 essais Monte-Carlo et les 90 essais
-d'ablation.
-
-\textbf{Consultation} charge les preuves existantes et leurs
-représentations, sans relancer les campagnes. Les graphiques peuvent
-calculer des transformations d'affichage sur les données conservées.
-\textbf{Rejeu enregistré} suit la chronologie des événements déjà
-reconstruits. Lecture, pause, reprise, arrêt, retour au début,
-navigation temporelle et vitesse ne relancent pas le modem. L'écoute
-utilise les lecteurs audio distincts ; leur horloge n'est pas asservie
-au curseur global des événements.
-
-\textbf{Simulation} lance le moteur dans un processus séparé. La
-configuration permet Es/N0, activation AWGN, offset fréquentiel, retard
-en échantillons, déséquilibre IQ, offset DC, durée et graine. Toute
-nouvelle configuration est expérimentale. La graine pilote le canal, pas
-l'aléa cryptographique des nouvelles sessions TLS ; leurs octets ne sont
-pas identiques entre deux générations. Les commandes de suspension,
-reprise et arrêt prennent effet à la frontière du prochain bloc ;
-l'interface reste navigable. Deux tâches au maximum sont autorisées. Une
-tâche interrompue n'obtient jamais PASS.
-
-Le lancement vocal autonome est également disponible :
+Si le message « Installation locale terminée » est affiché, ne
+recommencez pas l'installation. Exécutez successivement :
 
 \begin{verbatim}
-./start_gui.sh voice
+./start_gui.sh doctor
+./start_gui.sh
 \end{verbatim}
 
-Ce scénario conserve six segments de 160/160/160/160/160/11 blocs par
-sens. L'acquisition redémarre entre segments ; il ne s'agit pas d'une
-acquisition continue de 38 secondes. Aucun changement de checkpoint Git
-n'est nécessaire. Le résultat de chaque tâche se trouve dans
-\texttt{.private/r6/state/jobs/}, avec configuration, version, journaux,
-résultats et manifeste. Les secrets de génération TLS restent hors des
-exports de l'interface.
+Ouvrez \url{http://localhost:8501} dans Firefox ou Chromium si le
+navigateur ne s'ouvre pas automatiquement. Gardez le terminal ouvert. Le
+serveur reste au premier plan : l'absence de nouvelle invite est
+normale. Aucun calcul long ne démarre à l'ouverture.
 
-\subsection{\textcolor{csignal}{3.} Parcourir les douze
-rubriques}\label{parcourir-les-douze-rubriques}
+Choisissez \textbf{FR} dans la barre latérale. \textbf{Découverte}
+propose neuf étapes guidées. Pour écouter immédiatement les
+conversations déjà reconstruites, allez à l'étape 8 ou activez
+\textbf{Mode Expert → Consultation → 07 · Phonie}. Utilisez les boutons
+des lecteurs audio ; il n'est pas nécessaire de lancer \texttt{voice}.
+
+\textbf{Vous avez déjà exécuté \texttt{./start\_gui.sh\ voice} ?} Un
+identifiant commençant par \texttt{R5-} suivi du retour à l'invite
+signifie qu'une tâche a été lancée en arrière-plan. Cette commande
+n'ouvre ni lecteur audio ni navigateur. Ouvrez l'interface, puis
+\textbf{Mode Expert → Simulation → Tâche locale} et choisissez cet
+identifiant. Ne relancez pas \texttt{voice} pour suivre sa progression.
+Le préfixe \texttt{R5-} reste utilisé par le gestionnaire de tâches de
+la distribution R6.
+
+\Needspace{7\baselineskip}
+\subsection{\textcolor{csignal}{2.} Installer et vérifier
+Linux}\label{installer-et-vuxe9rifier-linux}
+
+Ubuntu 22.04 x86-64 est la plateforme de référence. Python
+\textbf{3.14.4} est installé dans le projet avec les dépendances
+verrouillées, sans remplacer le Python système. Prévoyez environ 3 Go
+disponibles, davantage pour les simulations. Voir les prérequis système
+dans \url{INSTALL_LINUX.md}.
+
+Si ces prérequis sont absents, les commandes suivantes les installent au
+niveau du système. Exécutez-les uniquement si vous choisissez cette
+installation ; le lanceur ne lance jamais sudo lui-même. TShark n'a pas
+besoin de droits de capture privilégiée pour lire les fichiers
+synthétiques.
+
+\begin{verbatim}
+sudo apt-get update
+sudo apt-get install python3 ca-certificates bubblewrap tshark \
+  ffmpeg cmake build-essential pkg-config
+\end{verbatim}
+
+Depuis un ZIP GitHub ou une copie source sans dépendances embarquées,
+avec Internet disponible :
+
+\begin{verbatim}
+./start_gui.sh setup
+./start_gui.sh doctor
+./start_gui.sh verify
+./start_gui.sh
+\end{verbatim}
+
+Depuis une archive autonome \textbf{contenant toutes les dépendances},
+l'installation hors ligne est disponible :
+
+\begin{verbatim}
+./start_gui.sh setup --offline
+\end{verbatim}
+
+Cette variante ne peut pas télécharger ce qui manque à un ZIP source.
+Après installation, la consultation fonctionne hors ligne. Les SHA-256
+sont vérifiés ; eSpeak NG est compilé localement sans régénérer les
+conversations historiques.
+
+Les espaces, parenthèses et accents sont acceptés dans le chemin. Avec
+\texttt{cd}, placez tout le chemin entre guillemets. Exemple à adapter à
+votre dossier :
+
+\begin{verbatim}
+cd -- "$HOME/Téléchargements/C2Spectrum (1)"
+\end{verbatim}
+
+Si le ZIP a perdu le droit d'exécution du lanceur :
+
+\begin{verbatim}
+chmod u+x start_gui.sh
+\end{verbatim}
+
+Après une installation interrompue, relancez
+\texttt{./start\_gui.sh\ setup} dans \textbf{le même dossier}, puis
+\texttt{doctor}. Ne supprimez pas vos résultats pour tenter une
+réparation. Ne contournez jamais une erreur SHA-256.
+
+\Needspace{7\baselineskip}
+\subsection{\textcolor{csignal}{3.} Toutes les commandes
+Linux}\label{toutes-les-commandes-linux}
+
+Ces commandes se lancent dans le dossier contenant
+\textbf{start\_gui.sh}. Les commandes de simulation créent du travail ;
+celles de consultation n'en créent pas.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Commande complète
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Effet
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\texttt{./start\_gui.sh\ setup} & Installe les dépendances locales ;
+Internet nécessaire si les archives manquent. \\
+\texttt{./start\_gui.sh\ setup\ -\/-offline} & Installe uniquement
+depuis les dépendances embarquées. \\
+\texttt{./start\_gui.sh\ doctor} & Vérifie l'environnement et
+l'isolation du récepteur. \\
+\texttt{./start\_gui.sh\ verify} & Contrôle les empreintes de la
+distribution et les preuves scientifiques. \\
+\texttt{./start\_gui.sh\ test} & Exécute les tests historiques et
+supplémentaires, sans ouvrir l'interface. \\
+\texttt{./start\_gui.sh} & Démarre le serveur au premier plan, port
+8501. \\
+\texttt{./start\_gui.sh\ start} & Identique au lancement précédent. \\
+\texttt{./start\_gui.sh\ start\ -\/-no-browser} & Démarre sans demander
+l'ouverture du navigateur. \\
+\texttt{./start\_gui.sh\ start\ -\/-port\ 8502} & Utilise
+\url{http://localhost:8502} si un autre port est nécessaire. \\
+\texttt{./start\_gui.sh\ background} & Démarre le serveur en
+arrière-plan, affiche l'URL et rend la main. \\
+\texttt{./start\_gui.sh\ background\ -\/-port\ 8502} & Variante en
+arrière-plan sur un autre port local. \\
+\texttt{./start\_gui.sh\ stop} & Arrête le serveur géré par background
+dans cette copie et demande l'arrêt de ses tâches. \\
+\texttt{./start\_gui.sh\ voice} & Crée une nouvelle exécution vocale de
+38 s synthétiques et affiche son identifiant. \\
+\texttt{./start\_gui.sh\ simulate\ -\/-seconds\ 1} & Crée une nouvelle
+simulation multiservice d'une seconde synthétique. \\
+\end{longtable}
+
+La durée de \texttt{simulate} est comprise entre \textbf{0,05 et 300 s}
+; dans le terminal, utilisez un point décimal, par exemple
+\texttt{-\/-seconds\ 0.05}. Sans cette option, la durée vaut 1 s.
+\texttt{voice} impose 38 s : ce n'est pas une estimation du temps de
+calcul. Les autres paramètres du canal se règlent dans l'interface.
+
+Pour consulter l'aide :
+
+\begin{verbatim}
+./start_gui.sh start --help
+./start_gui.sh setup --help
+./start_gui.sh background --help
+\end{verbatim}
+
+\textbf{Arrêter correctement.} Arrêtez d'abord dans l'interface les
+tâches que vous ne voulez plus laisser actives. Pour un serveur lancé
+avec \texttt{./start\_gui.sh}, pressez \textbf{Ctrl+C} dans son
+terminal. \texttt{stop} concerne le serveur lancé par
+\texttt{background}, pas celui au premier plan. Fermer l'onglet du
+navigateur n'arrête ni le serveur ni les calculs. Les simulations sont
+des processus distincts : Ctrl+C dans le terminal du serveur ne les
+arrête pas.
+
+\Needspace{7\baselineskip}
+\subsection{\textcolor{csignal}{4.} Découverte : une visite sans nouveau
+calcul}\label{duxe9couverte-une-visite-sans-nouveau-calcul}
+
+La barre latérale conserve \textbf{FR / EN}, \textbf{Sombre / Clair} et
+le commutateur \textbf{Mode Expert}. Désactivez ce dernier pour revenir
+à Découverte.
+
+Utilisez \textbf{Suivant}, \textbf{Précédent}, ou \textbf{Lecture
+automatique} puis \textbf{Pause}. \textbf{Temps par étape} propose 8, 15
+ou 25 s. Les flèches suspendent la lecture automatique, qui s'arrête à
+la dernière étape et ne lance jamais le son.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Étape
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Contenu
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 · Du signal au message & Les deux corpus et le trajet signal →
+symboles → bits → services. \\
+2 · Voir le signal IQ & Les composantes numériques I et Q perturbées par
+le canal. \\
+3 · Retrouver les symboles & Les constellations avant et après
+synchronisation QPSK. \\
+4 · Réparer les erreurs & Viterbi, Reed--Solomon et les corrections
+réellement conservées. \\
+5 · Voir les motifs des bits & Comparaison des repliements à 256 et 259
+bits. \\
+6 · Séparer les 32 voies E1 & Activité des intervalles temporels du
+multiplex. \\
+7 · Retrouver les services & SMS et fichier HTTP du corpus
+multiservice. \\
+8 · Écouter le corpus vocal & Choix du dialogue, écoute reconstruite
+AB/BA/stéréo. \\
+9 · Comprendre la portée des résultats & Limites et distinction entre
+preuves enregistrées et simulations. \\
+\end{longtable}
+
+Le parcours suit le corpus multiservice R3 de \textbf{10 s}. L'étape 8
+utilise le \textbf{corpus vocal distinct de 38 s}. Ouvrez \textbf{D'où
+vient cette vue ?} pour retrouver les sources et l'usage éventuel de la
+référence originale.
+
+\textbf{QPSK ou 8PSK ?} Les campagnes E1 multiservices et vocales
+utilisent la \textbf{QPSK : quatre phases, deux bits par symbole}. La
+\textbf{8PSK : huit phases, trois bits par symbole} appartient à une
+étude de classification séparée. Une constellation tournante ou
+dispersée avant synchronisation ne suffit pas à identifier une 8PSK.
+
+\Needspace{7\baselineskip}
+\subsection{\textcolor{csignal}{5.} Expert : choisir un mode et un
+corpus}\label{expert-choisir-un-mode-et-un-corpus}
+
+Activez \textbf{Mode Expert}. \textbf{Expérience historique} distingue
+la référence d'une seconde, les campagnes R3 de 10, 60 et 300 s, le
+corpus vocal de 38 s, les 576 essais Monte-Carlo et les 90 essais
+d'ablation.
+
+\textbf{Consultation} charge les résultats sans relancer le modem ;
+certaines vues calculent seulement des transformations d'affichage.
+\textbf{Rejeu enregistré} suit une chronologie déjà reconstruite.
+\textbf{Simulation} lance une nouvelle exécution séparée, sans remplacer
+l'expérience historique sélectionnée.
 
 \begin{longtable}[]{@{}
   >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
@@ -73,88 +277,404 @@ rubriques}\label{parcourir-les-douze-rubriques}
 \begin{minipage}[b]{\linewidth}\raggedright
 Rubrique
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Contenu et portée
+Utilisation
 \end{minipage} \\
 \midrule\noalign{}
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-Vue générale & Bits, erreurs, effacements, CRC, services, temps, mémoire
-et verdict de l'expérience ; qualification globale PARTIAL distincte. \\
-Satellite & Référence GEO Eutelsat 10B ; géométrie et hypothèses du
-bilan de liaison. Aucune liaison réelle. \\
-Signal IQ & Fenêtre du diagnostic R4 conservé, I/Q, enveloppe, FFT,
-Welch, waterfall, constellations, œil et synchronisation. \\
-Codage canal & Tailles enregistrées des étages, paramètres FEC, cartes
-de correction RS explicitement séparées. \\
-Hellschreiber & Rasters, périodes 256/259, FAS/NFAS/CRC-4, entropie et
-fiabilité. Un raster n'identifie pas seul un protocole. \\
-Multiplex E1 & Activité des 32 TS, sélection d'une voie et export d'une
+01 · Vue générale & Lire bits, erreurs, effacements, CRC, services,
+temps, mémoire et verdict. Ouvrir « Configuration, version et intégrité
+». \\
+02 · Satellite & Consulter la géométrie GEO et les hypothèses du bilan
+Eutelsat 10B, sans liaison réelle. \\
+03 · Signal IQ & Choisir une fenêtre du diagnostic conservé : I/Q, FFT,
+Welch, waterfall, constellations et œil. \\
+04 · Codage canal & Examiner les étages FEC, mesures enregistrées et
+provenances. \\
+05 · Hellschreiber & Comparer périodes, FAS/NFAS, CRC-4, entropie et
+fiabilité. \\
+06 · Multiplex E1 & Sélectionner un intervalle TS et exporter une
 fenêtre reconstruite. \\
-Phonie & Huit dialogues synthétiques, huit langues, AB/BA/stéréo,
-référence A-law, reconstruction et spectrogrammes. \\
-Signalisation & MTP2/MTP3, ISUP, SCCP/TCAP/MAP et événements CIC--TS
-issus des multiplex reconstruits. \\
-SMS & Segments TPDU, transactions et messages complets réassemblés
-comptés séparément. \\
-Internet & Captures PPP/IP, séquences TCP, fichier HTTP et transport TLS
-chiffré. \\
-Résultats scientifiques & BER/SER/EVM, intervalles, ablation, confusion,
-entrelacement et résultats inter-couches. \\
-Documentation & Articles R6 FR/EN actualisés, guides et documents de
-qualification. \\
+07 · Phonie & Comparer dialogues, formes d'onde, spectrogrammes et
+intégrité A-law. \\
+08 · Signalisation & Lire les événements ISUP, l'association CIC--TS et
+les unités MTP2/MTP3 et couches supérieures. \\
+09 · SMS & Distinguer segments, transactions et messages complets
+réassemblés. \\
+10 · Internet & Consulter PPP/IP, TCP, le fichier HTTP et le transport
+TLS chiffré. \\
+11 · Résultats scientifiques & Choisir Monte-Carlo, ablation,
+classification, entrelacement ou inter-couches. \\
+12 · Documentation & Consulter ou télécharger articles, guides et
+qualifications. \\
 \end{longtable}
 
-Les graphiques permettent le zoom, l'agrandissement et l'export SVG
-depuis leur barre d'outils. L'expandeur d'export fournit les données CSV
-effectivement affichées et une page HTML interactive autonome. Les axes
-et infobulles suivent la langue choisie. Les sorties natives TShark et
-les clés des reçus JSON restent des sources techniques non réécrites.
+Les vues historiques restent visibles sous le panneau Simulation. Pour
+une \textbf{nouvelle tâche}, utilisez ses propres résultats : les
+graphiques historiques ne deviennent pas automatiquement ceux de cette
+tâche.
 
-Les captures PCAPNG peuvent être téléchargées ou ouvertes dans Wireshark
-sur le bureau du serveur local si celui-ci existe. L'interface n'écoute
-aucune interface réseau et ne capture aucun trafic réel.
+\Needspace{7\baselineskip}
+\subsection{\textcolor{csignal}{6.} Écouter et rejouer les résultats
+enregistrés}\label{uxe9couter-et-rejouer-les-ruxe9sultats-enregistruxe9s}
 
-\subsection{\textcolor{csignal}{4.} Lire les résultats sans
-ambiguïté}\label{lire-les-ruxe9sultats-sans-ambiguuxeftuxe9}
+Pour comparer les voix, choisissez \textbf{Consultation → Phonie}, une
+conversation, puis \textbf{Reconstruction} ou \textbf{Référence A-law
+décodée}. Lancez le lecteur \textbf{AB}, \textbf{BA} ou \textbf{Stéréo}
+: AB est à gauche et BA à droite. \textbf{Sens du graphique} et
+\textbf{Spectrogrammes référence et reconstruction} permettent de
+comparer les voies. Le dialogue textuel et les instants de début
+accompagnent les mesures.
 
-Le diagnostic IQ R4 correspond exclusivement au premier bloc AB de la
-campagne R3 de 10 secondes : 46,875 ms à 8 Méch/s. Il est explicitement
-présenté comme référence lorsque l'expérience sélectionnée est
-différente. Les captures IQ intégrales des longues campagnes ne sont pas
-réinventées. Les données propres et les cartes d'erreur utilisant la
-vérité terrain sont signalées.
+Les huit conversations sont synthétiques et multilingues ; changer la
+langue de l'interface ne traduit pas leur contenu. L'égalité A-law
+mesure l'intégrité des octets, pas la qualité perceptuelle.
 
-La phonie dispose de son propre corpus ; elle ne remplace pas les
-captures de signalisation R3. Les sources audio proviennent d'eSpeak NG,
-sans enregistrement de personnes. La stéréo place AB à gauche et BA à
-droite. L'égalité A-law ne mesure pas la qualité perceptuelle.
+Pour suivre la chronologie, sélectionnez une expérience temporelle puis
+\textbf{Rejeu enregistré}. Utilisez \textbf{Lecture}, \textbf{Pause},
+\textbf{Reprise}, \textbf{Arrêt}, \textbf{Début} et le curseur
+\textbf{Navigation temporelle (s)}. \textbf{Vitesse de rejeu} va de 0,25
+à 8 fois la vitesse enregistrée. Sélectionnez le sens et la voie E1 de
+la fenêtre de 40 ms suivant le curseur.
 
-Les études Monte-Carlo et d'ablation au domaine symbole ne traversent
-pas toute la synchronisation IQ. Le seuil observé à 6 dB signifie 0
-échec sur 96 essais, avec une borne supérieure exacte à 95 \% de 3,77 \%
-; il ne démontre pas un risque inférieur à 1 \%. Les sept échecs 8PSK
-originaux sont conservés. Le profil B reste expérimental ; aucune
-certification DVB-S ou RF matérielle n'est revendiquée.
+Le rejeu ne recalcule ni canal ni récepteur. Les lecteurs audio gardent
+leurs commandes propres et ne suivent pas le curseur global. Monte-Carlo
+et ablation n'ont pas de chronologie de réception continue.
+
+\Needspace{7\baselineskip}
+\subsection{\textcolor{csignal}{7.} Lancer et suivre une nouvelle
+simulation}\label{lancer-et-suivre-une-nouvelle-simulation}
+
+Avant de lancer le moteur, \texttt{./start\_gui.sh\ doctor} doit
+indiquer \textbf{ISOLATION\_PASS}. Un échec Bubblewrap ne justifie pas
+de désactiver les protections du système. La consultation des résultats
+reste indépendante.
+
+Dans \textbf{Mode Expert → Simulation}, choisissez \textbf{Multiservice}
+ou \textbf{Corpus vocal de 38 s / six segments}, puis réglez les
+paramètres. Cliquez \textbf{Exécuter la simulation} une seule fois. Deux
+tâches au maximum peuvent rester actives, y compris en pause.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Paramètre
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Valeur initiale et limites
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Durée multiservice & 1 s ; 0,05 à 300 s. Ignorée pour le scénario vocal
+fixé à 38 s. \\
+Es/N0 & 12 dB ; −5 à 40 dB. \\
+Bruit AWGN & Activé ; case à cocher. \\
+Offset fréquentiel & 5 000 Hz ; −90 000 à 90 000 Hz. \\
+Offset temporel & 3,25 échantillons ; 0 à 100. \\
+Déséquilibre IQ & 0,02 ; −0,3 à 0,3. \\
+Offset DC normalisé & 0,002 ; −0,3 à 0,3. \\
+Graine du canal & 4 710 000 ; entier de 0 à 2 147 483 647. \\
+\end{longtable}
+
+La durée indiquée est celle du signal, \textbf{pas du calcul}. Le temps
+réel dépend de la machine et du scénario ; aucun fonctionnement en temps
+réel n'est garanti. Toute nouvelle configuration reste expérimentale. La
+graine contrôle le canal, pas l'aléa cryptographique indépendant des
+nouvelles sessions TLS.
+
+Les raccourcis terminal suivants créent également une tâche :
+
+\begin{verbatim}
+./start_gui.sh simulate --seconds 1
+\end{verbatim}
+
+\begin{verbatim}
+./start_gui.sh voice
+\end{verbatim}
+
+Chaque commande affiche un identifiant et rend la main. Ouvrez
+l'interface, choisissez \textbf{Simulation}, puis cet identifiant dans
+\textbf{Tâche locale}. La progression indique les blocs traités.
+\textbf{Suspendre}, \textbf{Reprendre} et \textbf{Arrêter la tâche}
+prennent effet à la frontière du prochain bloc. Reprendre concerne une
+tâche encore en pause, pas une tâche arrêtée, échouée ou interrompue par
+l'extinction de la machine.
+
+Le scénario vocal conserve six segments de
+\textbf{160/160/160/160/160/11 blocs par sens} : \textbf{811 par sens, 1
+622 au total}. L'acquisition redémarre entre segments ; ce n'est pas une
+réception continue de 38 s. Les octets vocaux conservés traversent à
+nouveau la chaîne synthétique, sans changement de checkpoint Git.
+
+À la fin, le panneau propose le verdict, le \textbf{Rapport en
+français}, le \textbf{Résultat JSON} et les \textbf{Artefacts de cette
+nouvelle reconstruction}. Sélectionnez le sens puis le fichier pour
+écouter un WAV ou télécharger un artefact. Ces résultats restent
+rattachés à la tâche et ne remplacent pas le corpus historique.
+
+\Needspace{7\baselineskip}
+\subsection{\textcolor{csignal}{8.} Retrouver l'état, les journaux et les
+fichiers}\label{retrouver-luxe9tat-les-journaux-et-les-fichiers}
+
+Les tâches résident par défaut dans \textbf{.private/r6/state/jobs/}.
+Conservez ce dossier avec le projet pour garder vos expériences. Chaque
+sous-dossier \texttt{R5-…} contient notamment :
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Fichier
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Rôle
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\texttt{config.json} / \texttt{engine.json} & Configuration et version
+utilisées. \\
+\texttt{status.json} & État, progression et compte des blocs. \\
+\texttt{worker.log} & Diagnostic natif ; il peut être vide pendant un
+calcul normal. \\
+\texttt{result.json} & Résultat final lorsqu'il est produit ; son
+absence pendant le calcul est normale. \\
+Autres artefacts & Reconstructions et preuves de cette exécution ; les
+exports de l'interface excluent les secrets TLS. \\
+\end{longtable}
+
+Depuis un second terminal, \textbf{remplacez} \texttt{R5-...} par
+l'identifiant affiché au lancement :
+
+\begin{verbatim}
+JOB_ID='R5-...'
+cat ".private/r6/state/jobs/$JOB_ID/status.json"
+tail -n 60 ".private/r6/state/jobs/$JOB_ID/worker.log"
+\end{verbatim}
+
+Ces commandes lisent les fichiers sans relancer ni arrêter la tâche. Ne
+modifiez pas les reçus. Le panneau \textbf{Configuration et journal
+technique} donne aussi accès aux informations utiles.
+
+États : \texttt{queued} (en attente), \texttt{running} (en cours),
+\texttt{paused} (suspendu), \texttt{stopping} (arrêt demandé),
+\texttt{stopped} (arrêté), \texttt{completed} (terminé), \texttt{failed}
+(échec). \textbf{completed n'est pas un verdict scientifique PASS} :
+lisez le résultat. Une tâche interrompue ne reçoit jamais PASS.
+
+\Needspace{7\baselineskip}
+\subsection{\textcolor{csignal}{9.} Exporter et vérifier}\label{exporter-et-vuxe9rifier}
+
+Dans Expert, la barre Plotly permet le zoom, le retour à la vue initiale
+et l'export SVG ; le bouton d'agrandissement ouvre une vue plus large.
+\textbf{Exporter le graphique et ses données} propose le
+\textbf{Graphique interactif hors ligne} en HTML et les \textbf{Données
+CSV} affichées.
+
+Dans Signalisation ou Internet, utilisez \textbf{Télécharger la capture
+PCAPNG}. \textbf{Ouvrir dans Wireshark local} nécessite Wireshark
+graphique et un bureau sur la machine hébergeant le serveur. Sinon,
+ouvrez le fichier téléchargé sur votre PC. \textbf{Sortie TShark
+authentique} affiche le diagnostic conservé. Aucun trafic réel n'est
+capturé.
+
+Dans Internet, \textbf{Contenu HTTP} télécharge le fichier reconstruit ;
+son SHA-256 est affiché. TLS signifie identification et restitution du
+transport chiffré, sans déchiffrement ni accès aux secrets. Dans
+Documentation, choisissez le document puis \textbf{Télécharger le PDF}.
+
+Pour vérifier les fichiers installés et exécuter les tests :
+
+\begin{verbatim}
+./start_gui.sh verify
+./start_gui.sh test
+\end{verbatim}
+
+\texttt{verify} doit annoncer \textbf{PASS} sans fichier en échec. Une
+copie source sans dépendances embarquées peut annoncer
+\textbf{SOURCE\_ONLY} avec les seuls fichiers amont autorisés omis ; les
+preuves scientifiques ne sont pas omises. \texttt{test} exécute les
+\textbf{76 tests historiques} et les tests supplémentaires de la version
+installée. Le reçu JUnit est
+\textbf{.private/r6/state/test-results.xml}. Ces tests ne qualifient pas
+toutes les configurations simulables.
+
+\Needspace{7\baselineskip}
+\subsection{\textcolor{csignal}{10.} Windows avec WSL2}\label{windows-avec-wsl2}
+
+\textbf{Windows/WSL2 : NOT\_TESTED.} Aucune machine Windows réelle n'a
+été qualifiée. Le moteur reste sous Linux. Voir \url{INSTALL_WINDOWS.md}
+pour les prérequis et limites. Le lanceur ne modifie automatiquement ni
+les composants Windows, ni la politique PowerShell, ni les protections
+Linux.
+
+Dans PowerShell, vérifiez les distributions disponibles et installées.
+La colonne VERSION de la liste installée doit indiquer 2 pour Ubuntu :
+
+\begin{verbatim}
+wsl --list --online
+wsl --list --verbose
+\end{verbatim}
+
+Si WSL2 et Ubuntu sont absents, leur installation système est une action
+volontaire, dans PowerShell administrateur :
+
+\begin{verbatim}
+wsl --install -d Ubuntu-22.04
+\end{verbatim}
+
+Redémarrez si demandé, créez le compte Ubuntu, puis installez les
+prérequis Linux de la section 2 dans Ubuntu. Ce scénario Windows reste
+non qualifié sur une machine réelle.
+
+Une fois WSL2, Ubuntu et les prérequis Linux installés volontairement,
+ouvrez PowerShell dans le dossier extrait contenant
+\textbf{Start-C2Spectrum.ps1}. Première installation :
+
+\begin{verbatim}
+.\Start-C2Spectrum.ps1 -Action Install
+.\Start-C2Spectrum.ps1 -Action Doctor
+.\Start-C2Spectrum.ps1 -Action Verify
+.\Start-C2Spectrum.ps1
+\end{verbatim}
+
+\texttt{Install} demande confirmation avant de copier et installer dans
+Ubuntu ; une destination existante n'est pas écrasée. Au lancement
+suivant, seule la dernière commande est nécessaire. Le navigateur
+Windows utilise \url{http://localhost:8501}.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Commande ou option
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Effet
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\texttt{.\textbackslash{}Start-C2Spectrum.ps1\ -Action\ Start} &
+Identique au lancement sans action : serveur Linux en arrière-plan. \\
+\texttt{.\textbackslash{}Start-C2Spectrum.ps1\ -Action\ Test} & Exécute
+les tests dans Ubuntu. \\
+\texttt{.\textbackslash{}Start-C2Spectrum.ps1\ -Action\ Stop} & Arrête
+le serveur géré et demande l'arrêt de ses tâches. \\
+\texttt{-Language\ FR} ou \texttt{-Language\ EN} & Langue des messages
+du lanceur, distincte de celle de l'interface. \\
+\texttt{-Distribution\ Ubuntu-22.04} & Choisit la distribution Ubuntu
+WSL2. \\
+\texttt{-Port\ 8502} & Au démarrage, utilise
+\url{http://localhost:8502}. \\
+\texttt{-NoBrowser} & N'ouvre pas automatiquement le navigateur
+Windows. \\
+\end{longtable}
+
+Exemple avec messages anglais et un autre port :
+
+\begin{verbatim}
+.\Start-C2Spectrum.ps1 -Action Start -Language EN -Port 8502
+\end{verbatim}
+
+Il n'existe pas d'action PowerShell \texttt{Voice}. Utilisez le scénario
+de l'interface ou les commandes Linux dans un terminal Ubuntu depuis
+\textbf{\textasciitilde/C2Spectrum-SAT-E1-R6}. Respectez toute politique
+de sécurité bloquant le script : aucun contournement n'est prescrit.
+
+\Needspace{7\baselineskip}
+\subsection{\textcolor{csignal}{11.} Dépannage}\label{duxe9pannage}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Symptôme
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Action
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Fichier ou dossier introuvable & Ouvrir le terminal dans le dossier
+contenant le lanceur, pas le parent du ZIP. \\
+Permission refusée au lancement & Vérifier le fichier puis utiliser
+\texttt{chmod\ u+x\ start\_gui.sh}. \\
+Installation requise & Exécuter \texttt{./start\_gui.sh\ setup} dans
+cette copie. \\
+Erreur téléchargement / SHA-256 & Lire le diagnostic FR/EN, rétablir
+l'accès aux sources autorisées puis relancer setup. Ne pas désactiver
+les contrôles. \\
+Aucun navigateur & Ouvrir l'URL affichée ; vérifier que le serveur reste
+actif. \\
+Port 8501 déjà utilisé & Consulter le serveur existant s'il convient, ou
+lancer \texttt{./start\_gui.sh\ start\ -\/-port\ 8502}. \\
+voice affiche seulement R5-\ldots{} & Suivre la tâche dans Simulation →
+Tâche locale, sans la relancer. \\
+Progression momentanément fixe & Les commandes attendent la prochaine
+frontière de bloc ; consulter état et journal. \\
+Deux tâches actives & Une pause ne libère pas de place ; attendre la fin
+ou demander l'arrêt d'une tâche. \\
+Aucun son & Appuyer sur le lecteur voulu, vérifier volume et onglet.
+L'autoplay du parcours ne lance pas l'audio. \\
+Capture indisponible & Vérifier le corpus ; une capture manquante n'est
+pas remplacée par une autre campagne. \\
+Échec Bubblewrap & Conserver le diagnostic sans désactiver l'isolation ;
+la consultation reste possible. \\
+verify indique FAIL & Conserver les fichiers et le rapport ; comparer
+avec une copie intacte du même checkpoint. Ne pas réécrire le manifeste
+pour masquer l'écart. \\
+\end{longtable}
+
+Pour signaler un problème, fournir la commande exacte, la version,
+l'identifiant de tâche et le diagnostic pertinent. Retirer les chemins
+personnels ; ne transmettre ni secrets TLS ni clés privées.
+
+\Needspace{7\baselineskip}
+\subsection{\textcolor{csignal}{12.} Portée scientifique et
+sources}\label{portuxe9e-scientifique-et-sources}
+
+Le diagnostic IQ R4 est le premier bloc AB de R3 10 s : \textbf{46,875
+ms à 8 Méch/s}. Il est annoncé comme référence lorsque la sélection
+diffère. Les IQ intégraux des longues campagnes ne sont pas réinventés.
+Les vues utilisant la vérité terrain sont identifiées.
+
+Le corpus vocal, issu d'eSpeak NG sans enregistrement de personnes, est
+distinct de la signalisation R3. Ses six segments et redémarrages sont
+conservés. Une reconstruction avec profil connu ou choisi dans un
+ensemble fini n'est pas une reconstruction aveugle générale.
+
+Les \textbf{576 essais Monte-Carlo} et \textbf{90 essais d'ablation} au
+domaine symbole ne traversent pas toute la synchronisation IQ. À
+\textbf{6 dB}, \textbf{0 échec sur 96 essais} donne une borne supérieure
+exacte à \textbf{95 \% de 3,77 \%}, sans démontrer un risque inférieur à
+1 \%. Les \textbf{sept échecs 8PSK} originaux sont conservés. Le profil
+B demeure expérimental, sans certification DVB-S ni validation RF
+matérielle. Un raster n'identifie pas seul un protocole.
 
 Zéro erreur observée ne signifie pas BER théorique nulle. Après
-effacement, les exports d'une nouvelle simulation suivent les octets
-survivants : leur chronologie n'est plus celle du flux original. Aucune
-donnée source ne remplace une perte. TLS signifie identification et
-intégrité du transport chiffré, sans déchiffrement ni accès aux secrets.
+effacement, les exports suivent les octets survivants et leur
+chronologie peut différer de l'original. Aucune donnée source ne comble
+les pertes. Identifier TLS n'est pas déchiffrer son contenu.
 
-\subsection{\textcolor{csignal}{5.} Vérification et droits}\label{vuxe9rification-et-droits}
+Licence propriétaire avec code consultable pour les contributions
+concernées, droits MIT antérieurs conservés : voir \url{LICENSE},
+\url{R6_LICENSE_REVIEW.md} et \url{THIRD_PARTY_NOTICES.md}. Aucune de
+ces commandes ne publie de contenu à l'extérieur.
 
-\texttt{./start\_gui.sh\ test} exécute les 76 tests historiques et les
-tests supplémentaires. Le lanceur portable remplace la dépendance au
-chemin \texttt{.venv} du test d'isolation ; aucun test historique n'est
-exclu intentionnellement. Consulter la matrice R6 pour les résultats
-réellement obtenus. \texttt{verify} contrôle les manifestes publics et
-les preuves numériques conservées. Les sources privées, résultats et
-manifestes historiques ne sont jamais modifiés. Les métadonnées
-anonymisées sont des dérivés identifiés.
-
-\href{R6_LICENSE_REVIEW.md}{License review / Revue des licences}. Inter
-/ Noto Sans / Arial; IBM Plex Mono / DejaVu Sans Mono.
+\begingroup\small Source de contenu : ce Markdown. Dérivés éditables : TeX et ODT ; PDF
+compilé inclus. Charte officielle C2Spectrum v1.1, fondation v1.0
+inchangée. Polices et replis : Inter → Noto Sans → Arial ; IBM Plex Mono
+→ DejaVu Sans Mono → Liberation Mono. Traçabilité et éditions
+précédentes : \textbf{evidence/r6\_guide\_commands/}.
+\par\endgroup
 
 \end{document}

@@ -1,3 +1,9 @@
+# User-guide command reference — 28 November 2026
+
+Complete FR/EN command and task workflows, installation prerequisites, nine Discovery steps, twelve Expert sections, voice background-job behavior, logs, exports, shutdown and Windows/WSL2 instructions with NOT_TESTED retained. Updated editable TeX/ODT and compiled guide PDFs; earlier editions retained in `evidence/r6_guide_commands/previous/`. Document-only build selection prevents incidental article rebuilding. No scientific engine, interface, historical result or isolation change.
+
+Guides FR/EN complétés : commandes copiables, installation, consultation immédiate, distinction entre écoute et calcul vocal, suivi des tâches, arrêt, journaux, exports et dépannage. Révision documentaire séparée de la qualification scientifique ; aucune campagne relancée.
+
 # R6 editorial closure — 27 November 2026
 
 Editorial derivative of public-candidate checkpoint `0efd31e`; no new scientific revision. Corrected author status in both appendices and the `./start_gui.sh voice` command; neutral scientific-edition title; improved float placement. French labels are supplied for all 32 article figures. The 31 translated R4 SVGs retain their geometry and embedded data; the French voice spectrogram uses retained decoded WAVs and matches all eight original numerical arrays. Literal TShark/HTTP/SMS excerpts remain unchanged. Editable TeX/ODT and compiled PDFs are included. Earlier archives, original figures, engine sources and scientific results remain intact. Licensing and publication still require owner decisions.

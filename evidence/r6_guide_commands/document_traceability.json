@@ -1,0 +1,58 @@
+{
+  "edition": "SAT-E1 R6 command guides, 2026-11-28",
+  "baseline_commit": "dd3b6fc5fc5e446c39942c71ce85d81faaceb0cd",
+  "author": "MELIK LEMARIEY",
+  "affiliation": null,
+  "resolved_brand_release": "v1.1-20261014",
+  "directive_sha256": "0700d0f794b52dd68f7d0bf21c9d87a8a6c1e7e2e8ed071e85c20760df383e2c",
+  "authority_sources_sha256": {
+    "07_Documentation_Standard/governance/AI_READ_FIRST.md": "0700d0f794b52dd68f7d0bf21c9d87a8a6c1e7e2e8ed071e85c20760df383e2c",
+    "07_Documentation_Standard/governance/BRAND_CONTRACT.json": "feb5cb052a5cdf7cfeec10f6b157db79ebd1243042901adfd09de1e6fb84d015",
+    "07_Documentation_Standard/latex/c2s-document.sty": "c51df1ae6c7c2ae0fcae65464c9ffad001593772d6d88315c13f86ae285f541a",
+    "01_Brand_Foundation/Colors/color-system.json": "83d2061f87b6d974b75f43a93c1edf38546ae94e3bdf0e3866c3097555c6c23c",
+    "01_Brand_Foundation/Logos/Logo-Usage-Guide.md": "f77ef2833b08f1d2f208278fdefb4b94d16b6eac132fdcbe4e9099e6729e38cf",
+    "07_Documentation_Standard/documents/FR/Guide_Charte_Documentaire_FR.tex": "b9246b3b629821a39e401187d4693738c3b7db9f554b3d0586de3190b79f31ca",
+    "07_Documentation_Standard/documents/FR/Modele_Document_FR.tex": "d5563075758a91cbbd1af0168d2ed9d63de28030bb8e53eb28db6507279f6d55",
+    "07_Documentation_Standard/documents/EN/Documentation_Brand_Guide_EN.tex": "d2f14ff252aa85bb49a617608207e3034a2a64fa03c7b36cab14105ddddc767c",
+    "07_Documentation_Standard/documents/EN/Document_Template_EN.tex": "80e120be3079c10568493c1e9b9e881110010ad89d132781e5834b2324042540"
+  },
+  "canonical_sources": [
+    "USER_GUIDE_FR.md",
+    "USER_GUIDE_EN.md"
+  ],
+  "editable_derivatives": [
+    "USER_GUIDE_FR.tex",
+    "USER_GUIDE_EN.tex",
+    "USER_GUIDE_FR.odt",
+    "USER_GUIDE_EN.odt"
+  ],
+  "actual_fonts": {
+    "text": "Inter",
+    "monospace": "DejaVu Sans Mono (IBM Plex Mono unavailable)"
+  },
+  "fallback_order": {
+    "text": [
+      "Inter",
+      "Noto Sans",
+      "Arial"
+    ],
+    "monospace": [
+      "IBM Plex Mono",
+      "DejaVu Sans Mono",
+      "Liberation Mono"
+    ]
+  },
+  "scope": "Documentation only; no scientific engine, GUI, experiments or isolation changes",
+  "runtime_sources_sha256": {
+    "start_gui.sh": "81ed1d5c669739cb78bb8ada9618aa73b86dfaaf408de9b52ff7d4f0feead3e4",
+    "Start-C2Spectrum.ps1": "8283fe8560518372efe6ec468095b56bfd7f8ef6b87403347ef70f858a06776e",
+    "src/sate1_gui/cli.py": "dbcd68d26f0aad8d2ce64ac87fca285f494c860dddcf608e7db83e2ed96205bc",
+    "src/sate1_gui/jobs.py": "7dd6027cf5773bee43fa1699c52926b088af44843ccb66298cba6348fcccef87",
+    "src/sate1_gui/app.py": "8c7414cd00c55cf1a69a5964f2634055268dc77ca1cd6e805c5ce2f8e52b84aa",
+    "src/sate1_gui/discovery.py": "3f556912f2c33cfc6d67b1e901913545a46e10bfb0a20638d6d815ff1fcbc838",
+    "tools/release/server.py": "ae3a436fe95c3042e5e2a89a4868eccefd8b8b46881a2cfcedbeaba9d55339ce",
+    "tools/release/setup.py": "4106feeda994ecd9e1cd567c1fc529f72a351ab7c8debeb00e10a6a78e989b1a"
+  },
+  "previous_editions": "previous/",
+  "distribution": "Private repository and owner workstation only; no public publication"
+}

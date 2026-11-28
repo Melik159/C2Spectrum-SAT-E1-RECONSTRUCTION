@@ -28,7 +28,7 @@ Ubuntu 22.04 x86-64 est la plateforme de référence. Consulter [l’installatio
 ./start_gui.sh
 ```
 
-Ouvrir http://localhost:8501. Le mode initial **Consultation** ne lance aucune simulation du modem. **Rejeu enregistré** suit les événements et fenêtres E1 sauvegardés ; **Simulation** lance explicitement un processus de calcul. Après installation, Internet n’est plus nécessaire. Les archives embarquent les paquets Python verrouillés et les sources décrites dans le guide ; l’utilisateur installe volontairement les prérequis du système.
+Ouvrir http://localhost:8501. Le mode initial **Découverte** propose neuf étapes guidées sans nouveau calcul du modem. Activez **Mode Expert** pour accéder à **Consultation**, **Rejeu enregistré** et **Simulation**. Le rejeu suit les événements et fenêtres E1 sauvegardés ; Simulation lance explicitement un processus de calcul. Après installation, Internet n’est plus nécessaire. Les archives embarquent les paquets Python verrouillés et les sources décrites dans le guide ; l’utilisateur installe volontairement les prérequis du système.
 
 Sous Windows, consulter [le guide WSL2](INSTALL_WINDOWS.md) et utiliser `Start-C2Spectrum.ps1`. Windows WSL2 reste **NOT_TESTED** : l’analyse syntaxique du script sous Linux ne qualifie pas Windows. L’exécution Windows native n’est pas implémentée.
 
@@ -58,6 +58,8 @@ Consulter les guides [FR](USER_GUIDE_FR.md) et [EN](USER_GUIDE_EN.md), la [matri
 ./start_gui.sh verify               # Empreintes de distribution et des preuves
 ./start_gui.sh stop                 # Arrêt du serveur en arrière-plan de cette copie
 ```
+
+**Pour écouter immédiatement :** Découverte, étape 8, ou Mode Expert → Consultation → Phonie. `voice` lance un nouveau calcul en arrière-plan et affiche un identifiant ; ce n’est pas une commande de lecture audio. Pour le suivre : Mode Expert → Simulation → Tâche locale. Le [guide complet des commandes (PDF)](USER_GUIDE_FR.pdf) explique aussi l’installation, l’arrêt, les journaux et les exports.
 
 Les nouveaux calculs sont enregistrés dans `.private/r6/state/jobs/`. Une défaillance d’isolation bloque le récepteur : ne pas désactiver Bubblewrap pour obtenir PASS. Une graine de canal ne reproduit pas l’aléa cryptographique d’une nouvelle session TLS ; le rejeu des E1 enregistrés préserve ses octets. Modules scientifiques, tableaux numériques, captures et audio sont distingués des dérivés dont les métadonnées ont été anonymisées.
 

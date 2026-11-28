@@ -1,0 +1,69 @@
+{
+  "scope": "Documentation smoke checks using existing isolated dependency environment; no installation or campaign rerun",
+  "receipts": [
+    {
+      "arguments": [
+        "start",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout": "usage: python -m sate1_gui.cli [-h] [--port PORT] [--no-browser]\n                               [--seconds SECONDS]\n                               {doctor,start,test,verify,voice,simulate}\n\npositional arguments:\n  {doctor,start,test,verify,voice,simulate}\n\noptions:\n  -h, --help            show this help message and exit\n  --port PORT\n  --no-browser\n  --seconds SECONDS\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "setup",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout": "usage: setup.py [-h] [--offline]\n\noptions:\n  -h, --help  show this help message and exit\n  --offline\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "background",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout": "usage: server.py [-h] [--port PORT] {background,stop}\n\npositional arguments:\n  {background,stop}\n\noptions:\n  -h, --help         show this help message and exit\n  --port PORT\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "doctor"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"platform\": \"Linux-7.0.0-34-generic-x86_64-with-glibc2.43\",\n  \"python\": \"3.14.4\",\n  \"python_executable\": \"<isolated Python 3.14.4>\",\n  \"scientific_checkpoint\": \"9b68a9e\",\n  \"imports\": {\n    \"streamlit\": \"OK\",\n    \"plotly\": \"OK\",\n    \"numpy\": \"OK\",\n    \"scipy\": \"OK\",\n    \"numba\": \"OK\",\n    \"reedsolo\": \"OK\",\n    \"scapy\": \"OK\",\n    \"cryptography\": \"OK\",\n    \"audioop\": \"OK\",\n    \"playwright\": \"OK\"\n  },\n  \"tools\": {\n    \"bwrap\": \"/usr/bin/bwrap\",\n    \"tshark\": \"/usr/bin/tshark\",\n    \"wireshark\": null,\n    \"ffmpeg\": \"/usr/bin/ffmpeg\"\n  },\n  \"receiver_isolation\": \"ISOLATION_PASS\",\n  \"git_required\": false,\n  \"listen\": \"127.0.0.1:8501\",\n  \"offline_after_setup\": true\n}",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "background",
+        "--port",
+        "8768"
+      ],
+      "returncode": 0,
+      "stdout": "http://127.0.0.1:8768\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "stop"
+      ],
+      "returncode": 0,
+      "stdout": "FR: Serveur arr\u00eat\u00e9. EN: Server stopped.\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "start",
+        "--no-browser",
+        "--port",
+        "8769"
+      ],
+      "health": "ok",
+      "shutdown": "SIGINT (Ctrl+C)",
+      "returncode": 0
+    }
+  ]
+}

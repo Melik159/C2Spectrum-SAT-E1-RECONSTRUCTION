@@ -28,7 +28,7 @@ Ubuntu 22.04 x86-64 is the reference platform. See [Linux installation](INSTALL_
 ./start_gui.sh
 ```
 
-Open http://localhost:8501. Default mode is **Results Explorer**: no modem simulation starts automatically. Use **Recorded Replay** for saved events and E1 windows; **Simulation** explicitly starts a separate worker. Internet is unnecessary after installation. The portable archives include pinned Python packages and source/build prerequisites described in the guide; operating-system packages are installed explicitly by the user.
+Open http://localhost:8501. Default mode is **Discovery**, a nine-step guided tour without new modem computation. Enable **Expert mode** for **Results Explorer**, **Recorded Replay** and **Simulation**. Replay follows saved events and E1 windows; Simulation explicitly starts a separate worker. Internet is unnecessary after installation. The portable archives include pinned Python packages and source/build prerequisites described in the guide; operating-system packages are installed explicitly by the user.
 
 Windows users use [Windows WSL2 instructions](INSTALL_WINDOWS.md) and `Start-C2Spectrum.ps1`. Windows WSL2 is **NOT_TESTED**; script parsing on Linux is not Windows qualification. Native Windows execution is not implemented.
 
@@ -58,6 +58,8 @@ See [English guide](USER_GUIDE_EN.md), [French guide](USER_GUIDE_FR.md), [platfo
 ./start_gui.sh verify               # Distribution and scientific-artifact hashes
 ./start_gui.sh stop                 # Stop this distribution's background server
 ```
+
+**To listen immediately:** Discovery step 8, or Expert mode → Results Explorer → Voice. `voice` starts a new background computation and prints an identifier; it is not an audio playback command. Monitor it in Expert mode → Simulation → Local job. The [complete command guide (PDF)](USER_GUIDE_EN.pdf) also covers installation, stopping, logs and exports.
 
 New runs go into `.private/r6/state/jobs/`. Receiver isolation fails closed: never disable Bubblewrap checks to make an experiment pass. New TLS sessions use cryptographic randomness, so the channel seed alone cannot reproduce fresh TLS bytes. Replay of recorded receiver E1 preserves those bytes. Original scientific modules, payload arrays, reconstructed captures and audio are tracked separately from anonymized metadata derivatives.
 
