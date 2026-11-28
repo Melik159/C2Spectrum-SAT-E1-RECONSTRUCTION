@@ -9,7 +9,7 @@ import streamlit as st
 from .common import ROOT,DATA,STATE,Translator,read_json,version,sha256
 from .data import catalog,experiment,records,arrays,e1_window,wav_data,stereo_wav,allowed_capture,classifier_matrix
 from .replay import Playback
-from . import plots,jobs
+from . import plots,jobs,discovery
 from .reports import execution_report
 SECTIONS=[('Vue générale','Overview'),('Satellite','Satellite'),('Signal IQ','IQ Signal'),('Codage canal','Channel Coding'),('Hellschreiber','Binary Stream'),('Multiplex E1','E1 Multiplexer'),('Phonie','Voice'),('Signalisation','SS7 Signaling'),('SMS','Short Messages'),('Internet','Internet Services'),('Résultats scientifiques','Scientific Results'),('Documentation','Documentation')]
 
@@ -80,6 +80,7 @@ def satellite(e,T,dark):
     source('results/link_budget.json',T,note=T('Modèle calculé, paramètres explicités dans l’article R4','Calculated model; parameters documented in the R4 article'))
 
 def iq_context(T):
+    st.caption(discovery.modulation_scope(T))
     st.info(T('Diagnostic conservé R4 : premier bloc AB de la campagne R3 de 10 s (46,875 ms à 8 Méch/s). Ce bloc de référence n’est pas un enregistrement de toutes les expériences du sélecteur.','Retained R4 diagnostic: first AB burst of the R3 10 s campaign (46.875 ms at 8 Msamples/s). This reference burst is not a recording of every experiment in the selector.'))
     source('results/r4/diagnostic_arrays.npz',T,True,T('IQ propre = émetteur/évaluateur ; IQ perturbé et symboles décodés = récepteur','Clean IQ = transmitter/evaluator; impaired IQ and decoded symbols = receiver'))
 
@@ -211,7 +212,8 @@ def internet(e,T,dark):
     captures(e,T,'ip');captures(e,T,'ppp')
 
 def science(e,T,dark):
-    choice=st.selectbox(T('Étude','Study'),['Monte-Carlo',T('Ablation FEC','FEC ablation'),'8PSK',T('Entrelacement','Interleaving'),T('Inter-couches','Cross-layer')])
+    classification=T('Classification BPSK / QPSK / 8PSK','BPSK / QPSK / 8PSK classification')
+    choice=st.selectbox(T('Étude','Study'),['Monte-Carlo',T('Ablation FEC','FEC ablation'),classification,T('Entrelacement','Interleaving'),T('Inter-couches','Cross-layer')])
     if choice=='Monte-Carlo':
         p=ROOT/'results/r3/monte_carlo_replay.csv';df=pd.read_csv(p);metric=st.selectbox(T('Métrique','Metric'),['BER','SER','EVM']);group=df.groupby('esn0_db').mean(numeric_only=True);x=group.index.values
         keys=[('pre_fec_ber',T('Avant FEC','Before FEC')),('post_inner_ber',T('Après Viterbi','After Viterbi')),('post_outer_ber',T('Après RS','After RS'))] if metric=='BER' else [('ser','SER')] if metric=='SER' else [('evm_rms','EVM')]
@@ -225,8 +227,10 @@ def science(e,T,dark):
         metric=st.selectbox(T('Service','Service'),['E1','IP','TLS']);prefix={'E1':'e1_exact_frames_fraction','IP':'ip_exact_fraction','TLS':'tls_exact_fraction'}[metric]
         chart(plots.line(T,[(label,[0,4,8],z[prefix+'_'+k]) for k,label in labels.items()],T('Eb/N0 information (dB)','Information Eb/N0 (dB)'),T('Fraction exacte','Exact fraction'),dark=dark),'ablation',T)
         st.warning(T('Ablation au domaine symbole : conditions énergétiques équivalentes, sans synchronisation IQ. L’intégrité TLS désigne les octets du transport chiffré.','Symbol-domain ablation: equivalent energy conditions, without IQ synchronization. TLS integrity refers to encrypted transport bytes.'))
-    elif choice=='8PSK':
+    elif choice==classification:
+        st.info(discovery.modulation_scope(T))
         labels,matrix=classifier_matrix();display=[T('Indéterminé','Unknown') if label=='UNKNOWN' else label for label in labels];f=plots.heat(T,matrix,T('Classe estimée','Estimated class'),T('Classe réelle (évaluateur)','True class (evaluator)'),dark=dark,x=display,y=display,zlabel=T('Essais','Trials'));chart(f,'confusion',T)
+        st.write(T('Corpus de classification indépendant : 8 cas 8PSK, dont 1 reconnu et 7 indéterminés. Le score 33/40 porte sur toutes les classes réunies.','Separate classification corpus: 8 8PSK cases, 1 recognized and 7 undetermined. The 33/40 score covers all classes combined.'))
         st.write(T('Sept échecs 8PSK conservés : 33/40 avec le classificateur figé. L’analyse post hoc atteint 38/40 mais ne constitue pas une validation indépendante ni une correction déployée.','Seven retained 8PSK failures: 33/40 with the frozen classifier. Post hoc analysis reaches 38/40 but is neither independent validation nor a deployed fix.'))
     elif choice==T('Entrelacement','Interleaving'):
         z=arrays('figures/r4/interleaver.npz');keys=[k for k in z if k!='bytes'];chart(plots.line(T,[(T('Sans entrelacement','Without interleaving') if i==0 else T('Avec entrelacement','With interleaving'),z['bytes'],z[k]) for i,k in enumerate(keys)],T('Rafale (octets)','Burst (bytes)'),T('Blocs RS non corrigibles','Uncorrectable RS blocks'),dark=dark),'interleave',T)
@@ -332,14 +336,22 @@ def main():
         if logo.exists():st.image(str(logo),width=205)
         else:st.text('C2Spectrum')
         st.caption('SAT-E1-RECONSTRUCTION · R6')
-        mode=st.radio(T('Mode','Mode'),[T('Consultation','Results Explorer'),T('Rejeu enregistré','Recorded Replay'),T('Simulation','Simulation')],key='mode')
-        e=experiment(st.selectbox(T('Expérience historique','Historical experiment'),[v['id'] for v in catalog()],format_func=lambda k:experiment(k)['label'],key='experiment'))
-        section=st.radio(T('Navigation','Navigation'),list(range(12)),format_func=lambda i:f'{i+1:02d} · '+T(*SECTIONS[i]),key='navigation')
+        expert=st.toggle(T('Mode Expert','Expert mode'),key='expert_mode')
+        st.caption(T('Expert : mesures, rejeu et simulations.','Expert: measurements, replay and simulations.') if expert else T('Découverte : parcours guidé des résultats enregistrés.','Discovery: a guided tour of recorded results.'))
+        if expert:
+            discovery.state().playing=False
+            mode=st.radio(T('Mode','Mode'),[T('Consultation','Results Explorer'),T('Rejeu enregistré','Recorded Replay'),T('Simulation','Simulation')],key='mode')
+            e=experiment(st.selectbox(T('Expérience historique','Historical experiment'),[v['id'] for v in catalog()],format_func=lambda k:experiment(k)['label'],key='experiment'))
+            section=st.radio(T('Navigation','Navigation'),list(range(12)),format_func=lambda i:f'{i+1:02d} · '+T(*SECTIONS[i]),key='navigation')
         st.caption(T('Local · hors ligne · synthétique uniquement','Local · offline · synthetic only'))
     bg='#080C0D' if dark else '#FFFFFF';panel='#1E2124' if dark else '#E8E8E5';fg='#E8E8E5' if dark else '#080C0D'
     st.markdown(f'''<style>:root{{--primary-color:#D01F26;--background-color:{bg};--secondary-background-color:{panel};--text-color:{fg};color-scheme:{'dark' if dark else 'light'};}} .stApp, [data-testid="stHeader"]{{background:{bg};color:{fg};}}[data-testid="stSidebar"]{{background:{panel};color:{fg};}} h1,h2,h3,p,label,[data-testid="stMetricValue"],[data-testid="stMetricLabel"]{{color:{fg};font-family:Inter,"Noto Sans",Arial,sans-serif;}}h1{{font-size:2.1rem!important;letter-spacing:-.04em;}}[data-testid="stMetric"]{{border-left:3px solid #D01F26;padding-left:16px;}} .stButton button,.stDownloadButton button{{background:{panel};color:{fg};border:1px solid #858B8F;}} code{{font-family:"IBM Plex Mono","DejaVu Sans Mono",monospace;}} a{{color:#D01F26;}} [data-testid="stSidebar"] [role="radiogroup"]{{gap:.35rem;}}[data-testid="stMainBlockContainer"]{{max-width:1600px;padding-top:2rem;}} footer{{display:none;}}</style>''',unsafe_allow_html=True)
     st.markdown(f'''<style>[data-testid="stMainBlockContainer"]{{padding-top:4.5rem;}} [data-testid="stAlertContainer"]{{background:{panel}!important;color:{fg}!important;border-left:3px solid #D01F26;}} [data-testid="stAlertContainer"] svg{{color:#858B8F!important;}} [data-baseweb="select"]>div, [data-testid="stNumberInput"] input{{background:{panel}!important;color:{fg}!important;}} [data-testid="stCode"]{{background:{panel}!important;}} [data-testid="stCode"] code{{color:{fg}!important;}} </style>''',unsafe_allow_html=True)
     st.caption(T('C2SPECTRUM / LABORATOIRE DE TÉLÉCOMMUNICATIONS SATELLITAIRES','C2SPECTRUM / SATELLITE COMMUNICATIONS LABORATORY'))
+    if not expert:
+        discovery.render(T,dark)
+        st.caption(T('Laboratoire synthétique · Profil B expérimental · Qualification scientifique historique PARTIAL','Synthetic laboratory · Experimental profile B · Historical scientific qualification PARTIAL'))
+        return
     st.title(f'{section+1:02d} · '+T(*SECTIONS[section]))
     st.caption(e['label']+' · '+T('Données synthétiques enregistrées','Recorded synthetic data')+' · '+T('Moteur','Engine')+' '+e['revision'][:7])
     if e['id']=='voice_38':st.warning(T('Campagne vocale : six segments et six acquisitions par sens ; ce n’est pas une réception continue de 38 s.','Voice campaign: six segments and six acquisitions per direction; this is not a continuous 38 s reception.'))

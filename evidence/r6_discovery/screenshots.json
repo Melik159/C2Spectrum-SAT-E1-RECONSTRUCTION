@@ -1,0 +1,133 @@
+{
+  "actual_browser_captures": [
+    {
+      "file": "gui/screenshots/discovery/EN_01.png",
+      "sha256": "35be66ca7d919b592ce8eafb77c9888569bd367392c39c3c7086527099b59a65",
+      "language": "EN",
+      "step": 1,
+      "theme": "light"
+    },
+    {
+      "file": "gui/screenshots/discovery/EN_02.png",
+      "sha256": "67c8079b2c75ba3229e68bc243531a914ce9827fe66feb8c8c1916deb5de9da4",
+      "language": "EN",
+      "step": 2,
+      "theme": "light"
+    },
+    {
+      "file": "gui/screenshots/discovery/EN_03.png",
+      "sha256": "e47c207fb829d5df812172a7e8d4353f53614a48c581b5774ba30d07fe4d8e6a",
+      "language": "EN",
+      "step": 3,
+      "theme": "light"
+    },
+    {
+      "file": "gui/screenshots/discovery/EN_04.png",
+      "sha256": "49593df00631864b6cb52cb11a3548d6e0b2ad4387033931d09ab533213d50fb",
+      "language": "EN",
+      "step": 4,
+      "theme": "light"
+    },
+    {
+      "file": "gui/screenshots/discovery/EN_05.png",
+      "sha256": "3958f3f9216f12681bc5fedbd5c90575a9c22cd8f5660d1e90a797ad5094c45a",
+      "language": "EN",
+      "step": 5,
+      "theme": "light"
+    },
+    {
+      "file": "gui/screenshots/discovery/EN_06.png",
+      "sha256": "b65226d5512cf2ab99072139b322b0588722e4667100005b70464bf8a1680723",
+      "language": "EN",
+      "step": 6,
+      "theme": "light"
+    },
+    {
+      "file": "gui/screenshots/discovery/EN_07.png",
+      "sha256": "9db24a4fcfd0a8a1533b7b04b036b9c700b013ce712dbbeefc1c764d63a5c640",
+      "language": "EN",
+      "step": 7,
+      "theme": "light"
+    },
+    {
+      "file": "gui/screenshots/discovery/EN_08.png",
+      "sha256": "b4bc87a7337460d447d125ae22961426d8f172da9f1faedea2c72bf578b9f288",
+      "language": "EN",
+      "step": 8,
+      "theme": "light"
+    },
+    {
+      "file": "gui/screenshots/discovery/EN_09.png",
+      "sha256": "0b111f90e06701c5dc017263fe8d0ced272bef74dd13c5c86077dbcd26a5f369",
+      "language": "EN",
+      "step": 9,
+      "theme": "light"
+    },
+    {
+      "file": "gui/screenshots/discovery/FR_01.png",
+      "sha256": "57913df10fdd8601529e5366180badd94e45a6b4f125e676ee6a8ec905f44038",
+      "language": "FR",
+      "step": 1,
+      "theme": "dark"
+    },
+    {
+      "file": "gui/screenshots/discovery/FR_02.png",
+      "sha256": "b3b5b83ac8d39730438ebe6cce929747dd0e530e9d809ec024d23501d69077be",
+      "language": "FR",
+      "step": 2,
+      "theme": "dark"
+    },
+    {
+      "file": "gui/screenshots/discovery/FR_03.png",
+      "sha256": "0157bf3973ca7ebfc475c750b7e52a03b9dd62535a43ae21e8b2c731830e4c50",
+      "language": "FR",
+      "step": 3,
+      "theme": "dark"
+    },
+    {
+      "file": "gui/screenshots/discovery/FR_04.png",
+      "sha256": "4d2c0399850b4db06e7deef3d07730e80b0c684e72b7b2b229772a9572ea285a",
+      "language": "FR",
+      "step": 4,
+      "theme": "dark"
+    },
+    {
+      "file": "gui/screenshots/discovery/FR_05.png",
+      "sha256": "c92805e19920e85c75921065f42fa3a2a8cfa9b9313afeb2b9f11f0aa6a59f6c",
+      "language": "FR",
+      "step": 5,
+      "theme": "dark"
+    },
+    {
+      "file": "gui/screenshots/discovery/FR_06.png",
+      "sha256": "889d8647b7d5e3a623bcf8bc0565ed6399b38ca26e0a9cce081f256783ca91fa",
+      "language": "FR",
+      "step": 6,
+      "theme": "dark"
+    },
+    {
+      "file": "gui/screenshots/discovery/FR_07.png",
+      "sha256": "686ce9c6de7b4ed022a1299ca800efffc4960e07921b9978ca5d37c32ad4713f",
+      "language": "FR",
+      "step": 7,
+      "theme": "dark"
+    },
+    {
+      "file": "gui/screenshots/discovery/FR_08.png",
+      "sha256": "931391e194a304eee776be1a9d2bc5108195410d4420c35bebbb46e77f7f5992",
+      "language": "FR",
+      "step": 8,
+      "theme": "dark"
+    },
+    {
+      "file": "gui/screenshots/discovery/FR_09.png",
+      "sha256": "537c1de0157abf1cfb69a0778c1721479165267137cd6984c11440dc79f146b4",
+      "language": "FR",
+      "step": 9,
+      "theme": "dark"
+    }
+  ],
+  "visual_review": "All 18 final captures inspected as contact sheets; full-resolution IQ and service panels additionally inspected. No synthetic screenshot generation.",
+  "plot_readiness": "Await Plotly data/layout and two animation frames before capture; assert SMS text contrast in both themes.",
+  "metadata": "PNG captures contain no personal path overlays."
+}

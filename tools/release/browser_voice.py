@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 R=Path(__file__).resolve().parents[2];out=R/'.private/r6/browser';out.mkdir(parents=True,exist_ok=True)
 URL=os.getenv('R6_GUI_URL','http://127.0.0.1:8501');checks=[]
 with sync_playwright() as p:
- b=p.chromium.launch(headless=True,chromium_sandbox=True);page=b.new_page(viewport={'width':1600,'height':1100});page.goto(URL);page.get_by_role('heading',name='01 · Vue générale',exact=True).wait_for(timeout=45000)
+ b=p.chromium.launch(headless=True,chromium_sandbox=True);page=b.new_page(viewport={'width':1600,'height':1100});page.goto(URL);page.get_by_test_id('stSidebar').get_by_text('Mode Expert',exact=True).click();page.get_by_role('heading',name='01 · Vue générale',exact=True).wait_for(timeout=45000)
  page.get_by_test_id('stSidebar').get_by_role('radiogroup').nth(2).locator('label').nth(6).click();time.sleep(1)
  for dialog in json.loads((R/'artifacts/r3_voice_extension/dialogues_timing.json').read_text()):
   page.get_by_role('combobox',name='Langue de la conversation',exact=True).click();page.get_by_role('option',name=dialog['language'],exact=True).click();time.sleep(2)

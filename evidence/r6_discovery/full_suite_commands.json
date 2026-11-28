@@ -1,0 +1,17 @@
+[
+  {
+    "command": "discovery-browser",
+    "returncode": 0,
+    "seconds": 88.075
+  },
+  {
+    "command": "expert-browser",
+    "returncode": 0,
+    "seconds": 82.58
+  },
+  {
+    "command": "tests",
+    "returncode": 0,
+    "seconds": 67.887
+  }
+]

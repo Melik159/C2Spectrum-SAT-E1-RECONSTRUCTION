@@ -1,0 +1,46 @@
+{
+  "GUI_DISCOVERY_QUALIFICATION": "PASS",
+  "SCIENTIFIC_QUALIFICATION": "PARTIAL (unchanged historical verdict)",
+  "WINDOWS_WSL2_QUALIFICATION": "NOT_TESTED (unchanged)",
+  "platform": "Ubuntu 22.04.5 x86-64",
+  "python": "3.14.4",
+  "full_suite": {
+    "passed": 141,
+    "failed": 0,
+    "skipped": 0,
+    "stage": "Full regression before the final SMS text-rendering adjustment"
+  },
+  "final_targeted_tests": {
+    "passed": 7,
+    "failed": 0,
+    "stage": "After the final SMS text-rendering adjustment"
+  },
+  "discovery_navigation": 36,
+  "expert_navigation": 48,
+  "discovery_audio_checks": 12,
+  "expert_audio_checks": 4,
+  "autoplay_advance_pause_expert_stop": "PASS",
+  "new_scientific_simulation_started_by_discovery": false,
+  "screenshots": 18,
+  "no_external_browser_requests": true,
+  "modulation_scope": {
+    "service_chain": "QPSK",
+    "classification": "Independent finite-catalogue BPSK/QPSK/8PSK/UNKNOWN study",
+    "frozen_8psk_cases": 8,
+    "recognized_8psk": 1,
+    "undetermined_8psk": 7,
+    "all_class_accuracy_count": "33/40"
+  },
+  "corpora": [
+    "R3 multiservice 10 s; retained first AB IQ burst",
+    "Separate voice campaign 38 s, six acquisitions per direction; individual dialogue duration displayed"
+  ],
+  "privacy": "Personal paths replaced and JUnit hostnames generalized in receipts. Scientific data, verdicts and failure counts are unchanged.",
+  "reproduce": [
+    "./start_gui.sh setup",
+    "./start_gui.sh test",
+    "./start_gui.sh start --no-browser --port 8503",
+    "DISCOVERY_URL=http://127.0.0.1:8503 .venv-gui/bin/python tools/release/browser_discovery.py"
+  ],
+  "browser_requirement": "Pinned Playwright Chromium plus system prerequisites; keep chromium_sandbox=True."
+}

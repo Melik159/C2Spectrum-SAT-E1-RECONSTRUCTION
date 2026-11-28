@@ -1,0 +1,35 @@
+{
+  "checks": [
+    {
+      "stage": "Local browser preparation",
+      "platform": "Ubuntu 26.04.1",
+      "result": "NOT_RUN",
+      "reason": "Chromium sandboxing failed: No usable sandbox.",
+      "resolution": "Use the Ubuntu 22.04 qualification host; chromium_sandbox remains true. No security setting changed."
+    },
+    {
+      "stage": "First browser tour",
+      "result": "FAIL",
+      "reason": "Automation looked for a checkbox role for the Expert toggle after visiting all nine French steps; selector timed out.",
+      "resolution": "Use the visible Expert label; application navigation was separately verified by AppTest."
+    },
+    {
+      "stage": "Visual inspection of first RS view",
+      "result": "CORRECTED",
+      "reason": "Plotly automatic range on an all-zero binary matrix displayed negative fractions.",
+      "resolution": "Fix binary map colour scales to 0 and 1. No recorded values changed."
+    },
+    {
+      "stage": "Local test server preparation",
+      "result": "FAIL",
+      "reason": "Harness used a relative argv[0], leaving sys.executable empty.",
+      "resolution": "Restart harness with its absolute interpreter path; no launcher change."
+    },
+    {
+      "stage": "First capture inspection",
+      "result": "CORRECTED",
+      "reason": "Initial French IQ screenshot preceded first Plotly rendering; SMS text used a low-contrast native text widget in light mode.",
+      "resolution": "Wait for Plotly readiness, render SMS as normal body text, then repeat 36 browser combinations and 7 targeted tests. Historical results unchanged."
+    }
+  ]
+}

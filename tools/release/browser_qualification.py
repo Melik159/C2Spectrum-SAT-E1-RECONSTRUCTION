@@ -10,7 +10,7 @@ with sync_playwright() as p:
  def route(r):
   if r.request.url.startswith((URL,URL.replace('http:','ws:'),'data:','blob:','about:')):r.continue_()
   else:external.append(r.request.url);r.abort()
- page.route('**/*',route);page.goto(URL);page.get_by_role('heading',name='01 · Vue générale',exact=True).wait_for(timeout=45000)
+ page.route('**/*',route);page.goto(URL);page.get_by_test_id('stSidebar').get_by_text('Mode Expert',exact=True).click();page.get_by_role('heading',name='01 · Vue générale',exact=True).wait_for(timeout=45000)
  for lang in ('FR','EN'):
   if lang=='EN':page.get_by_test_id('stSidebar').get_by_role('combobox').first.click();page.get_by_role('option',name='EN',exact=True).click();time.sleep(.7)
   for theme in (0,1):

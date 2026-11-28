@@ -1,0 +1,20 @@
+{
+  "base_checkpoint": "abc41d3140ba2edf1d8692a1cba5b72448a34789",
+  "brand_release": "v1.1-20261014",
+  "directive_sha256": "0700d0f794b52dd68f7d0bf21c9d87a8a6c1e7e2e8ed071e85c20760df383e2c",
+  "scope_fr": "Parcours pédagogique et libellés de l’interface ; consultation des données existantes uniquement. Moteur, isolation et résultats historiques inchangés.",
+  "scope_en": "Educational tour and interface labels; reads existing data only. Engine, isolation and historical results unchanged.",
+  "font_stack": {
+    "body": [
+      "Inter",
+      "Noto Sans",
+      "Arial"
+    ],
+    "mono": [
+      "IBM Plex Mono",
+      "DejaVu Sans Mono"
+    ]
+  },
+  "document_outputs": "Application UI and machine-readable acceptance receipts; existing publications unchanged",
+  "novel_scientific_campaigns": false
+}

@@ -1,0 +1,322 @@
+{
+  "verdict": "PASS",
+  "navigation": [
+    {
+      "language": "FR",
+      "theme": "dark",
+      "step": 1,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "dark",
+      "step": 2,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "dark",
+      "step": 3,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "dark",
+      "step": 4,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "dark",
+      "step": 5,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "dark",
+      "step": 6,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "dark",
+      "step": 7,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "dark",
+      "step": 8,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "dark",
+      "step": 9,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "step": 1,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "step": 2,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "step": 3,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "step": 4,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "step": 5,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "step": 6,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "step": 7,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "step": 8,
+      "exceptions": []
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "step": 9,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "step": 1,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "step": 2,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "step": 3,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "step": 4,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "step": 5,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "step": 6,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "step": 7,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "step": 8,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "step": 9,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "step": 1,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "step": 2,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "step": 3,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "step": 4,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "step": 5,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "step": 6,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "step": 7,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "step": 8,
+      "exceptions": []
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "step": 9,
+      "exceptions": []
+    }
+  ],
+  "audio": [
+    {
+      "language": "FR",
+      "theme": "dark",
+      "player": 0,
+      "time": 0.109942,
+      "paused": false,
+      "error": null
+    },
+    {
+      "language": "FR",
+      "theme": "dark",
+      "player": 1,
+      "time": 0.119081,
+      "paused": false,
+      "error": null
+    },
+    {
+      "language": "FR",
+      "theme": "dark",
+      "player": 2,
+      "time": 0.131684,
+      "paused": false,
+      "error": null
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "player": 0,
+      "time": 0.121231,
+      "paused": false,
+      "error": null
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "player": 1,
+      "time": 0.152488,
+      "paused": false,
+      "error": null
+    },
+    {
+      "language": "FR",
+      "theme": "light",
+      "player": 2,
+      "time": 0.069807,
+      "paused": false,
+      "error": null
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "player": 0,
+      "time": 0.144438,
+      "paused": false,
+      "error": null
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "player": 1,
+      "time": 0.152343,
+      "paused": false,
+      "error": null
+    },
+    {
+      "language": "EN",
+      "theme": "dark",
+      "player": 2,
+      "time": 0.064841,
+      "paused": false,
+      "error": null
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "player": 0,
+      "time": 0.129237,
+      "paused": false,
+      "error": null
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "player": 1,
+      "time": 0.140033,
+      "paused": false,
+      "error": null
+    },
+    {
+      "language": "EN",
+      "theme": "light",
+      "player": 2,
+      "time": 0.028683,
+      "paused": false,
+      "error": null
+    }
+  ],
+  "autoplay_advance_pause_and_expert_stop": "PASS",
+  "page_errors": [],
+  "external_requests": []
+}

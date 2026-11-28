@@ -1,0 +1,12 @@
+[
+  {
+    "command": "discovery-browser",
+    "returncode": 0,
+    "seconds": 86.742
+  },
+  {
+    "command": "discovery-tests",
+    "returncode": 0,
+    "seconds": 5.28
+  }
+]

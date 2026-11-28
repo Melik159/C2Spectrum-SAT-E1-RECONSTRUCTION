@@ -1,0 +1,14 @@
+{
+  "previous_payload_checked": 917,
+  "preserved": 914,
+  "modified_application_or_test_members": [
+    "src/sate1_gui/app.py",
+    "tools/release/browser_qualification.py",
+    "tools/release/browser_voice.py"
+  ],
+  "science_hashes_verified": 406,
+  "installer_and_dependency_lock_unchanged": true,
+  "engine_and_isolation_unchanged": true,
+  "all_historical_result_files_unchanged": true,
+  "release_allowlist_and_current_manifest": "Updated separately; previous versions retained here"
+}

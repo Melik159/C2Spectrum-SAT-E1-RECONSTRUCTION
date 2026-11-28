@@ -1,0 +1,8 @@
+{
+  "src/sate1_gui/app.py": "a0070d351ca466414dd47e7fa0117c0db70193cc35c24578dd8e51722d2971ef",
+  "src/sate1_gui/discovery.py": "3474aa77c85954fec769322b8fa4a7e65acb59987b47d3dce9d259557aaa9a8a",
+  "tools/release/browser_discovery.py": "36dc169dbc3aaa6f863e6151df258497c0713487b6f9a749241fdb447c290921",
+  "tools/release/browser_qualification.py": "0466bb32103bb7e7aeac04a58761c20c5b1d170f7e122c40d3af1342287182df",
+  "tools/release/browser_voice.py": "3ba7f5b3e2ac379f054254a3584253826a493d4b0ded472be45ab6fec93244dc",
+  "tests_gui/test_discovery.py": "6e42f5af123f9704ffb2f268bea43b71bdd0ce84af0540352db582df8e4692f2"
+}
