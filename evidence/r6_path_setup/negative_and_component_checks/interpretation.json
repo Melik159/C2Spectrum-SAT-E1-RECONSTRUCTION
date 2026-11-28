@@ -1,0 +1,32 @@
+{
+  "original_checkpoint": "3ddddeb",
+  "original_cmake_targets": {
+    "speak-ng": {
+      "returncode": 2,
+      "observed_error": "/bin/sh: 1: Syntax error: \"(\" unexpected"
+    },
+    "data": {
+      "returncode": 2,
+      "observed_error": "/bin/sh: 1: Syntax error: \"(\" unexpected"
+    }
+  },
+  "first_attempt_code": "cfd1778",
+  "first_attempt_disposition": "Retained negative results. Spaces and parentheses failed at phoneme compilation because the upstream 160-byte path buffer was too small. Accents attempt intentionally stopped; the fourth case was not reached.",
+  "corrected_code": "91f0630",
+  "corrective_action": "Upstream-supported N_PATH_HOME=4096 compile definition, preserving upstream synthesis C/C++ source. Four fresh full installs qualified separately.",
+  "privacy": "Personal home and qualification prefixes replaced; data values, exit codes and error messages otherwise retained.",
+  "first_attempt_status": {
+    "spaces": "FAIL (setup exit 1)",
+    "parentheses": "FAIL (setup exit 1)",
+    "accents": "INTERRUPTED by qualification operator after identifying the shared defect",
+    "github_repeated": "NOT_RUN in first attempt"
+  },
+  "upstream_path_limit": {
+    "source_archive_sha256": "bb4338102ff3b49a81423da8a1a158b420124b055b60fa76cfb4b18677130a23",
+    "header": "src/libespeak-ng/speech.h",
+    "posix_default_bytes": 160,
+    "override_supported_by_upstream": "#ifndef N_PATH_HOME",
+    "observed_truncation_site": "src/libespeak-ng/compiledata.c LoadSpect: filename[sizeof(path_home)+20]",
+    "selected_compile_capacity_bytes": 4096
+  }
+}

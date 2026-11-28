@@ -1,0 +1,12 @@
+{
+  "tested_commit": "91f0630a7f7d25e9cf76be4f18ff069cd79470e2",
+  "files": {
+    "tools/release/setup.py": "4106feeda994ecd9e1cd567c1fc529f72a351ab7c8debeb00e10a6a78e989b1a",
+    "tools/release/qualify_setup_paths.py": "06566c03a9fef4a35faab19d04f39d1a58452a53dd5857f58c80bd80f1c90770",
+    "tests_gui/test_setup_paths.py": "cfecf026b0911e40b04ec581e4cf9dd6996237d8403e8be4751360d938493bac",
+    "gui/requirements-hashed.lock": "7a45f9a1f8e98105ea9b8756eae46689dec0b812ea238afffba05fb446cd352b",
+    "start_gui.sh": "81ed1d5c669739cb78bb8ada9618aa73b86dfaaf408de9b52ff7d4f0feead3e4",
+    "src/sate1_gui/isolation.py": "44a3e250496b017b3ac5d2ed30656a71fe3565c648f2ce895ffd4fc478e47470",
+    "tools/isolate.py": "26a3fc40b5bb4ebd45969b2cee959d49b155c1c6ca03c319ec0d1038a25b6e39"
+  }
+}

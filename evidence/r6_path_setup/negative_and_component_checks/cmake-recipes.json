@@ -1,0 +1,38 @@
+{
+  "before": [
+    {
+      "target_file": "src/CMakeFiles/speak-ng.dir/build.make",
+      "command": "cd \"<QUALIFICATION_ROOT>/negative (1)/build/src\" && /usr/bin/cmake -E create_symlink espeak-ng <QUALIFICATION_ROOT>/negative\\ (1)/build/src/speak-ng"
+    },
+    {
+      "target_file": "src/CMakeFiles/speak-ng.dir/build.make",
+      "command": "cd \"<QUALIFICATION_ROOT>/negative (1)/build/src\" && /usr/bin/cmake -E create_symlink espeak-ng <QUALIFICATION_ROOT>/negative\\ (1)/build/src/espeak"
+    },
+    {
+      "target_file": "src/CMakeFiles/speak-ng.dir/build.make",
+      "command": "cd \"<QUALIFICATION_ROOT>/negative (1)/build/src\" && /usr/bin/cmake -E create_symlink espeak-ng <QUALIFICATION_ROOT>/negative\\ (1)/build/src/speak"
+    },
+    {
+      "target_file": "CMakeFiles/data.dir/build.make",
+      "command": "cd \"<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/phsource\" && /usr/bin/cmake -E env ESPEAK_DATA_PATH=<QUALIFICATION_ROOT>/negative\\ (1)/build <QUALIFICATION_ROOT>/negative\\ (1)/build/src/espeak-ng --compile-intonations"
+    }
+  ],
+  "after": [
+    {
+      "target_file": "src/CMakeFiles/speak-ng.dir/build.make",
+      "command": "cd \"<QUALIFICATION_ROOT>/positive é (1)/.private/r6/espeak-build/src\" && /usr/bin/cmake -E create_symlink espeak-ng \"<QUALIFICATION_ROOT>/positive é (1)/.private/r6/espeak-build/src/speak-ng\""
+    },
+    {
+      "target_file": "src/CMakeFiles/speak-ng.dir/build.make",
+      "command": "cd \"<QUALIFICATION_ROOT>/positive é (1)/.private/r6/espeak-build/src\" && /usr/bin/cmake -E create_symlink espeak-ng \"<QUALIFICATION_ROOT>/positive é (1)/.private/r6/espeak-build/src/espeak\""
+    },
+    {
+      "target_file": "src/CMakeFiles/speak-ng.dir/build.make",
+      "command": "cd \"<QUALIFICATION_ROOT>/positive é (1)/.private/r6/espeak-build/src\" && /usr/bin/cmake -E create_symlink espeak-ng \"<QUALIFICATION_ROOT>/positive é (1)/.private/r6/espeak-build/src/speak\""
+    },
+    {
+      "target_file": "CMakeFiles/data.dir/build.make",
+      "command": "cd \"<QUALIFICATION_ROOT>/positive é (1)/.private/r6/espeak-source/espeak-ng-1.52.0/phsource\" && /usr/bin/cmake -E env \"ESPEAK_DATA_PATH=<QUALIFICATION_ROOT>/positive é (1)/.private/r6/espeak-build\" \"<QUALIFICATION_ROOT>/positive é (1)/.private/r6/espeak-build/src/espeak-ng\" --compile-intonations"
+    }
+  ]
+}

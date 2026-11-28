@@ -1,0 +1,7 @@
+FR: Téléchargement de python-3.14.4.tar.gz, tentative 1/2 : https://releases.astral.sh/github/python-build-standalone/releases/download/20260414/cpython-3.14.4%2B20260414-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz
+EN: Downloading python-3.14.4.tar.gz, attempt 1/2: https://releases.astral.sh/github/python-build-standalone/releases/download/20260414/cpython-3.14.4%2B20260414-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz
+FR: SHA-256 vérifié : python-3.14.4.tar.gz.
+EN: SHA-256 verified: python-3.14.4.tar.gz.
+Collecting altair==6.3.0 (from -r <QUALIFICATION_ROOT>/clean-matrix/snapshots/Télécom-éàç/étude-E1/gui/requirements-hashed.lock (line 3))
+  Downloading altair-6.3.0-py3-none-any.whl (797 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 797.2/797.2 kB 42.6 MB/s  0:00:00

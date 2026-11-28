@@ -1,0 +1,15 @@
+{
+  "scope": "Project payload and recursively decoded metadata; vendor distributions inventoried separately, not rewritten",
+  "verdict": "PASS",
+  "inspections": 44,
+  "layers": {
+    "file": 44
+  },
+  "findings": [],
+  "inspection_failures": [],
+  "limitations": [
+    "Pattern and metadata inspection is not a proof against every possible covert encoding.",
+    "Synthetic protocol/application identifiers and public certificate handshakes are intentionally retained."
+  ],
+  "audited_root": "evidence/r6_path_setup"
+}

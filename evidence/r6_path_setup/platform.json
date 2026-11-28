@@ -1,0 +1,14 @@
+{
+  "os_release": "PRETTY_NAME=\"Ubuntu 22.04.5 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"22.04\"\nVERSION=\"22.04.5 LTS (Jammy Jellyfish)\"\nVERSION_CODENAME=jammy\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=jammy\n",
+  "architecture": "x86_64",
+  "system_prerequisites": [
+    "bubblewrap 0.6.1-1ubuntu0.3",
+    "cmake 3.22.1-1ubuntu1.22.04.2",
+    "ffmpeg 7:4.4.2-0ubuntu0.22.04.1",
+    "g++ 4:11.2.0-1ubuntu1",
+    "make 4.3-4.1build1",
+    "pkg-config 0.29.2-1ubuntu3",
+    "tshark 3.6.2-2"
+  ],
+  "system_packages_installed_by_qualification": false
+}

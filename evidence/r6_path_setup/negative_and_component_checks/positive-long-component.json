@@ -1,0 +1,9 @@
+{
+  "verdict": "PASS",
+  "build_revision": 3,
+  "source": "verified archive retained from failed first clean attempt",
+  "compile_override": "N_PATH_HOME=4096",
+  "elapsed_seconds": 11.178,
+  "fr_en_synthesis": "PASS",
+  "installed_files": 374
+}

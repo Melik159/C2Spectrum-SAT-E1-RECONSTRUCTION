@@ -1,0 +1,8 @@
+{
+  "verdict": "PASS",
+  "injected_fault": "missing fr_dict with executable and old completion receipt still present",
+  "detected": true,
+  "restored_sha256": "e399ab924c4d10beef1fc310b30ea56e4ddfd8b4b64b8ed978e9c65394d49b2d",
+  "elapsed_seconds": 5.142,
+  "fr_en_synthesis": "PASS"
+}

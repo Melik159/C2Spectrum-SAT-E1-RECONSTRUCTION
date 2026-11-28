@@ -1,0 +1,52 @@
+{
+  "INSTALLER_PATH_QUALIFICATION": "PASS",
+  "COMPILATION_RESUME": "PASS",
+  "INCOMPLETE_INSTALL_REPAIR": "PASS",
+  "SCIENTIFIC_QUALIFICATION": "PARTIAL (unchanged)",
+  "WINDOWS_WSL2_QUALIFICATION": "NOT_TESTED (unchanged)",
+  "tested_code_commit": "91f0630a7f7d25e9cf76be4f18ff069cd79470e2",
+  "qualified_utc": "2026-11-28T09:42:07.620700+00:00",
+  "source_zip_sha256": "ee1580f8aa826b106c12583856f4286a94224bb2389375a376dc64e50c92503f",
+  "platform": "Ubuntu 22.04.5 x86-64; CMake 3.22.1; Unix Makefiles",
+  "clean_installations": 4,
+  "tests_per_installation": 153,
+  "existing_tests_preserved": 141,
+  "new_installer_tests": 12,
+  "total_test_passes": 612,
+  "failed": 0,
+  "skipped": 0,
+  "python": "3.14.4",
+  "locked_dependencies": 86,
+  "espeak_ng": "1.52.0",
+  "sha256_before_extraction": true,
+  "receiver_isolation": "ISOLATION_PASS in all four installations",
+  "system_python_unchanged": true,
+  "resume": {
+    "existing_objects_reused": 3,
+    "source_receipt_unchanged": true
+  },
+  "summary_fr": "Quatre installations complètes depuis un ZIP GitHub sans .git, environnement virtuel, cache ou dépendances embarquées : espaces, parenthèses, accents et nom GitHub répété. Chaque installation a exécuté setup, doctor, verify et 153 tests. La dernière a été interrompue pendant la compilation native puis reprise. Les versions verrouillées, le moteur scientifique, l’interface et Bubblewrap sont conservés.",
+  "summary_en": "Four full installs from a GitHub ZIP without .git, a virtual environment, cache or bundled dependencies: spaces, parentheses, accents and a repeated GitHub download name. Each ran setup, doctor, verify and 153 tests. The final native compilation was interrupted and resumed. Locked versions, the scientific engine, GUI and Bubblewrap are preserved.",
+  "root_causes": [
+    "Missing CMake VERBATIM in speak-ng and voice-data commands",
+    "Upstream 160-byte POSIX path buffer truncates phoneme paths in nested directories"
+  ],
+  "fixes": [
+    "VERBATIM on affected upstream CMake rules",
+    "Upstream-supported N_PATH_HOME=4096 C/C++ compile definition",
+    "Hash-checked source and installed-file completion receipts; existing executable alone is insufficient",
+    "FR/EN synthesis checks before accepting installation completion"
+  ],
+  "preservation": "preservation.json",
+  "negative_results": "negative_and_component_checks/interpretation.json",
+  "reproduce": [
+    "Download the tested private GitHub source ZIP",
+    "python3 tools/release/qualify_setup_paths.py --zip SOURCE.zip --output NEW_DIRECTORY"
+  ],
+  "limits": [
+    "System prerequisites were already installed; the harness does not install system packages.",
+    "Real tests ran on Ubuntu 22.04.5 x86-64, not Windows or WSL2.",
+    "No new scientific campaign or hardware qualification."
+  ],
+  "privacy": "Known personal path prefixes and JUnit hostnames generalized in distributed receipts; original raw evidence retained privately."
+}

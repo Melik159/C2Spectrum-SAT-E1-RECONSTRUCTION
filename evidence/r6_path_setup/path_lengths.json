@@ -1,0 +1,22 @@
+[
+  {
+    "case": "spaces",
+    "project_path_bytes_utf8": 120,
+    "max_installed_voice_file_path_bytes_utf8": 187
+  },
+  {
+    "case": "parentheses",
+    "project_path_bytes_utf8": 121,
+    "max_installed_voice_file_path_bytes_utf8": 188
+  },
+  {
+    "case": "accents",
+    "project_path_bytes_utf8": 129,
+    "max_installed_voice_file_path_bytes_utf8": 196
+  },
+  {
+    "case": "github_repeated",
+    "project_path_bytes_utf8": 186,
+    "max_installed_voice_file_path_bytes_utf8": 253
+  }
+]

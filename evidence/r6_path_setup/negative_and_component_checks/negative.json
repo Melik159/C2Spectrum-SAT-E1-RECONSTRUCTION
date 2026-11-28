@@ -1,0 +1,14 @@
+[
+  {
+    "stage": "configure",
+    "returncode": 0
+  },
+  {
+    "stage": "speak-ng",
+    "returncode": 2
+  },
+  {
+    "stage": "data",
+    "returncode": 2
+  }
+]

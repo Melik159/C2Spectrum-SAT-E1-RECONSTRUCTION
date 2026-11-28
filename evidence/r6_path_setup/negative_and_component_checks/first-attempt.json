@@ -1,0 +1,39 @@
+{
+  "source_zip_sha256": "ffa048773e1ea8e62f2c9a06ae45f660a286133645de7dca3746b39c3f23dbff",
+  "os_release": "PRETTY_NAME=\"Ubuntu 22.04.5 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"22.04\"\nVERSION=\"22.04.5 LTS (Jammy Jellyfish)\"\nVERSION_CODENAME=jammy\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=jammy\n",
+  "architecture": "x86_64",
+  "system_python_sha256": "a2f33a6e006989270f4340528eb61f8f97366e00a5d1b602ac8672ea44fc56ae",
+  "system_python_version": "3.10.12",
+  "pip_cache_enabled": false,
+  "pip_index": "https://pypi.org/simple",
+  "cases": [
+    {
+      "case": "spaces",
+      "relative_path": "C2Spectrum SAT E1",
+      "commands": [],
+      "verdict": "FAIL",
+      "initial_state": {
+        "git": false,
+        "runtime_cache": false,
+        "venv": false,
+        "omitted_payloads": 89,
+        "source_files": 870
+      },
+      "error": "Command failed; retain <QUALIFICATION_ROOT>/clean-matrix/logs/spaces/setup.txt"
+    },
+    {
+      "case": "parentheses",
+      "relative_path": "C2Spectrum-(essai)",
+      "commands": [],
+      "verdict": "FAIL",
+      "initial_state": {
+        "git": false,
+        "runtime_cache": false,
+        "venv": false,
+        "omitted_payloads": 89,
+        "source_files": 870
+      },
+      "error": "Command failed; retain <QUALIFICATION_ROOT>/clean-matrix/logs/parentheses/setup.txt"
+    }
+  ]
+}

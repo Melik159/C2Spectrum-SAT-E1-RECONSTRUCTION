@@ -1,0 +1,439 @@
+{
+  "source_zip_sha256": "ee1580f8aa826b106c12583856f4286a94224bb2389375a376dc64e50c92503f",
+  "os_release": "PRETTY_NAME=\"Ubuntu 22.04.5 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"22.04\"\nVERSION=\"22.04.5 LTS (Jammy Jellyfish)\"\nVERSION_CODENAME=jammy\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=jammy\n",
+  "architecture": "x86_64",
+  "system_python_sha256": "a2f33a6e006989270f4340528eb61f8f97366e00a5d1b602ac8672ea44fc56ae",
+  "system_python_version": "3.10.12",
+  "pip_cache_enabled": false,
+  "pip_index": "https://pypi.org/simple",
+  "cases": [
+    {
+      "case": "spaces",
+      "relative_path": "C2Spectrum SAT E1",
+      "commands": [
+        {
+          "command": [
+            "./start_gui.sh",
+            "setup"
+          ],
+          "returncode": 0,
+          "elapsed_seconds": 93.098
+        },
+        {
+          "command": [
+            "./start_gui.sh",
+            "doctor"
+          ],
+          "returncode": 0,
+          "elapsed_seconds": 2.003
+        },
+        {
+          "command": [
+            "./start_gui.sh",
+            "verify"
+          ],
+          "returncode": 0,
+          "elapsed_seconds": 2.002
+        },
+        {
+          "command": [
+            "./start_gui.sh",
+            "test"
+          ],
+          "returncode": 0,
+          "elapsed_seconds": 72.082
+        }
+      ],
+      "verdict": "PASS",
+      "initial_state": {
+        "git": false,
+        "runtime_cache": false,
+        "venv": false,
+        "omitted_payloads": 89,
+        "source_files": 870
+      },
+      "doctor": {
+        "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+        "python": "3.14.4",
+        "python_executable": "<QUALIFICATION_ROOT>/final-clean-matrix/snapshots/C2Spectrum SAT E1/.venv-gui/bin/python",
+        "scientific_checkpoint": "9b68a9e",
+        "imports": {
+          "streamlit": "OK",
+          "plotly": "OK",
+          "numpy": "OK",
+          "scipy": "OK",
+          "numba": "OK",
+          "reedsolo": "OK",
+          "scapy": "OK",
+          "cryptography": "OK",
+          "audioop": "OK",
+          "playwright": "OK"
+        },
+        "tools": {
+          "bwrap": "/usr/bin/bwrap",
+          "tshark": "/usr/bin/tshark",
+          "wireshark": "/usr/bin/wireshark",
+          "ffmpeg": "/usr/bin/ffmpeg"
+        },
+        "receiver_isolation": "ISOLATION_PASS",
+        "git_required": false,
+        "listen": "127.0.0.1:8501",
+        "offline_after_setup": true
+      },
+      "verify": {
+        "verdict": "PASS",
+        "checked": 1275,
+        "failures": [],
+        "git_required": false,
+        "payload_mode": "SOURCE_ONLY",
+        "omitted_upstream_payload_files": 89
+      },
+      "tests": {
+        "tests": 153,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "locked_dependencies": {
+        "checked": 86,
+        "sha256": "7a45f9a1f8e98105ea9b8756eae46689dec0b812ea238afffba05fb446cd352b",
+        "mismatches": {}
+      },
+      "download_sha256": {
+        "python-3.14.4.tar.gz": "fe9a9c32d13870af632cbac3dfc7528ae53597e94472aa4c7d6a42e8166136cd",
+        "espeak-ng-1.52.0-source.tar.gz": "bb4338102ff3b49a81423da8a1a158b420124b055b60fa76cfb4b18677130a23"
+      },
+      "partial_downloads": 0,
+      "espeak_installed_files": 374,
+      "source_files_unchanged": true
+    },
+    {
+      "case": "parentheses",
+      "relative_path": "C2Spectrum-(essai)",
+      "commands": [
+        {
+          "command": [
+            "./start_gui.sh",
+            "setup"
+          ],
+          "returncode": 0,
+          "elapsed_seconds": 96.102
+        },
+        {
+          "command": [
+            "./start_gui.sh",
+            "doctor"
+          ],
+          "returncode": 0,
+          "elapsed_seconds": 2.003
+        },
+        {
+          "command": [
+            "./start_gui.sh",
+            "verify"
+          ],
+          "returncode": 0,
+          "elapsed_seconds": 2.002
+        },
+        {
+          "command": [
+            "./start_gui.sh",
+            "test"
+          ],
+          "returncode": 0,
+          "elapsed_seconds": 76.077
+        }
+      ],
+      "verdict": "PASS",
+      "initial_state": {
+        "git": false,
+        "runtime_cache": false,
+        "venv": false,
+        "omitted_payloads": 89,
+        "source_files": 870
+      },
+      "doctor": {
+        "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+        "python": "3.14.4",
+        "python_executable": "<QUALIFICATION_ROOT>/final-clean-matrix/snapshots/C2Spectrum-(essai)/.venv-gui/bin/python",
+        "scientific_checkpoint": "9b68a9e",
+        "imports": {
+          "streamlit": "OK",
+          "plotly": "OK",
+          "numpy": "OK",
+          "scipy": "OK",
+          "numba": "OK",
+          "reedsolo": "OK",
+          "scapy": "OK",
+          "cryptography": "OK",
+          "audioop": "OK",
+          "playwright": "OK"
+        },
+        "tools": {
+          "bwrap": "/usr/bin/bwrap",
+          "tshark": "/usr/bin/tshark",
+          "wireshark": "/usr/bin/wireshark",
+          "ffmpeg": "/usr/bin/ffmpeg"
+        },
+        "receiver_isolation": "ISOLATION_PASS",
+        "git_required": false,
+        "listen": "127.0.0.1:8501",
+        "offline_after_setup": true
+      },
+      "verify": {
+        "verdict": "PASS",
+        "checked": 1275,
+        "failures": [],
+        "git_required": false,
+        "payload_mode": "SOURCE_ONLY",
+        "omitted_upstream_payload_files": 89
+      },
+      "tests": {
+        "tests": 153,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "locked_dependencies": {
+        "checked": 86,
+        "sha256": "7a45f9a1f8e98105ea9b8756eae46689dec0b812ea238afffba05fb446cd352b",
+        "mismatches": {}
+      },
+      "download_sha256": {
+        "python-3.14.4.tar.gz": "fe9a9c32d13870af632cbac3dfc7528ae53597e94472aa4c7d6a42e8166136cd",
+        "espeak-ng-1.52.0-source.tar.gz": "bb4338102ff3b49a81423da8a1a158b420124b055b60fa76cfb4b18677130a23"
+      },
+      "partial_downloads": 0,
+      "espeak_installed_files": 374,
+      "source_files_unchanged": true
+    },
+    {
+      "case": "accents",
+      "relative_path": "Télécom-éàç/étude-E1",
+      "commands": [
+        {
+          "command": [
+            "./start_gui.sh",
+            "setup"
+          ],
+          "returncode": 0,
+          "elapsed_seconds": 95.099
+        },
+        {
+          "command": [
+            "./start_gui.sh",
+            "doctor"
+          ],
+          "returncode": 0,
+          "elapsed_seconds": 2.004
+        },
+        {
+          "command": [
+            "./start_gui.sh",
+            "verify"
+          ],
+          "returncode": 0,
+          "elapsed_seconds": 2.003
+        },
+        {
+          "command": [
+            "./start_gui.sh",
+            "test"
+          ],
+          "returncode": 0,
+          "elapsed_seconds": 90.118
+        }
+      ],
+      "verdict": "PASS",
+      "initial_state": {
+        "git": false,
+        "runtime_cache": false,
+        "venv": false,
+        "omitted_payloads": 89,
+        "source_files": 870
+      },
+      "doctor": {
+        "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+        "python": "3.14.4",
+        "python_executable": "<QUALIFICATION_ROOT>/final-clean-matrix/snapshots/Télécom-éàç/étude-E1/.venv-gui/bin/python",
+        "scientific_checkpoint": "9b68a9e",
+        "imports": {
+          "streamlit": "OK",
+          "plotly": "OK",
+          "numpy": "OK",
+          "scipy": "OK",
+          "numba": "OK",
+          "reedsolo": "OK",
+          "scapy": "OK",
+          "cryptography": "OK",
+          "audioop": "OK",
+          "playwright": "OK"
+        },
+        "tools": {
+          "bwrap": "/usr/bin/bwrap",
+          "tshark": "/usr/bin/tshark",
+          "wireshark": "/usr/bin/wireshark",
+          "ffmpeg": "/usr/bin/ffmpeg"
+        },
+        "receiver_isolation": "ISOLATION_PASS",
+        "git_required": false,
+        "listen": "127.0.0.1:8501",
+        "offline_after_setup": true
+      },
+      "verify": {
+        "verdict": "PASS",
+        "checked": 1275,
+        "failures": [],
+        "git_required": false,
+        "payload_mode": "SOURCE_ONLY",
+        "omitted_upstream_payload_files": 89
+      },
+      "tests": {
+        "tests": 153,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "locked_dependencies": {
+        "checked": 86,
+        "sha256": "7a45f9a1f8e98105ea9b8756eae46689dec0b812ea238afffba05fb446cd352b",
+        "mismatches": {}
+      },
+      "download_sha256": {
+        "python-3.14.4.tar.gz": "fe9a9c32d13870af632cbac3dfc7528ae53597e94472aa4c7d6a42e8166136cd",
+        "espeak-ng-1.52.0-source.tar.gz": "bb4338102ff3b49a81423da8a1a158b420124b055b60fa76cfb4b18677130a23"
+      },
+      "partial_downloads": 0,
+      "espeak_installed_files": 374,
+      "source_files_unchanged": true
+    },
+    {
+      "case": "github_repeated",
+      "relative_path": "C2Spectrum-SAT-E1-RECONSTRUCTION-main (1) (1)/C2Spectrum-SAT-E1-RECONSTRUCTION-main",
+      "commands": [
+        {
+          "command": [
+            "./start_gui.sh",
+            "setup"
+          ],
+          "returncode": -15,
+          "elapsed_seconds": 93.03,
+          "interrupted_objects": {
+            ".private/r6/espeak-build/src/ucd-tools/CMakeFiles/ucd.dir/src/case.c.o": {
+              "sha256": "2c85d319dd892a65a8c1ef262adee108b42ac878d2b341c0eff75600199e748f",
+              "mtime_ns": 1795858757943187597
+            },
+            ".private/r6/espeak-build/src/ucd-tools/CMakeFiles/ucd.dir/src/categories.c.o": {
+              "sha256": "20bf6716b7a28aa028d222b050359610e73410e8fea1ac441526708bfc3c28db",
+              "mtime_ns": 1795858758050188601
+            },
+            ".private/r6/espeak-build/src/ucd-tools/CMakeFiles/ucd.dir/src/ctype.c.o": {
+              "sha256": "5e33093be4fb16fb121c4bad127cfa1999f807f04b181ecacb7ec6defb33acc8",
+              "mtime_ns": 1795858758098189051
+            }
+          }
+        },
+        {
+          "command": [
+            "./start_gui.sh",
+            "setup"
+          ],
+          "returncode": 0,
+          "elapsed_seconds": 12.015
+        },
+        {
+          "command": [
+            "./start_gui.sh",
+            "doctor"
+          ],
+          "returncode": 0,
+          "elapsed_seconds": 2.004
+        },
+        {
+          "command": [
+            "./start_gui.sh",
+            "verify"
+          ],
+          "returncode": 0,
+          "elapsed_seconds": 2.002
+        },
+        {
+          "command": [
+            "./start_gui.sh",
+            "test"
+          ],
+          "returncode": 0,
+          "elapsed_seconds": 79.084
+        }
+      ],
+      "verdict": "PASS",
+      "initial_state": {
+        "git": false,
+        "runtime_cache": false,
+        "venv": false,
+        "omitted_payloads": 89,
+        "source_files": 870
+      },
+      "resume": {
+        "existing_objects_reused": 3,
+        "source_receipt_unchanged": true
+      },
+      "doctor": {
+        "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+        "python": "3.14.4",
+        "python_executable": "<QUALIFICATION_ROOT>/final-clean-matrix/snapshots/C2Spectrum-SAT-E1-RECONSTRUCTION-main (1) (1)/C2Spectrum-SAT-E1-RECONSTRUCTION-main/.venv-gui/bin/python",
+        "scientific_checkpoint": "9b68a9e",
+        "imports": {
+          "streamlit": "OK",
+          "plotly": "OK",
+          "numpy": "OK",
+          "scipy": "OK",
+          "numba": "OK",
+          "reedsolo": "OK",
+          "scapy": "OK",
+          "cryptography": "OK",
+          "audioop": "OK",
+          "playwright": "OK"
+        },
+        "tools": {
+          "bwrap": "/usr/bin/bwrap",
+          "tshark": "/usr/bin/tshark",
+          "wireshark": "/usr/bin/wireshark",
+          "ffmpeg": "/usr/bin/ffmpeg"
+        },
+        "receiver_isolation": "ISOLATION_PASS",
+        "git_required": false,
+        "listen": "127.0.0.1:8501",
+        "offline_after_setup": true
+      },
+      "verify": {
+        "verdict": "PASS",
+        "checked": 1275,
+        "failures": [],
+        "git_required": false,
+        "payload_mode": "SOURCE_ONLY",
+        "omitted_upstream_payload_files": 89
+      },
+      "tests": {
+        "tests": 153,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "locked_dependencies": {
+        "checked": 86,
+        "sha256": "7a45f9a1f8e98105ea9b8756eae46689dec0b812ea238afffba05fb446cd352b",
+        "mismatches": {}
+      },
+      "download_sha256": {
+        "python-3.14.4.tar.gz": "fe9a9c32d13870af632cbac3dfc7528ae53597e94472aa4c7d6a42e8166136cd",
+        "espeak-ng-1.52.0-source.tar.gz": "bb4338102ff3b49a81423da8a1a158b420124b055b60fa76cfb4b18677130a23"
+      },
+      "partial_downloads": 0,
+      "espeak_installed_files": 374,
+      "source_files_unchanged": true
+    }
+  ],
+  "system_python_unchanged": true,
+  "verdict": "PASS"
+}

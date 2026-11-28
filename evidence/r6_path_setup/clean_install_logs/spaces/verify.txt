@@ -1,0 +1,8 @@
+{
+  "verdict": "PASS",
+  "checked": 1275,
+  "failures": [],
+  "git_required": false,
+  "payload_mode": "SOURCE_ONLY",
+  "omitted_upstream_payload_files": 89
+}

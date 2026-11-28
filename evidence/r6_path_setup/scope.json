@@ -10,7 +10,7 @@
     "cmake/deps.cmake: existing USE_LIBSONIC build fix retained",
     "C/C++ compilation: upstream-supported N_PATH_HOME=4096 instead of 160-byte POSIX default"
   ],
-  "qualification": "PENDING clean source-ZIP installation matrix; final receipts added separately",
+  "qualification": "PASS; see qualification.json and clean_install_matrix.json",
   "documentation_traceability": {
     "resolved_brand_release": "v1.1-20261014",
     "directive_sha256": "0700d0f794b52dd68f7d0bf21c9d87a8a6c1e7e2e8ed071e85c20760df383e2c",

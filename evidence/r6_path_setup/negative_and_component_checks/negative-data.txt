@@ -1,0 +1,14 @@
+Consolidate compiler generated dependencies of target speechPlayer
+Consolidate compiler generated dependencies of target ucd
+[  3%] Built target speechPlayer
+[  8%] Built target ucd
+Consolidate compiler generated dependencies of target espeak-ng
+[ 26%] Built target espeak-ng
+Consolidate compiler generated dependencies of target espeak-ng-bin
+[ 28%] Built target espeak-ng-bin
+[ 28%] Compile intonations
+/bin/sh: 1: Syntax error: "(" unexpected
+gmake[3]: *** [CMakeFiles/data.dir/build.make:619: espeak-ng-data/intonations] Error 2
+gmake[2]: *** [CMakeFiles/Makefile2:936: CMakeFiles/data.dir/all] Error 2
+gmake[1]: *** [CMakeFiles/Makefile2:943: CMakeFiles/data.dir/rule] Error 2
+gmake: *** [Makefile:563: data] Error 2

@@ -1,0 +1,178 @@
+[  3%] Building CXX object src/speechPlayer/CMakeFiles/speechPlayer.dir/src/frame.cpp.o
+[  7%] Building C object src/ucd-tools/CMakeFiles/ucd.dir/src/case.c.o
+[ 11%] Building C object src/ucd-tools/CMakeFiles/ucd.dir/src/categories.c.o
+[ 11%] Building C object src/ucd-tools/CMakeFiles/ucd.dir/src/ctype.c.o
+[ 14%] Building C object src/ucd-tools/CMakeFiles/ucd.dir/src/proplist.c.o
+[ 14%] Building CXX object src/speechPlayer/CMakeFiles/speechPlayer.dir/src/speechPlayer.cpp.o
+[ 14%] Building C object src/ucd-tools/CMakeFiles/ucd.dir/src/scripts.c.o
+[ 18%] Building CXX object src/speechPlayer/CMakeFiles/speechPlayer.dir/src/speechWaveGenerator.cpp.o
+[ 22%] Building C object src/ucd-tools/CMakeFiles/ucd.dir/src/tostring.c.o
+[ 25%] Linking C static library libucd.a
+[ 29%] Linking CXX static library libspeechPlayer.a
+[ 29%] Built target ucd
+[ 29%] Built target speechPlayer
+[ 29%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/common.c.o
+[ 33%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/mnemonics.c.o
+[ 33%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/error.c.o
+[ 37%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/ieee80.c.o
+[ 40%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/compiledata.c.o
+[ 40%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/compiledict.c.o
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c: In function ‘LoadSpect’:
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:923:47: warning: ‘%s’ directive output may be truncated writing up to 199 bytes into a region of size 180 [-Wformat-truncation=]
+  923 |         snprintf(filename, sizeof(filename), "%s/%s", ctx->phsrc, path);
+      |                                               ^~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:923:9: note: ‘snprintf’ output 2 or more bytes (assuming 201) into a destination of size 180
+  923 |         snprintf(filename, sizeof(filename), "%s/%s", ctx->phsrc, path);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c: In function ‘CompilePhonemeFiles’:
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2276:42: warning: ‘%s’ directive writing up to 255 bytes into a region of size between 80 and 279 [-Wformat-overflow=]
+ 2276 |                         sprintf(buf, "%s/%s", ctx->phsrc, ctx->item_string);
+      |                                          ^~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2276:25: note: ‘sprintf’ output between 2 and 456 bytes into a destination of size 280
+ 2276 |                         sprintf(buf, "%s/%s", ctx->phsrc, ctx->item_string);
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c: In function ‘espeak_ng_CompilePhonemeDataPath’:
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2366:27: warning: ‘/phonemes’ directive writing 9 bytes into a region of size between 1 and 200 [-Wformat-overflow=]
+ 2366 |         sprintf(fname, "%s/phonemes", ctx->phsrc);
+      |                           ^~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2366:9: note: ‘sprintf’ output between 10 and 209 bytes into a destination of size 200
+ 2366 |         sprintf(fname, "%s/phonemes", ctx->phsrc);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledict.c: In function ‘espeak_ng_CompileDictionary’:
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2374:28: warning: ‘%s’ directive writing 17 bytes into a region of size between 0 and 199 [-Wformat-overflow=]
+ 2374 |         sprintf(fname, "%s/%s", phdst, "phondata-manifest");
+      |                            ^~          ~~~~~~~~~~~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledict.c:1556:30: warning: ‘rules.txt’ directive writing 9 bytes into a region of size between 6 and 205 [-Wformat-overflow=]
+ 1556 |         sprintf(fname_in, "%srules.txt", path);
+      |                              ^~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2374:9: note: ‘sprintf’ output between 19 and 218 bytes into a destination of size 200
+ 2374 |         sprintf(fname, "%s/%s", phdst, "phondata-manifest");
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledict.c:1556:9: note: ‘sprintf’ output between 10 and 209 bytes into a destination of size 205
+ 1556 |         sprintf(fname_in, "%srules.txt", path);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2392:28: warning: ‘%s’ directive writing 8 bytes into a region of size between 0 and 199 [-Wformat-overflow=]
+ 2392 |         sprintf(fname, "%s/%s", phdst, "phondata");
+      |                            ^~          ~~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2392:9: note: ‘sprintf’ output between 10 and 209 bytes into a destination of size 200
+ 2392 |         sprintf(fname, "%s/%s", phdst, "phondata");
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2402:28: warning: ‘%s’ directive writing 9 bytes into a region of size between 0 and 199 [-Wformat-overflow=]
+ 2402 |         sprintf(fname, "%s/%s", phdst, "phonindex");
+      |                            ^~          ~~~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2402:9: note: ‘sprintf’ output between 11 and 210 bytes into a destination of size 200
+ 2402 |         sprintf(fname, "%s/%s", phdst, "phonindex");
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2413:28: warning: ‘%s’ directive writing 7 bytes into a region of size between 0 and 199 [-Wformat-overflow=]
+ 2413 |         sprintf(fname, "%s/%s", phdst, "phontab");
+      |                            ^~          ~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2413:9: note: ‘sprintf’ output between 9 and 208 bytes into a destination of size 200
+ 2413 |         sprintf(fname, "%s/%s", phdst, "phontab");
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2425:27: warning: ‘/compile_prog_log’ directive writing 17 bytes into a region of size between 1 and 200 [-Wformat-overflow=]
+ 2425 |         sprintf(fname, "%s/compile_prog_log", ctx->phsrc);
+      |                           ^~~~~~~~~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/compiledata.c:2425:9: note: ‘sprintf’ output between 18 and 217 bytes into a destination of size 200
+ 2425 |         sprintf(fname, "%s/compile_prog_log", ctx->phsrc);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 44%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/dictionary.c.o
+[ 44%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/encoding.c.o
+[ 48%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/intonation.c.o
+[ 51%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/langopts.c.o
+[ 51%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/numbers.c.o
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/numbers.c: In function ‘LookupNum3’:
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/numbers.c:1329:60: warning: ‘%s’ directive writing up to 19 bytes into a region of size between 0 and 49 [-Wformat-overflow=]
+ 1329 |                                 sprintf(ph_thousands, "%s%c%s%c", ph_digits, phonEND_WORD, ph_10T, phonEND_WORD);
+      |                                                            ^~                              ~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/numbers.c:1329:33: note: ‘sprintf’ output between 3 and 71 bytes into a destination of size 50
+ 1329 |                                 sprintf(ph_thousands, "%s%c%s%c", ph_digits, phonEND_WORD, ph_10T, phonEND_WORD);
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/numbers.c:1327:60: warning: ‘%s’ directive writing up to 49 bytes into a region of size between 30 and 49 [-Wformat-overflow=]
+ 1327 |                                 sprintf(ph_thousands, "%s%c%s%c", ph_10T, phonEND_WORD, ph_digits, phonEND_WORD);
+      |                                                            ^~                           ~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/numbers.c:1327:33: note: ‘sprintf’ output between 3 and 71 bytes into a destination of size 50
+ 1327 |                                 sprintf(ph_thousands, "%s%c%s%c", ph_10T, phonEND_WORD, ph_digits, phonEND_WORD);
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/numbers.c:1393:36: warning: ‘%s’ directive writing up to 49 bytes into a region of size between 40 and 100 [-Wformat-overflow=]
+ 1393 |                 sprintf(buf1, "%s%s%s%s", ph_thousands, ph_thousand_and, ph_digits, ph_100);
+      |                                    ^~                                    ~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/numbers.c:1393:17: note: ‘sprintf’ output between 1 and 129 bytes into a destination of size 100
+ 1393 |                 sprintf(buf1, "%s%s%s%s", ph_thousands, ph_thousand_and, ph_digits, ph_100);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/numbers.c: In function ‘TranslateNumber_1’:
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/numbers.c:1572:63: warning: ‘sprintf’ may write a terminating nul past the end of the destination [-Wformat-overflow=]
+ 1572 |                                         sprintf(string, "_x#%s", suffix);
+      |                                                               ^
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/numbers.c:1572:41: note: ‘sprintf’ output between 4 and 33 bytes into a destination of size 32
+ 1572 |                                         sprintf(string, "_x#%s", suffix);
+      |                                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 55%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/phoneme.c.o
+[ 55%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/phonemelist.c.o
+[ 59%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/readclause.c.o
+[ 59%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/setlengths.c.o
+[ 62%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/soundicon.c.o
+[ 66%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/spect.c.o
+[ 66%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/ssml.c.o
+[ 70%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/synthdata.c.o
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/ssml.c: In function ‘ParseSsmlReference’:
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/ssml.c:1015:50: warning: format ‘%x’ expects argument of type ‘unsigned int *’, but argument 3 has type ‘int *’ [-Wformat=]
+ 1015 |                         return sscanf(&ref[2], "%x", c1);
+      |                                                 ~^   ~~
+      |                                                  |   |
+      |                                                  |   int *
+      |                                                  unsigned int *
+      |                                                 %x
+[ 70%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/synthesize.c.o
+[ 74%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/tr_languages.c.o
+[ 77%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/translate.c.o
+[ 77%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/translateword.c.o
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/translateword.c: In function ‘TranslateLetter’:
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/translateword.c:1020:39: warning: ‘%s’ directive writing up to 29 bytes into a region of size between 0 and 79 [-Wformat-overflow=]
+ 1020 |                 sprintf(ph_buf2, "%c%s%s%s", 0xff, ph_alphabet, capital, ph_buf); // the 0xff marker will be removed or replaced in SetSpellingStress()
+      |                                       ^~                        ~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/translateword.c:1020:17: note: ‘sprintf’ output between 2 and 189 bytes into a destination of size 80
+ 1020 |                 sprintf(ph_buf2, "%c%s%s%s", 0xff, ph_alphabet, capital, ph_buf); // the 0xff marker will be removed or replaced in SetSpellingStress()
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/translateword.c:1018:39: warning: ‘%s’ directive writing up to 79 bytes into a region of size between 0 and 79 [-Wformat-overflow=]
+ 1018 |                 sprintf(ph_buf2, "%c%s%s%s", 0xff, ph_alphabet, ph_buf, capital);
+      |                                       ^~                        ~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/translateword.c:1018:17: note: ‘sprintf’ output between 2 and 189 bytes into a destination of size 80
+ 1018 |                 sprintf(ph_buf2, "%c%s%s%s", 0xff, ph_alphabet, ph_buf, capital);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 81%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/voices.c.o
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/voices.c: In function ‘LoadVoice’:
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/voices.c:460:33: warning: ‘%s’ directive writing up to 39 bytes into a region of size between 19 and 190 [-Wformat-overflow=]
+  460 |                 sprintf(buf, "%s%s", path_voices, voicename); // look in the main voices directory
+      |                                 ^~                ~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/voices.c:460:17: note: ‘sprintf’ output between 1 and 211 bytes into a destination of size 190
+  460 |                 sprintf(buf, "%s%s", path_voices, voicename); // look in the main voices directory
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/voices.c:464:41: warning: ‘%s’ directive writing up to 39 bytes into a region of size between 19 and 190 [-Wformat-overflow=]
+  464 |                         sprintf(buf, "%s%s", path_voices, voicename); // look in the main languages directory
+      |                                         ^~                ~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/voices.c:464:25: note: ‘sprintf’ output between 1 and 211 bytes into a destination of size 190
+  464 |                         sprintf(buf, "%s%s", path_voices, voicename); // look in the main languages directory
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/voices.c: In function ‘SetVoiceScores’:
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/voices.c:969:41: warning: ‘%s’ directive writing up to 79 bytes into a region of size between 73 and 232 [-Wformat-overflow=]
+  969 |                 sprintf(buf, "%s/voices/%s", path_home, language);
+      |                                         ^~              ~~~~~~~~
+<QUALIFICATION_ROOT>/negative (1)/source/espeak-ng-1.52.0/src/libespeak-ng/voices.c:969:17: note: ‘sprintf’ output between 9 and 247 bytes into a destination of size 240
+  969 |                 sprintf(buf, "%s/voices/%s", path_home, language);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 81%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/wavegen.c.o
+[ 85%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/speech.c.o
+[ 88%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/espeak_api.c.o
+[ 88%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/klatt.c.o
+[ 92%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/sPlayer.c.o
+[ 92%] Linking CXX static library libespeak-ng.a
+[ 92%] Built target espeak-ng
+[ 96%] Building C object src/CMakeFiles/espeak-ng-bin.dir/espeak-ng.c.o
+[100%] Linking CXX executable espeak-ng
+[100%] Built target espeak-ng-bin
+[100%] Link espeak-ng to compat names
+/bin/sh: 1: Syntax error: "(" unexpected
+gmake[3]: *** [src/CMakeFiles/speak-ng.dir/build.make:71: src/CMakeFiles/speak-ng] Error 2
+gmake[2]: *** [CMakeFiles/Makefile2:990: src/CMakeFiles/speak-ng.dir/all] Error 2
+gmake[1]: *** [CMakeFiles/Makefile2:997: src/CMakeFiles/speak-ng.dir/rule] Error 2
+gmake: *** [Makefile:589: speak-ng] Error 2
