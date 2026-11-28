@@ -61,6 +61,8 @@ See [English guide](USER_GUIDE_EN.md), [French guide](USER_GUIDE_FR.md), [platfo
 
 **To listen immediately:** Discovery step 8, or Expert mode → Results Explorer → Voice. `voice` starts a new background computation and prints an identifier; it is not an audio playback command. Monitor it in Expert mode → Simulation → Local job. The [complete command guide (PDF)](USER_GUIDE_EN.pdf) also covers installation, stopping, logs and exports.
 
+**To follow the E1 traffic:** Discovery step 6 → **Explore timeslots over time**, or Expert → **Binary Stream / E1 Multiplexer**. Click a timeslot and time on the activity map, then play the retained chronology. The shared cursor links actual E1 bits, FAS/CRC-4, PCM, ISUP and SMS events, and the aggregate PPP/IP channel. This is recorded replay, not live RF reception; byte variation is not an error rate or protocol detector.
+
 New runs go into `.private/r6/state/jobs/`. Receiver isolation fails closed: never disable Bubblewrap checks to make an experiment pass. New TLS sessions use cryptographic randomness, so the channel seed alone cannot reproduce fresh TLS bytes. Replay of recorded receiver E1 preserves those bytes. Original scientific modules, payload arrays, reconstructed captures and audio are tracked separately from anonymized metadata derivatives.
 
 ## Distribution and rights

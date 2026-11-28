@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites name="pytest tests">
+  <testsuite name="pytest" errors="0" failures="0" skipped="0" tests="27" time="13.010" timestamp="2026-11-28T13:06:39.155385+00:00" hostname="qualification-host">
+    <testcase classname="tests_gui.test_temporal" name="test_raster_is_exact_receiver_bytes_at_absolute_frame_indices[ab-historical_1-0.22]" time="0.067" />
+    <testcase classname="tests_gui.test_temporal" name="test_raster_is_exact_receiver_bytes_at_absolute_frame_indices[ab-r3_10-3.333]" time="0.037" />
+    <testcase classname="tests_gui.test_temporal" name="test_raster_is_exact_receiver_bytes_at_absolute_frame_indices[ab-r3_60-59.999]" time="0.056" />
+    <testcase classname="tests_gui.test_temporal" name="test_raster_is_exact_receiver_bytes_at_absolute_frame_indices[ab-r3_300-299.999]" time="0.144" />
+    <testcase classname="tests_gui.test_temporal" name="test_raster_is_exact_receiver_bytes_at_absolute_frame_indices[ab-voice_38-37.501]" time="0.073" />
+    <testcase classname="tests_gui.test_temporal" name="test_raster_is_exact_receiver_bytes_at_absolute_frame_indices[ba-historical_1-0.22]" time="0.095" />
+    <testcase classname="tests_gui.test_temporal" name="test_raster_is_exact_receiver_bytes_at_absolute_frame_indices[ba-r3_10-3.333]" time="0.035" />
+    <testcase classname="tests_gui.test_temporal" name="test_raster_is_exact_receiver_bytes_at_absolute_frame_indices[ba-r3_60-59.999]" time="0.054" />
+    <testcase classname="tests_gui.test_temporal" name="test_raster_is_exact_receiver_bytes_at_absolute_frame_indices[ba-r3_300-299.999]" time="0.139" />
+    <testcase classname="tests_gui.test_temporal" name="test_raster_is_exact_receiver_bytes_at_absolute_frame_indices[ba-voice_38-37.501]" time="0.078" />
+    <testcase classname="tests_gui.test_temporal" name="test_activity_aggregation_and_event_markers_are_recorded" time="0.162" />
+    <testcase classname="tests_gui.test_temporal" name="test_sms_assembly_is_not_shown_before_last_segment" time="0.001" />
+    <testcase classname="tests_gui.test_temporal" name="test_circuit_events_include_both_directions_but_not_future" time="0.001" />
+    <testcase classname="tests_gui.test_temporal" name="test_invalid_clicks_cannot_change_selection[points0]" time="0.001" />
+    <testcase classname="tests_gui.test_temporal" name="test_invalid_clicks_cannot_change_selection[points1]" time="0.001" />
+    <testcase classname="tests_gui.test_temporal" name="test_invalid_clicks_cannot_change_selection[points2]" time="0.001" />
+    <testcase classname="tests_gui.test_temporal" name="test_invalid_clicks_cannot_change_selection[points3]" time="0.001" />
+    <testcase classname="tests_gui.test_temporal" name="test_invalid_clicks_cannot_change_selection[points4]" time="0.001" />
+    <testcase classname="tests_gui.test_temporal" name="test_click_selection_and_audio_boundaries" time="0.002" />
+    <testcase classname="tests_gui.test_temporal" name="test_reemitted_plot_selection_does_not_rewind_or_pause_playback" time="0.002" />
+    <testcase classname="tests_gui.test_temporal" name="test_explorer_navigation_is_bilingual_and_never_starts_modem[False-FR]" time="2.585" />
+    <testcase classname="tests_gui.test_temporal" name="test_explorer_navigation_is_bilingual_and_never_starts_modem[False-EN]" time="2.444" />
+    <testcase classname="tests_gui.test_temporal" name="test_explorer_navigation_is_bilingual_and_never_starts_modem[True-FR]" time="2.565" />
+    <testcase classname="tests_gui.test_temporal" name="test_explorer_navigation_is_bilingual_and_never_starts_modem[True-EN]" time="2.441" />
+    <testcase classname="tests_gui.test_temporal" name="test_heatmap_selection_contrasts_with_actual_data_colours[False]" time="0.209" />
+    <testcase classname="tests_gui.test_temporal" name="test_heatmap_selection_contrasts_with_actual_data_colours[True]" time="0.132" />
+    <testcase classname="tests_gui.test_temporal" name="test_long_corpus_messages_are_ordered_by_completed_reassembly" time="0.003" />
+  </testsuite>
+</testsuites>

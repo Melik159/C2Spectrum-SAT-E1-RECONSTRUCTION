@@ -57,7 +57,7 @@ def main():
     def measure(page,meta,state,route=False,screenshot=False):
         settled(page)
         if route:
-            expected_plots=([0,1,2,1,2,1,0,0,0] if meta['view'].startswith('discovery') else [1,2,1,1,1,2,1,1,0,0,1,0])[int(meta['view'][-2:])-1]
+            expected_plots=([0,1,2,1,2,1,0,0,0] if meta['view'].startswith('discovery') else [1,2,1,1,2,2,1,1,0,0,1,0])[int(meta['view'][-2:])-1]
             # Streamlit may still show a lazy chart skeleton with no Plotly DOM.
             # An empty .every() check is not proof that the required chart loaded.
             page.wait_for_function('''n => [...document.querySelectorAll('.js-plotly-plot')]

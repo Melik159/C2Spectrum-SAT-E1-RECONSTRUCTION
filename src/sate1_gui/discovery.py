@@ -178,6 +178,7 @@ def binary(T, dark):
 
 
 def multiplex(T, dark):
+    from .temporal_view import go_explorer
     st.write(T('E1 partage un même flux entre 32 intervalles de temps, appelés TS. Imaginez des cases qui reviennent dans le même ordre : certaines portent la voix, d’autres la signalisation ou les données.',
                'E1 shares one stream between 32 timeslots, called TS. Think of slots repeating in the same order: some carry voice, others signaling or data.'))
     z=arrays('gui/data/r3_10/activity.npz')['ab']
@@ -188,6 +189,7 @@ def multiplex(T, dark):
     st.caption(T('La couleur mesure les changements d’octets sur 10 ms, pas les erreurs. Le débit E1 est 2,048 Mbit/s ; ce n’est pas une largeur de bande radio.',
                  'Colour measures byte changes over 10 ms, not errors. E1 runs at 2.048 Mbit/s; this is not a radio bandwidth.'))
     provenance(T, ['gui/data/r3_10/activity.npz · AB'])
+    st.button(T('Explorer les voies dans le temps','Explore timeslots over time'),on_click=go_explorer,key='discovery_temporal',type='primary')
 
 
 def services(T, dark):

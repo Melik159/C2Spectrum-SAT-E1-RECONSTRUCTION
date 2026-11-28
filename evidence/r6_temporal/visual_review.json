@@ -1,0 +1,42 @@
+{
+  "screenshots_reviewed": 24,
+  "languages": [
+    "FR",
+    "EN"
+  ],
+  "themes": [
+    "dark",
+    "light"
+  ],
+  "browsers": [
+    "firefox",
+    "chromium"
+  ],
+  "review": "Actual map, raster and SS7/SMS service views inspected at native size and in labelled contact sheets. All 32 timeslot labels are present; cursor/selected row visible in both themes; received SMS text is retained, not translated. An initial light overlay defect is separately preserved.",
+  "sha256": {
+    "browser/chromium_EN_dark.png": "3a067ac6e91b31ee039ae59f53020dd077802e7f57315fdac77a248a1c26f245",
+    "browser/chromium_EN_dark_raster.png": "deb23dbe51dbcb6ff4eab952ae5ef2fca766b48d49e5fa883a5ceda758c6ec25",
+    "browser/chromium_EN_dark_services.png": "d632b2d790125538bfd22a8fdecffe85595055a00375e0e9e82a6e5c1a264ce0",
+    "browser/chromium_EN_light.png": "89e1ead8ac6ed288d1453491ecf660b365fd74b0d3a86afbd8afec6574f78539",
+    "browser/chromium_EN_light_raster.png": "e6c8f941df82f25af83a5fa58b71bdc511fe1ca855354831d968eb4412ea0717",
+    "browser/chromium_EN_light_services.png": "4402aee5aeca86198878fbd9edbb667727d22e9e982dc587a91fe07266d62423",
+    "browser/chromium_FR_dark.png": "7f147d6abc9406f48678461c2c52f57ace44ca8d1e7095973d0046c66098c8d0",
+    "browser/chromium_FR_dark_raster.png": "ced8525bf8ca0c581746367ec530ec9640700e04a791fedd54224bdd94e7393d",
+    "browser/chromium_FR_dark_services.png": "8372ab5d44b44f3b24795fa611dfd29d7ce36f07c547643b6ae834ae677185a2",
+    "browser/chromium_FR_light.png": "c5e34977148135451d3114923f30420237bc9cb8e7a4aee3640fece8cf259f77",
+    "browser/chromium_FR_light_raster.png": "296059b0896a9f33eab4476c69a9a14be42105e7176b155c322f60a1dbb15725",
+    "browser/chromium_FR_light_services.png": "b46da54475b7d0b00362473ab9f23f4ce51c4f33845a1f43e047e9f3bb5b508a",
+    "browser/firefox_EN_dark.png": "65bed99afefebe9beafd9652f96af9d2d1de6b69334a31d52f8a9ce70b3a5aab",
+    "browser/firefox_EN_dark_raster.png": "a6168f65d4d9bc0e33475d29df146fe847d0264d1f9f13b2bb359ec161d64345",
+    "browser/firefox_EN_dark_services.png": "273bed9d16c10dab6c7ffdf5c17fdf52ac914a0e48b3a346c3696f54ff840c50",
+    "browser/firefox_EN_light.png": "05541f234a9bbee4c58ae5210716b6248363cf94d483c7536514093df116dec8",
+    "browser/firefox_EN_light_raster.png": "1f7316a687bee0ddad889cd46dd49db62d58899be17ae5745afad3a0b672ff6c",
+    "browser/firefox_EN_light_services.png": "3161b71fd970e8040245328d85cf570a57dcab8e32de76aed8a190c52d4d9a80",
+    "browser/firefox_FR_dark.png": "32134ff1f630a3e8b2efc8611c6d10b4deea54a6d68ccac9ccc4e7442e954a50",
+    "browser/firefox_FR_dark_raster.png": "5e0da8faab3f962f306f492bbdc7c1966a2f06bb28b18d33b6d024af01eb75b5",
+    "browser/firefox_FR_dark_services.png": "5acad529bfe41574e1ee11eb463526330b00f61d501e1adf1d8b2b93da80c00c",
+    "browser/firefox_FR_light.png": "6a4098910d552ae78a62ab6b67212d311459b6d0f6c343ec55678c662ef87772",
+    "browser/firefox_FR_light_raster.png": "1420bdee4274110961cfc5ca9dd6e32239f307782239d1080dbc69b60d6ffeba",
+    "browser/firefox_FR_light_services.png": "0eb0e9ca6a1fef49ca70b51f22201e65f672d3bd36fc328d83ee2574229c2516"
+  }
+}

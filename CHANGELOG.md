@@ -1,3 +1,9 @@
+# Recorded E1 temporal explorer — 28 November 2026
+
+Clickable 32-timeslot activity map and 256-bit Hellschreiber raster, linked to a recorded replay clock and causal receiver events. TS0 exposes local FAS/CRC-4 checks; voice slots expose received A-law PCM and circuit signaling; TS16 exposes SS7 and assembled SMS; TS17–TS24 share PPP/IP. Available from Discovery step 6 and Expert sections 5/6 in FR/EN and both existing themes. Voice corpus and six acquisition segments remain distinct. No scientific engine or historical result changed. See `evidence/r6_temporal/` for tests, authentic screenshots, preservation and scope.
+
+Carte temporelle cliquable des 32 voies et raster Hellschreiber à 256 bits, avec lecture/pause/reprise, sélection AB/BA, inspection des événements reçus et export des octets. Les guides FR/EN sont actualisés dans leurs formats éditables et PDF. Le rejeu ne constitue ni une acquisition RF en direct ni une nouvelle reconstruction aveugle.
+
 # User-guide identity correction — 28 November 2026
 
 Current French and English guides now carry the C2Spectrum identity in their body text and PDF/ODT metadata. The guide builder preserves this identity on regeneration. Commands and scientific content are unchanged; historical editions remain preserved.

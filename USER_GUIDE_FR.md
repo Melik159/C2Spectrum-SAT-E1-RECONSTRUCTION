@@ -143,6 +143,8 @@ Activez **Mode Expert**. **Expérience historique** distingue la référence d�
 
 Les vues historiques restent visibles sous le panneau Simulation. Pour une **nouvelle tâche**, utilisez ses propres résultats : les graphiques historiques ne deviennent pas automatiquement ceux de cette tâche.
 
+Dans **05 · Hellschreiber → Exploration temporelle E1** ou **06 · Multiplex E1**, cliquez sur une case de la carte : la voie et le curseur commun changent, puis le rejeu se met en pause. Lecture fait défiler les bits reconstruits et les événements atteints. TS0 montre FAS/CRC-4 ; TS1–TS8 donnent le PCM et les messages du CIC ; TS16 montre SS7/SMS ; TS17–TS24 partagent PPP/IP. La couleur mesure une variation d’octets, pas des erreurs. Le corpus vocal reste distinct. Le bouton de l’étape 6 de Découverte ouvre cette vue. Pour un saut précis, réglez **Aller à (s)** puis cliquez sur **Aller à cet instant**. L’affichage se rafraîchit environ chaque seconde pendant la lecture ; le raster montre une fenêtre de 64 trames au maximum, pas toutes les trames parcourues.
+
 ## 6. Écouter et rejouer les résultats enregistrés
 
 Pour comparer les voix, choisissez **Consultation → Phonie**, une conversation, puis **Reconstruction** ou **Référence A-law décodée**. Lancez le lecteur **AB**, **BA** ou **Stéréo** : AB est à gauche et BA à droite. **Sens du graphique** et **Spectrogrammes référence et reconstruction** permettent de comparer les voies. Le dialogue textuel et les instants de début accompagnent les mesures.

@@ -9,7 +9,7 @@ import streamlit as st
 from .common import ROOT,DATA,STATE,Translator,read_json,version,sha256
 from .data import catalog,experiment,records,arrays,e1_window,wav_data,stereo_wav,allowed_capture,classifier_matrix
 from .replay import Playback
-from . import plots,jobs,discovery
+from . import plots,jobs,discovery,temporal_view
 from . import theme as appearance
 from .reports import execution_report
 SECTIONS=[('Vue générale','Overview'),('Satellite','Satellite'),('Signal IQ','IQ Signal'),('Codage canal','Channel Coding'),('Hellschreiber','Binary Stream'),('Multiplex E1','E1 Multiplexer'),('Phonie','Voice'),('Signalisation','SS7 Signaling'),('SMS','Short Messages'),('Internet','Internet Services'),('Résultats scientifiques','Scientific Results'),('Documentation','Documentation')]
@@ -121,8 +121,11 @@ def fec(e,T,dark):
     provenance(e,T)
 
 def binary(e,T,dark):
+    live=T('Exploration temporelle E1','Temporal E1 explorer')
+    view=st.selectbox(T('Représentation binaire','Binary representation'),[live,T('Étages','Stages'),T('Périodes 256 / 259','Periods 256 / 259'),'FAS / NFAS / CRC-4',T('Entropie','Entropy'),T('Fiabilité','Reliability'),T('Corrections RS','RS corrections')])
+    if view==live:
+        temporal_view.render(e,T,dark);return
     iq_context(T)
-    view=st.selectbox(T('Représentation binaire','Binary representation'),[T('Étages','Stages'),T('Périodes 256 / 259','Periods 256 / 259'),'FAS / NFAS / CRC-4',T('Entropie','Entropy'),T('Fiabilité','Reliability'),T('Corrections RS','RS corrections')])
     st.warning(T('Le raster révèle une périodicité ; il ne constitue pas une preuve indépendante d’identification d’un protocole.','A raster reveals periodicity; it is not independent proof of protocol identification.'))
     if view==T('Étages','Stages'):
         z=arrays('figures/r4/raster_stages.npz');k=st.selectbox(T('Étage enregistré','Recorded stage'),list(z));f=plots.heat(T,z[k],T('Position dans la ligne (bit)','Position in row (bit)'),T('Ligne','Row'),k,dark)
@@ -143,15 +146,7 @@ def binary(e,T,dark):
     chart(f,'binary',T)
 
 def multiplex(e,T,dark):
-    if 'receiver_e1' not in e:st.info(T('Aucun multiplex E1 continu n’est associé à ce corpus au domaine symbole.','No continuous E1 multiplex is associated with this symbol-domain corpus.'));return
-    d=st.radio(T('Sens','Direction'),['AB','BA'],horizontal=True).lower();z=arrays(f"gui/data/{e['id']}/activity.npz")[d];stride=max(1,z.shape[1]//2000)
-    chart(plots.heat(T,z[:,::stride],T('Temps (s)','Time (s)'),T('Intervalle temporel TS','Timeslot TS'),dark=dark,x=np.arange(0,z.shape[1],stride)/100,y=np.arange(32),zlabel=T('Fraction de changements','Change fraction')),'e1_activity',T)
-    st.caption(T('Fraction d’octets adjacents différents par fenêtre de 10 ms ; ce n’est pas un taux d’erreur.','Fraction of different adjacent bytes in each 10 ms window; this is not an error rate.'))
-    ts=st.selectbox(T('Intervalle temporel','Timeslot'),list(range(32)),format_func=lambda v:f'TS{v:02d} · '+(T('Synchronisation / CRC-4','Synchronization / CRC-4') if v==0 else T('Phonie','Voice') if 1<=v<=8 else 'SS7 CCS' if v==16 else 'PPP / IP' if 17<=v<=24 else T('Réserve / remplissage','Reserved / fill')))
-    start=st.slider(T('Début de fenêtre E1 (s)','E1 window start (s)'),0.,max(.001,float(e['duration'])-.04),0.,step=.001);frames=e1_window(e['id'],d,start,.04)
-    chart(plots.line(T,[(f'TS{ts}',start+np.arange(len(frames))/8000,frames[:,ts])],T('Temps (s)','Time (s)'),T('Valeur d’octet','Byte value'),dark=dark),'ts_octets',T)
-    st.download_button(T('Octets reconstruits de cette fenêtre','Reconstructed bytes of this window'),frames[:,ts].tobytes(),f"{e['id']}_{d}_ts{ts}.bin")
-    source(e['receiver_e1'][d],T);st.caption(T('TS16 porte la signalisation commune CCS, et non CAS. G.704 numérique ; aucune validation électrique G.703/HDB3.','TS16 carries common-channel CCS signaling, not CAS. Digital G.704; no electrical G.703/HDB3 validation.'))
+    temporal_view.render(e,T,dark)
 
 def voice(e,T,dark):
     st.info(T('Corpus vocal indépendant : huit conversations synthétiques, 38 s dans chaque sens, six segments (160/160/160/160/160/11 blocs) avec redémarrage d’acquisition entre segments.','Separate voice corpus: eight synthetic conversations, 38 s per direction, six segments (160/160/160/160/160/11 bursts), with acquisition restarted between segments.'))
@@ -358,7 +353,8 @@ def main():
     if mode==T('Simulation','Simulation'):simulation(T);st.divider()
     elif mode==T('Rejeu enregistré','Recorded Replay'):
         st.info(T('Rejeu chronologique d’événements enregistrés. Aucun algorithme de transmission ou de réception n’est relancé.','Chronological playback of recorded events. No transmission or reception algorithm is rerun.'))
-        if e['duration']:replay_panel(e,language)
+        if e['duration'] and section not in (4,5):replay_panel(e,language)
+        elif e['duration']:pass  # These two sections own the same replay clock.
         else:st.info(T('Ce corpus statistique ne possède pas de chronologie de réception continue.','This statistical corpus has no continuous reception timeline.'))
         st.divider()
     views=[overview,satellite,iq,fec,binary,multiplex,voice,signaling,sms,internet,science,documentation]

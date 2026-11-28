@@ -1,0 +1,87 @@
+{
+  "baseline_commit": "23b09ac487bb2a4425aed1118544df24b0ce9699",
+  "scope": "Recorded temporal E1 explorer only; no new scientific qualification",
+  "unit_integration": {
+    "passed": 193,
+    "skipped": 4,
+    "failed": 0,
+    "total": 197,
+    "new_temporal_tests": 27,
+    "skip_reason": "CMake unavailable on the development host; four pre-existing installer path tests skipped.",
+    "distinct_tests_passed_across_two_hosts": 197
+  },
+  "browser_environment": {
+    "os": "Ubuntu 22.04.5 LTS",
+    "architecture": "x86_64",
+    "python": "3.14.4",
+    "streamlit": "1.67.0",
+    "plotly": "7.2.0",
+    "playwright": "1.65.2",
+    "snapshot_without_git": true,
+    "runtime": "Existing locked runtime reused in isolation; not a fresh dependency installation",
+    "sandbox": "Enabled for both browsers",
+    "display": "Separate authenticated virtual display for Firefox; loopback-only application"
+  },
+  "limits": [
+    "Recorded receiver data, not live RF or a new modem execution.",
+    "Known timeslot allocation; raster patterns do not independently identify protocols.",
+    "Activity is adjacent-byte variation, not an error rate or service detector.",
+    "Approximately one display refresh per second; raster shows at most 64 reached frames, not every traversed frame.",
+    "Pause-only audio excerpts of at most one second have independent controls; continuous synchronized audio is not implemented.",
+    "Protocol tables retain source timestamps. PPP/IP is aggregated over TS17–TS24; event markers at TS20 represent this entire group.",
+    "Voice corpus remains separate with six acquisition segments. No voice-corpus SMS or IP events are fabricated.",
+    "TLS is identified through retained receiver metadata and remains encrypted. No secrets are loaded.",
+    "Historical SCIENTIFIC_QUALIFICATION remains PARTIAL; no Windows qualification is added.",
+    "Protocol event positions use retained capture timestamps; no new last-bit delivery latency is measured."
+  ],
+  "sources": {
+    "src/sate1_gui/temporal.py": "49d912db3ed3298a6bea7234fac0f7fe070b4d3a8ae40bf4d8e4c68d07471db9",
+    "src/sate1_gui/temporal_view.py": "1355f8a9b834337812d133a10f82836738fd13da0f2052412de71b0d0ea484f4",
+    "src/sate1_gui/app.py": "cdc6ed9205aeeda59e96727c941a3a5e949bc73dd85d33d1352e2357700b3398",
+    "src/sate1_gui/discovery.py": "c4b826023bb9730adcc0030906c8cfb56d2f3a8b7f819fb48e5c4e413bece9bd",
+    "tests_gui/test_temporal.py": "a8b0a8d14616c01d039da78ca151e538bd8a1a85835334b5c43b37c47ffa7012",
+    "tools/release/browser_temporal.py": "b773a3aa8ee1093b0d2264066ceb35877755ab86890fe4f6d4ba5dc620dc063e"
+  },
+  "reproduction": [
+    "PYTHONPATH=src python -m pytest tests tests_gui -q",
+    "PYTHONPATH=src python -m sate1_gui.cli start --no-browser --port 8771",
+    "PYTHONPATH=src python tools/release/browser_temporal.py --headed-firefox --output .private/temporal-browser",
+    "./start_gui.sh verify"
+  ],
+  "supplemental_ubuntu_tests": {
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "scope": "Previously skipped CMake path unit fixtures; not a new full eSpeak build or installation qualification",
+    "receipt": "ubuntu_cmake_tests.xml"
+  },
+  "browser": {
+    "verdict": "PASS",
+    "cases": 8,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "themes": [
+      "dark",
+      "light"
+    ],
+    "browsers": {
+      "firefox": "159.0",
+      "chromium": "159.0.8154.6"
+    },
+    "clock_speed_in_browser_checks": 0.25,
+    "measured_dom_colour_pairs": 267,
+    "contrast_failures": 0,
+    "screenshots": 24,
+    "audio_playbacks": 8,
+    "receiver_byte_exports": 8,
+    "browser_errors": 0,
+    "external_requests": 0,
+    "receipt": "browser/browser_temporal.json"
+  },
+  "GUI_TEMPORAL_EXPLORER": "PASS",
+  "SCIENTIFIC_QUALIFICATION": "PARTIAL (historical, unchanged)",
+  "WINDOWS_QUALIFICATION": "NOT_TESTED",
+  "PRIVACY_QUALIFICATION": "PASS in the recorded pattern/metadata audit scope"
+}

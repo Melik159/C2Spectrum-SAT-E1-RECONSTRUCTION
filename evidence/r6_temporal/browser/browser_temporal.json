@@ -1,0 +1,219 @@
+{
+  "cases": [
+    {
+      "browser": "firefox",
+      "language": "FR",
+      "theme": "dark",
+      "click_time": 0.500125,
+      "clock_pause_resume_stop": "PASS",
+      "speed": 0.25,
+      "wall_seconds": 74.37851399695501,
+      "audio": {
+        "time": 0.236009,
+        "error": null
+      },
+      "download_bytes": 50,
+      "contrast_measurements": 33,
+      "contrast_failures": 0,
+      "heatmap_overlay_colours": [
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "screenshot": "firefox_FR_dark.png",
+      "corpora": [
+        "r3_10",
+        "voice_38",
+        "r3_300"
+      ]
+    },
+    {
+      "browser": "firefox",
+      "language": "FR",
+      "theme": "light",
+      "click_time": 0.500125,
+      "clock_pause_resume_stop": "PASS",
+      "speed": 0.25,
+      "wall_seconds": 72.60765628213994,
+      "audio": {
+        "time": 0.236009,
+        "error": null
+      },
+      "download_bytes": 50,
+      "contrast_measurements": 33,
+      "contrast_failures": 0,
+      "heatmap_overlay_colours": [
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "screenshot": "firefox_FR_light.png",
+      "corpora": [
+        "r3_10",
+        "voice_38",
+        "r3_300"
+      ]
+    },
+    {
+      "browser": "firefox",
+      "language": "EN",
+      "theme": "dark",
+      "click_time": 0.500125,
+      "clock_pause_resume_stop": "PASS",
+      "speed": 0.25,
+      "wall_seconds": 79.1720885860268,
+      "audio": {
+        "time": 0.236009,
+        "error": null
+      },
+      "download_bytes": 50,
+      "contrast_measurements": 33,
+      "contrast_failures": 0,
+      "heatmap_overlay_colours": [
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "screenshot": "firefox_EN_dark.png",
+      "corpora": [
+        "r3_10",
+        "voice_38",
+        "r3_300"
+      ]
+    },
+    {
+      "browser": "firefox",
+      "language": "EN",
+      "theme": "light",
+      "click_time": 0.500125,
+      "clock_pause_resume_stop": "PASS",
+      "speed": 0.25,
+      "wall_seconds": 72.24680593982339,
+      "audio": {
+        "time": 0.236009,
+        "error": null
+      },
+      "download_bytes": 50,
+      "contrast_measurements": 33,
+      "contrast_failures": 0,
+      "heatmap_overlay_colours": [
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "screenshot": "firefox_EN_light.png",
+      "corpora": [
+        "r3_10",
+        "voice_38",
+        "r3_300"
+      ]
+    },
+    {
+      "browser": "chromium",
+      "language": "FR",
+      "theme": "dark",
+      "click_time": 0.500125,
+      "clock_pause_resume_stop": "PASS",
+      "speed": 0.25,
+      "wall_seconds": 76.57713371189311,
+      "audio": {
+        "time": 0.117314,
+        "error": null
+      },
+      "download_bytes": 50,
+      "contrast_measurements": 33,
+      "contrast_failures": 0,
+      "heatmap_overlay_colours": [
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "screenshot": "chromium_FR_dark.png",
+      "corpora": [
+        "r3_10",
+        "voice_38",
+        "r3_300"
+      ]
+    },
+    {
+      "browser": "chromium",
+      "language": "FR",
+      "theme": "light",
+      "click_time": 0.500125,
+      "clock_pause_resume_stop": "PASS",
+      "speed": 0.25,
+      "wall_seconds": 79.53566570603289,
+      "audio": {
+        "time": 0.13957,
+        "error": null
+      },
+      "download_bytes": 50,
+      "contrast_measurements": 34,
+      "contrast_failures": 0,
+      "heatmap_overlay_colours": [
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "screenshot": "chromium_FR_light.png",
+      "corpora": [
+        "r3_10",
+        "voice_38",
+        "r3_300"
+      ]
+    },
+    {
+      "browser": "chromium",
+      "language": "EN",
+      "theme": "dark",
+      "click_time": 0.500125,
+      "clock_pause_resume_stop": "PASS",
+      "speed": 0.25,
+      "wall_seconds": 75.96529254410416,
+      "audio": {
+        "time": 0.129287,
+        "error": null
+      },
+      "download_bytes": 50,
+      "contrast_measurements": 34,
+      "contrast_failures": 0,
+      "heatmap_overlay_colours": [
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "screenshot": "chromium_EN_dark.png",
+      "corpora": [
+        "r3_10",
+        "voice_38",
+        "r3_300"
+      ]
+    },
+    {
+      "browser": "chromium",
+      "language": "EN",
+      "theme": "light",
+      "click_time": 0.500125,
+      "clock_pause_resume_stop": "PASS",
+      "speed": 0.25,
+      "wall_seconds": 80.64748190203682,
+      "audio": {
+        "time": 0.152859,
+        "error": null
+      },
+      "download_bytes": 50,
+      "contrast_measurements": 34,
+      "contrast_failures": 0,
+      "heatmap_overlay_colours": [
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "screenshot": "chromium_EN_light.png",
+      "corpora": [
+        "r3_10",
+        "voice_38",
+        "r3_300"
+      ]
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "versions": {
+    "firefox": "159.0",
+    "chromium": "159.0.8154.6"
+  },
+  "verdict": "PASS"
+}

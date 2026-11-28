@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites name="pytest tests">
+  <testsuite name="pytest" errors="0" failures="0" skipped="0" tests="4" time="1.961" timestamp="2026-11-28T14:06:41.492594+01:00" hostname="qualification-workstation">
+    <testcase classname="tests_gui.test_setup_paths" name="test_cmake_executes_quoted_targets[with spaces]" time="0.477" />
+    <testcase classname="tests_gui.test_setup_paths" name="test_cmake_executes_quoted_targets[with(parentheses)]" time="0.538" />
+    <testcase classname="tests_gui.test_setup_paths" name="test_cmake_executes_quoted_targets[\xe9tude-\xe9\xe0\xe7]" time="0.323" />
+    <testcase classname="tests_gui.test_setup_paths" name="test_cmake_executes_quoted_targets[repository-main (1) (1)/repository-main]" time="0.516" />
+  </testsuite>
+</testsuites>

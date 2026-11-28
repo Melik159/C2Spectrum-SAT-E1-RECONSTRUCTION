@@ -1,0 +1,9 @@
+{
+  "baseline_commit": "23b09ac487bb2a4425aed1118544df24b0ce9699",
+  "science_manifest_sha256": "0cb28e43c7224220022ed33784f96a74dac8bec1b471cbf515a23a43dd03f4cd",
+  "verified_entries": 406,
+  "mismatches": [],
+  "scientific_engine_changes": false,
+  "historical_data_changes": false,
+  "new_long_campaigns": false
+}

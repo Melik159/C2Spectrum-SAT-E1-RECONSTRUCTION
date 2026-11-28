@@ -299,6 +299,17 @@ Historical views remain visible below the Simulation panel. For a
 \textbf{new job}, use its own results: historical plots do not
 automatically become that job's plots.
 
+In \textbf{05 · Binary Stream → Temporal E1 explorer} or \textbf{06 · E1
+Multiplexer}, click a map cell: the timeslot and shared cursor change,
+then replay pauses. Play advances reconstructed bits and reached events.
+TS0 shows FAS/CRC-4; TS1--TS8 provide PCM and the circuit's messages;
+TS16 shows SS7/SMS; TS17--TS24 share PPP/IP. Colour measures byte
+variation, not errors. The voice corpus remains separate. The button in
+Discovery step 6 opens this view. For a precise jump, set \textbf{Go to
+(s)} and click \textbf{Go to this time}. The display refreshes
+approximately once per second during playback; the raster shows at most
+64 frames, not every frame crossed.
+
 \Needspace{7\baselineskip}
 \subsection{\textcolor{csignal}{6.} Listening to and replaying recorded
 results}\label{listening-to-and-replaying-recorded-results}

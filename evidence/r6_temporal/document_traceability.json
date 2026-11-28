@@ -1,0 +1,26 @@
+{
+  "baseline_commit": "23b09ac487bb2a4425aed1118544df24b0ce9699",
+  "resolved_brand_release": "v1.1-20261014",
+  "directive_sha256": "0700d0f794b52dd68f7d0bf21c9d87a8a6c1e7e2e8ed071e85c20760df383e2c",
+  "document_identity": "C2Spectrum",
+  "scope": "Bilingual guide update for temporal E1 explorer; older documents retained in Git.",
+  "fonts": {
+    "text": "Inter",
+    "monospace": "DejaVu Sans Mono (IBM Plex Mono unavailable)"
+  },
+  "publication": "Private repository and owner workstation only",
+  "canonical_sources": [
+    "USER_GUIDE_FR.md",
+    "USER_GUIDE_EN.md"
+  ],
+  "visual_review": {
+    "tex_FR_pages": 8,
+    "tex_EN_pages": 7,
+    "odt_FR_pages": 9,
+    "odt_EN_pages": 9,
+    "all_pages_inspected": true,
+    "findings": [
+      "Editable ODT layout differs from XeLaTeX. English ODT colophon continues on a sparse ninth page. No missing content or clipped words."
+    ]
+  }
+}

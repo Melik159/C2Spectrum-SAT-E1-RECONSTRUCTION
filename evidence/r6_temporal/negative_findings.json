@@ -1,0 +1,69 @@
+{
+  "scope": "Development and qualification findings retained separately from historical scientific results",
+  "findings": [
+    {
+      "finding": "Exact float comparison of a 1.88 s aggregation interval failed.",
+      "resolution": "Use numerical tolerance in test; underlying aggregation unchanged."
+    },
+    {
+      "finding": "Initial new integer-index helper was placed in the frozen GUI data module and triggered the science integrity test.",
+      "resolution": "Restored data.py exactly; placed the helper in the new temporal module. All 406 scientific entries pass."
+    },
+    {
+      "finding": "Late-bound callback key reused by a metrics loop caused a real click failure.",
+      "resolution": "Capture the chart key in the selection callback; use a distinct loop variable."
+    },
+    {
+      "finding": "Programmatically advancing a native seek slider emitted browser change events that sought backward and paused the clock.",
+      "resolution": "Separate the manual seek target and apply button from the playback cursor. Only the actual progress indicator, charts and time caption advance."
+    },
+    {
+      "finding": "Full-page timed reruns interfered with pause controls; continuously refreshing paused charts could detach browser elements during interaction.",
+      "resolution": "Isolated fragment refresh runs only during playback. Pause and stop recreate a stable fragment without a timer."
+    },
+    {
+      "finding": "Browser harness expected aria-valuenow but current Streamlit uses a native range input.",
+      "resolution": "Read input_value for the seek target and the actual time caption for playback advancement."
+    },
+    {
+      "finding": "Early browser assertions raced corpus replacement after selection.",
+      "resolution": "Wait for the new corpus notice and for stale DOM removal; do not weaken event or clock checks."
+    },
+    {
+      "finding": "A long foreground SSH qualification command ended with signal 15 after the first completed case.",
+      "resolution": "Run the owned browser harness as a detached process with retained log and results, without changing browser sandbox policy."
+    },
+    {
+      "finding": "Chromium sandbox cannot initialize on the development host.",
+      "resolution": "Qualify Chromium and Firefox on the existing Ubuntu 22.04 workstation with sandboxes enabled; no security bypass."
+    },
+    {
+      "finding": "Four CMake path tests are skipped on the development host because CMake is absent.",
+      "resolution": "Report skips explicitly; previous Ubuntu path qualification remains historical evidence, not a new execution."
+    },
+    {
+      "finding": "Visual review revealed that theme foreground (graphite in light mode) hid the selected row and cursor against a graphite heatmap even though DOM text contrast passed.",
+      "resolution": "Use white overlays on the fixed data colour scale in both themes. Added tests for at least 3:1 contrast against graphite, midpoint gray and red. Real browser screenshots and overlay colours are rechecked."
+    },
+    {
+      "finding": "Long-corpus retained SMS summaries group some concatenated messages after single messages, so source order is not time order.",
+      "resolution": "Sort the displayed receiver-derived summaries by last-segment arrival time; retained summaries remain unchanged. Added a real 60-second corpus test."
+    },
+    {
+      "finding": "The previously qualified virtual display was no longer running when Firefox was launched.",
+      "resolution": "Start a separate authenticated virtual display solely for this QA job; do not change the desktop or disable browser security."
+    },
+    {
+      "finding": "After a corpus switch, a lazily mounted Plotly node could exist before its data arrays were ready.",
+      "resolution": "Browser harness waits for the expected corpus/direction revision and for Plotly data after scrolling."
+    },
+    {
+      "finding": "The short ten-second browser replay could reach its endpoint before the automation completed resume/pause on software-rendered Firefox.",
+      "resolution": "Use the existing quarter-speed control for clock checks, await the playing state before pause, and use a WebGL scatter layer for the clickable point grid. Playback still follows elapsed monotonic time rather than claiming every frame was rendered."
+    },
+    {
+      "finding": "The refreshed passing JUnit receipt retained a local source path in skipped-test metadata.",
+      "resolution": "Normalize paths and hostname in the distributable derivative; preserve raw receipts privately. Privacy audit rerun without suppressing rules."
+    }
+  ]
+}

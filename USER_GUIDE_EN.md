@@ -143,6 +143,8 @@ Enable **Expert mode**. **Historical experiment** distinguishes the one-second r
 
 Historical views remain visible below the Simulation panel. For a **new job**, use its own results: historical plots do not automatically become that job's plots.
 
+In **05 · Binary Stream → Temporal E1 explorer** or **06 · E1 Multiplexer**, click a map cell: the timeslot and shared cursor change, then replay pauses. Play advances reconstructed bits and reached events. TS0 shows FAS/CRC-4; TS1–TS8 provide PCM and the circuit's messages; TS16 shows SS7/SMS; TS17–TS24 share PPP/IP. Colour measures byte variation, not errors. The voice corpus remains separate. The button in Discovery step 6 opens this view. For a precise jump, set **Go to (s)** and click **Go to this time**. The display refreshes approximately once per second during playback; the raster shows at most 64 frames, not every frame crossed.
+
 ## 6. Listening to and replaying recorded results
 
 To compare voices, choose **Results Explorer → Voice**, a conversation, then **Reconstruction** or **Decoded A-law reference**. Start the **AB**, **BA** or **Stereo** player: AB is on the left and BA on the right. **Plot direction** and **Reference and reconstruction spectrograms** compare the channels. Dialogue text and start times accompany the measurements.

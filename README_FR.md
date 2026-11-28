@@ -61,6 +61,8 @@ Consulter les guides [FR](USER_GUIDE_FR.md) et [EN](USER_GUIDE_EN.md), la [matri
 
 **Pour écouter immédiatement :** Découverte, étape 8, ou Mode Expert → Consultation → Phonie. `voice` lance un nouveau calcul en arrière-plan et affiche un identifiant ; ce n’est pas une commande de lecture audio. Pour le suivre : Mode Expert → Simulation → Tâche locale. Le [guide complet des commandes (PDF)](USER_GUIDE_FR.pdf) explique aussi l’installation, l’arrêt, les journaux et les exports.
 
+**Pour suivre le trafic E1 :** Découverte, étape 6 → **Explorer les voies dans le temps**, ou Expert → **Hellschreiber / Multiplex E1**. Cliquez sur une voie et un instant de la carte d’activité, puis lancez le rejeu. Le curseur commun relie les bits E1 reçus, FAS/CRC-4, PCM, événements ISUP/SMS et canal PPP/IP agrégé. Il s’agit de traces enregistrées, sans réception RF en direct ; une variation d’octets n’est ni un taux d’erreur ni une détection de protocole.
+
 Les nouveaux calculs sont enregistrés dans `.private/r6/state/jobs/`. Une défaillance d’isolation bloque le récepteur : ne pas désactiver Bubblewrap pour obtenir PASS. Une graine de canal ne reproduit pas l’aléa cryptographique d’une nouvelle session TLS ; le rejeu des E1 enregistrés préserve ses octets. Modules scientifiques, tableaux numériques, captures et audio sont distingués des dérivés dont les métadonnées ont été anonymisées.
 
 ## Distribution et droits
