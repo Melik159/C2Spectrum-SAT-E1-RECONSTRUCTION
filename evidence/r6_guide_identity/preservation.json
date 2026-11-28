@@ -1,0 +1,25 @@
+{
+  "verdict": "PASS",
+  "science_hashes_checked": 406,
+  "protected_paths_unchanged": [
+    "src",
+    "gui",
+    "tests",
+    "tests_gui",
+    "figures",
+    "results",
+    "experiments",
+    "captures",
+    "article",
+    "LICENSE",
+    "CITATION.cff",
+    "ARTICLE_FR.tex",
+    "ARTICLE_EN.tex",
+    "ARTICLE_FR.pdf",
+    "ARTICLE_EN.pdf",
+    "start_gui.sh",
+    "Start-C2Spectrum.ps1",
+    "tools/release/setup.py"
+  ],
+  "scientific_campaigns_rerun": 0
+}

@@ -1,3 +1,9 @@
+# User-guide identity correction — 28 November 2026
+
+Current French and English guides now carry the C2Spectrum identity in their body text and PDF/ODT metadata. The guide builder preserves this identity on regeneration. Commands and scientific content are unchanged; historical editions remain preserved.
+
+Les guides FR/EN portent désormais uniquement l’identité C2Spectrum dans leur texte et leurs métadonnées PDF/ODT. Le générateur applique cette correction aux prochaines compilations. Les commandes, contenus scientifiques et éditions historiques sont préservés.
+
 # User-guide command reference — 28 November 2026
 
 Complete FR/EN command and task workflows, installation prerequisites, nine Discovery steps, twelve Expert sections, voice background-job behavior, logs, exports, shutdown and Windows/WSL2 instructions with NOT_TESTED retained. Updated editable TeX/ODT and compiled guide PDFs; earlier editions retained in `evidence/r6_guide_commands/previous/`. Document-only build selection prevents incidental article rebuilding. No scientific engine, interface, historical result or isolation change.

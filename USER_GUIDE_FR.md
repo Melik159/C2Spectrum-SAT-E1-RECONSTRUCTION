@@ -1,7 +1,7 @@
 # C2Spectrum SAT-E1 — Guide utilisateur
 
 **Commandes et procédures · Français · 28 novembre 2026**\
-MELIK LEMARIEY · Distribution R6 · Référence scientifique `9b68a9e`.
+C2Spectrum · Distribution R6 · Référence scientifique `9b68a9e`.
 
 Ce laboratoire local présente le trajet d’un signal satellite **entièrement synthétique** jusqu’à des appels, SMS et fichiers reconstruits. Les résultats enregistrés sont disponibles dès l’installation. Aucun satellite, réseau téléphonique réel ou équipement radio n’est utilisé. La qualification scientifique globale demeure **PARTIAL**.
 

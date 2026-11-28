@@ -1,0 +1,12 @@
+{
+  "baseline_commit": "083072db5743e9dae210f340d67ccb97e6db1006",
+  "resolved_brand_release": "v1.1-20261014",
+  "directive_sha256": "0700d0f794b52dd68f7d0bf21c9d87a8a6c1e7e2e8ed071e85c20760df383e2c",
+  "document_identity": "C2Spectrum",
+  "scope": "Current FR/EN user guides and guide generation only; historical editions preserved in Git and earlier evidence.",
+  "fonts": {
+    "text": "Inter",
+    "monospace": "DejaVu Sans Mono (IBM Plex Mono unavailable)"
+  },
+  "publication": "Private repository and owner workstation only"
+}

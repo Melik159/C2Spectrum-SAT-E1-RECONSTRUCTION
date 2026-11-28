@@ -1,0 +1,36 @@
+{
+  "scope": "Current user guides only",
+  "artifacts": {
+    "USER_GUIDE_FR.md": "6a328234abaeb10fb304d52b37db491105e2e1e277e0390cf010a6efeae6fe84",
+    "USER_GUIDE_FR.tex": "87e884dfab150dad4e0d8bcc670f8244c13aa5cc16ad94eccd9400d2f42de7dd",
+    "USER_GUIDE_FR.odt": "2b47ccb81890993222561ebd24af83c5c5e12418ed6b883cce48ca6cb79bfaba",
+    "USER_GUIDE_FR.pdf": "917f218124c33451b9584e579ae82e6fe9d52008ee3847a29b3fae296c6d7799",
+    "USER_GUIDE_EN.md": "60b2582fd6f8f59489e8753f655d22911bf963b64a80975fccc774c8d1b777df",
+    "USER_GUIDE_EN.tex": "369a8907e9810d1db169350a80e95479c153938a7a9407abcd7b7cee819df2fe",
+    "USER_GUIDE_EN.odt": "a03d76aa72b637a6e2ef9f19d73df4def852669f84ee2b126cc9c55f511e2891",
+    "USER_GUIDE_EN.pdf": "38eb985ccdee6fefca107316bf039c54bbc2fa54f0f6c49e705c86210c06ed88"
+  },
+  "documents": {
+    "tex_FR": {
+      "pages": 8,
+      "pdf_author": "C2Spectrum",
+      "personal_identity_absent_in_text_and_metadata": true
+    },
+    "odt_FR": {
+      "pages": 9,
+      "pdf_author": null,
+      "personal_identity_absent_in_text_and_metadata": true
+    },
+    "tex_EN": {
+      "pages": 7,
+      "pdf_author": "C2Spectrum",
+      "personal_identity_absent_in_text_and_metadata": true
+    },
+    "odt_EN": {
+      "pages": 8,
+      "pdf_author": null,
+      "personal_identity_absent_in_text_and_metadata": true
+    }
+  },
+  "verdict": "PASS"
+}

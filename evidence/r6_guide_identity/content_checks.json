@@ -1,0 +1,57 @@
+{
+  "command_parity": "PASS",
+  "distinct_launcher_commands": 25,
+  "commands": [
+    "./start_gui.sh",
+    "./start_gui.sh background",
+    "./start_gui.sh background --help",
+    "./start_gui.sh background --port 8502",
+    "./start_gui.sh doctor",
+    "./start_gui.sh setup",
+    "./start_gui.sh setup --help",
+    "./start_gui.sh setup --offline",
+    "./start_gui.sh simulate --seconds 1",
+    "./start_gui.sh start",
+    "./start_gui.sh start --help",
+    "./start_gui.sh start --no-browser",
+    "./start_gui.sh start --port 8502",
+    "./start_gui.sh stop",
+    "./start_gui.sh test",
+    "./start_gui.sh verify",
+    "./start_gui.sh voice",
+    ".\\Start-C2Spectrum.ps1",
+    ".\\Start-C2Spectrum.ps1 -Action Doctor",
+    ".\\Start-C2Spectrum.ps1 -Action Install",
+    ".\\Start-C2Spectrum.ps1 -Action Start",
+    ".\\Start-C2Spectrum.ps1 -Action Start -Language EN -Port 8502",
+    ".\\Start-C2Spectrum.ps1 -Action Stop",
+    ".\\Start-C2Spectrum.ps1 -Action Test",
+    ".\\Start-C2Spectrum.ps1 -Action Verify"
+  ],
+  "documents": {
+    "tex_FR": {
+      "pages": 8,
+      "out_of_page_words": 0,
+      "missing_commands": [],
+      "missing_prose_tokens": {}
+    },
+    "odt_FR": {
+      "pages": 9,
+      "out_of_page_words": 0,
+      "missing_commands": [],
+      "missing_prose_tokens": {}
+    },
+    "tex_EN": {
+      "pages": 7,
+      "out_of_page_words": 0,
+      "missing_commands": [],
+      "missing_prose_tokens": {}
+    },
+    "odt_EN": {
+      "pages": 8,
+      "out_of_page_words": 0,
+      "missing_commands": [],
+      "missing_prose_tokens": {}
+    }
+  }
+}

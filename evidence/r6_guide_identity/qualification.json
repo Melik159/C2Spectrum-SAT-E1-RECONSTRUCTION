@@ -1,0 +1,20 @@
+{
+  "verdict": "PASS",
+  "scope": "Document identity correction only",
+  "visual_review": {
+    "compiled_pdf_pages": {
+      "FR": 8,
+      "EN": 7
+    },
+    "odt_rendered_pages": {
+      "FR": 9,
+      "EN": 8
+    },
+    "pages_inspected": 32,
+    "method": "All pages rendered to PNG at 1400 pixels on long edge and inspected in nine labelled contact sheets; first pages retained."
+  },
+  "content_change": "Only personal byline/author identity replaced by C2Spectrum; Pandoc source wrapping normalized during comparison.",
+  "metadata": "PDF author and ODT dc:creator are C2Spectrum. LibreOffice review PDFs omit the Author field; neither text nor metadata contains the previous personal identity.",
+  "historical_preservation": "Baseline commit 083072db5743e9dae210f340d67ccb97e6db1006 and all existing evidence retained unchanged.",
+  "no_scientific_campaign_or_gui_test_rerun": true
+}

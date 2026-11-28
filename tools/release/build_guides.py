@@ -123,7 +123,7 @@ def build_odt(lang, env):
     fields = ET.SubElement(meta, q("office:meta"))
     for name, value in (
         ("dc:title", f"C2Spectrum SAT-E1 — {'Guide utilisateur' if lang == 'FR' else 'User Guide'}"),
-        ("dc:creator", "MELIK LEMARIEY"), ("dc:language", lang.lower()),
+        ("dc:creator", "C2Spectrum"), ("dc:language", lang.lower()),
         ("dc:date", "2026-11-28T00:00:00Z"),
         ("meta:generator", "Pandoc; C2Spectrum guide builder")):
         ET.SubElement(fields, q(name)).text = value
@@ -165,7 +165,7 @@ def main():
 \renewcommand{\cstwodocid}{SAT--E1 / R6 / GUIDE / LANG}
 \renewcommand{\cstwodoctype}{USER GUIDE / LANG}
 \fancyfoot[L]{{\scriptsize\color{cmuted}\cstwodocid\enspace /\enspace DATE}}
-\hypersetup{pdfauthor={MELIK LEMARIEY},pdftitle={C2Spectrum SAT-E1 USER_TITLE},pdflang={LANG}}
+\hypersetup{pdfauthor={C2Spectrum},pdftitle={C2Spectrum SAT-E1 USER_TITLE},pdflang={LANG}}
 \begin{document}
 """
         head = head.replace("BABEL", babel).replace("LANG", lang).replace("DATE", DATE)
